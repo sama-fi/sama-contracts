@@ -3917,6 +3917,17 @@
     "5uwNz7mxeVodX8i6HhrkTZ5SfsA6dMvZaPV9E6yKbhKDxTZF4JaSJiRZQZr9jrrrKQNZ32sxd4iCPdRtLYZt7H2r",
     "61yJjxgRrEGvqtLiUpEvPsf5vJdS8uzCUx5z5g3TjzPXn3Lxx6eVVMFnpyqEXbi14DUHn1ZvxCeouYa9hwH2xK6s"
    ]
+  },
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+   "devnetMint": "38jK6ZqSDWak1syAcdCN3AnKzA3CpofwMEh9XWuyLqUX",
+   "symbol": "USDC",
+   "issuer": "circle",
+   "coingeckoId": "usd-coin",
+   "decimals": 6,
+   "program": "token",
+   "sigs": [
+    "4hP8RBxAKYj8FPXqBr95zAorDfX2zdZUdbxY35Ri3dF1AQzFLJAUzpAvqCr1fPb869U9KRcYCa8uwTwaLqRECk9a"
+   ]
   }
  }
 }
