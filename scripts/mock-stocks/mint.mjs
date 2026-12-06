@@ -5,9 +5,9 @@
 //   bun mint.mjs [--limit N] [--only nvdax,tslax]
 import fs from "node:fs";
 import {
-  address, appendTransactionMessageInstructions, createKeyPairSignerFromBytes, createSolanaRpc, createSolanaRpcSubscriptions, createTransactionMessage,
-  generateKeyPairSigner, getSignatureFromTransaction, lamports, pipe, sendAndConfirmTransactionFactory, setTransactionMessageFeePayerSigner,
-  setTransactionMessageLifetimeUsingBlockhash, signTransactionMessageWithSigners, airdropFactory, some, none,
+  address, appendTransactionMessageInstructions, createKeyPairSignerFromBytes, createSolanaRpc, createTransactionMessage,
+  generateKeyPairSigner, getSignatureFromTransaction, lamports, pipe, sendTransactionWithoutConfirmingFactory, getBase64EncodedWireTransaction, setTransactionMessageFeePayerSigner,
+  setTransactionMessageLifetimeUsingBlockhash, signTransactionMessageWithSigners, some, none,
 } from "@solana/kit";
 import { getCreateAccountInstruction } from "@solana-program/system";
 import {
@@ -21,10 +21,8 @@ const here = (p) => new URL(p, import.meta.url);
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const RPC = process.env.DEVNET_RPC ?? "https://api.devnet.solana.com";
-const WS = RPC.replace(/^http/, "ws");
 const rpc = createSolanaRpc(RPC);
-const rpcSub = createSolanaRpcSubscriptions(WS);
-const send = sendAndConfirmTransactionFactory({ rpc, rpcSubscriptions: rpcSub });
+const sendRaw = sendTransactionWithoutConfirmingFactory({ rpc });
 
 fs.mkdirSync(here("./keys/"), { recursive: true });
 const keyFile = here("./keys/payer.json");
@@ -41,21 +39,39 @@ const regFile = here("./data/devnet-registry.json");
 const reg = fs.existsSync(regFile) ? JSON.parse(fs.readFileSync(regFile, "utf8")) : { cluster: "devnet", payer: payer.address, mints: {} };
 const save = () => fs.writeFileSync(regFile, JSON.stringify(reg, null, 1));
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// Public devnet RPC rate-limits hard (HTTP 429): retry with backoff. Set DEVNET_RPC to a private endpoint to go faster.
+async function retry(fn, tries = 8) {
+  for (let k = 0; ; k++) {
+    try { return await fn(); } catch (e) {
+      const m = String(e?.message ?? e) + String(e?.cause?.message ?? "");
+      if (k >= tries || !/429|Too Many|timed out|ETIMEDOUT|ECONNRESET|fetch failed|blockhash/i.test(m)) throw e;
+      await sleep(1500 * 2 ** Math.min(k, 4));
+    }
+  }
+}
 async function exec(ixs, signers = []) {
+  return retry(() => exec1(ixs, signers));
+}
+async function exec1(ixs, signers = []) {
   const { value: bh } = await rpc.getLatestBlockhash().send();
   const msg = pipe(createTransactionMessage({ version: 0 }), (m) => setTransactionMessageFeePayerSigner(payer, m), (m) => setTransactionMessageLifetimeUsingBlockhash(bh, m), (m) => appendTransactionMessageInstructions(ixs, m));
   const tx = await signTransactionMessageWithSigners(msg);
-  await send(tx, { commitment: "confirmed", skipPreflight: false });
-  return getSignatureFromTransaction(tx);
+  await sendRaw(tx, { commitment: "confirmed" });
+  const sig = getSignatureFromTransaction(tx);
+  // Poll instead of a websocket: the public devnet socket refuses connections under load.
+  for (let k = 0; k < 60; k++) {
+    await sleep(1000);
+    const st = (await retry(() => rpc.getSignatureStatuses([sig]).send())).value[0];
+    if (st?.err) throw new Error("transaction failed: " + JSON.stringify(st.err, (_, v) => (typeof v === "bigint" ? String(v) : v)));
+    if (st && (st.confirmationStatus === "confirmed" || st.confirmationStatus === "finalized")) return sig;
+  }
+  throw new Error("blockhash expired before confirmation");
 }
 
 async function ensureFunds(need) {
-  const bal = (await rpc.getBalance(payer.address).send()).value;
+  const bal = (await retry(() => rpc.getBalance(payer.address).send())).value;
   if (bal >= need) return;
-  const air = airdropFactory({ rpc, rpcSubscriptions: rpcSub });
-  for (let k = 0; k < 6 && (await rpc.getBalance(payer.address).send()).value < need; k++) {
-    try { await air({ commitment: "confirmed", lamports: lamports(2_000_000_000n), recipientAddress: payer.address }); } catch (e) { console.log("airdrop failed:", String(e.message ?? e).slice(0, 120)); await new Promise((r) => setTimeout(r, 4000)); }
-  }
   const b = (await rpc.getBalance(payer.address).send()).value;
   if (b < need) throw new Error(`payer ${payer.address} has ${Number(b) / 1e9} SOL; fund it at https://faucet.solana.com and re-run`);
 }
@@ -79,7 +95,7 @@ for (const a of todo) {
   if (ex.transferHook) fixed.push({ __kind: "TransferHook", authority, programId: ex.transferHook.programId ?? "11111111111111111111111111111111" });
   const space = getMintSize(fixed);
   const metaExt = { __kind: "TokenMetadata", updateAuthority: some(authority), mint: mint.address, name: md.name, symbol: md.symbol, uri: md.uri, additionalMetadata: new Map([["sama:mock", "devnet clone of " + a.mint]]) };
-  const rent = await rpc.getMinimumBalanceForRentExemption(BigInt(getMintSize([...fixed, metaExt]))).send();
+  const rent = await retry(() => rpc.getMinimumBalanceForRentExemption(BigInt(getMintSize([...fixed, metaExt]))).send());
   await ensureFunds(rent + 20_000_000n);
 
   const ixs = [
@@ -100,6 +116,7 @@ for (const a of todo) {
   ]);
   reg.mints[a.mint] = { devnetMint: mint.address, symbol: md.symbol, issuer: a.issuer, coingeckoId: a.coingeckoId, decimals: a.onchain.decimals, sigs: [sig1, sig2] };
   save();
+  await sleep(800);
   console.log(`${md.symbol.padEnd(8)} ${a.mint} -> ${mint.address}`);
 }
 console.log("done", Object.keys(reg.mints).length);

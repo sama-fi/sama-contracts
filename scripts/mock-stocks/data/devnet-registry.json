@@ -12,6 +12,3911 @@
     "2Hx5jMJQ5CyfDQrcGphf5FaRfsVQWw6uVuzvdHufVVd79imd9x89GfkpvpXnXLX7f8VUMZiTZSgMaYh1ctgZeA6x",
     "2bvn4wE66vgZiEivwLpTYwWAnhrx6GDJxTPFZiFfLVo3EdfeJ7P4j2m4gYh8GRZABJZhB1fRADLLBd9EaMvuGRVM"
    ]
+  },
+  "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+   "devnetMint": "EDCMxgQiactNLxvs4QidjS9TRFEnJw8KuJNF6Xro9Vrz",
+   "symbol": "STRCx",
+   "issuer": "xstocks",
+   "coingeckoId": "strategy-pp-variable-xstock",
+   "decimals": 8,
+   "sigs": [
+    "GLPRXM6PwLdsgJH55VfY11aigVs5K48ynk3KYwux6cDZhSHyTLieQHGyJkmNEwoxqmHTaSTzmFUwpg3Ri4RyzfC",
+    "445Dq7LMXMF5VhgRTHPji9xek1ZGvT8duuaqVFmYnRDxRQStd2d38gYst1n9AcFGWYb7NnJDznjGrZjPjRg68hai"
+   ]
+  },
+  "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+   "devnetMint": "29kABxZzxuUkPG75u7HDE2szPoJuLwSFkDyQyqrpEGf7",
+   "symbol": "CRCLx",
+   "issuer": "xstocks",
+   "coingeckoId": "circle-xstock",
+   "decimals": 8,
+   "sigs": [
+    "JyS9SVbzEPXNxaXP2fBTRDcVBbk38K1TRqXS4wrzvdtVeqCTwkjGWP3Lg7d7aDTGkdaeJfRCkSsKDEpBsmMm9yS",
+    "2XSxSEStNZfBkn3pWkSuq3k5hSCXqjPz99obsZvWNp2pjfp8UFCnvEhYaUdX1TRWjWHsv6YK1eboct1fPgDNUcnY"
+   ]
+  },
+  "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+   "devnetMint": "697KRRaJcBjMaNoFjMaFu3t9aELXs47KJJQYau3sLJ93",
+   "symbol": "SPYx",
+   "issuer": "xstocks",
+   "coingeckoId": "sp500-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4ExJS9RDbVDt5hHkjcu2CA1zY5qdjyGmR5yCDi79rYdS8w7VyECLXzxA3KMQLBVGKzjgaiN6uLUoMizfXUaGpdda",
+    "5J314xdTm9YnNRz9BE5vat82okRsA6WejoPFDZy1ESa9kQpJLMju68oTPRf4EfbYZFBXh1ws2UYiW2E87dAEkvic"
+   ]
+  },
+  "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+   "devnetMint": "BUQwqaKra1Fn5g2h3pZP3VjLgQVCReqXX8fpCkxLa4yQ",
+   "symbol": "QQQx",
+   "issuer": "xstocks",
+   "coingeckoId": "nasdaq-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4oUDac8AhaHzhaJPq78raiPTeKziLz2XrHBLVNJPbTZfB2R6iztJ17EwqVamYqdCBX4184pDfvGeCmJwtajMRkgg",
+    "8civr1rbh2DZVRyGCLzs99BeQDmQexdkYBaQogDF4nArTdbMFVGJXofqwQYpbssk6sdFqCN6ua6Vc2r5m9hshKA"
+   ]
+  },
+  "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8": {
+   "devnetMint": "BoWpSXQKxEHp4ywRXLFX2NELP5E7XWcCdhNgwooAGrEP",
+   "symbol": "SPCXx",
+   "issuer": "xstocks",
+   "coingeckoId": "spacex-xstocks",
+   "decimals": 8,
+   "sigs": [
+    "5ZFJfe2nGMxAR2dPtyScGCPRHFVHqykcDvxopQzmNr7XebVRY397GZqmsMBDKbqojzdxqukYejqcTgxdF5catLwt",
+    "3n2o6WjFT2GjjncMtowHTgNP6JKYePe227HuK71PGLd8shtQ3BZQgpjGNzQYvXokMqpKsi88eQhfmN7a4f75ATXg"
+   ]
+  },
+  "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+   "devnetMint": "vATtGrfCAciVG518iQPW4QQHMKfazqcxMgZmuGAs1BX",
+   "symbol": "MSTRx",
+   "issuer": "xstocks",
+   "coingeckoId": "microstrategy-xstock",
+   "decimals": 8,
+   "sigs": [
+    "b2gSPnMXyoxX2eUbx4m9Z2DA7nRzvsKc317eM2diVivZL4fiex5GatKvDzHR2mShdTDcgk3mXcp67huCcKycjau",
+    "3vP74gAh35DgHCquMwfSLqf3Sud6JxTtuTWg8waeS1SZRZC7BHKDsV7WXtB5Ktm6hYGZ2me2TSpXGs5iyE9pVCki"
+   ]
+  },
+  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+   "devnetMint": "9He2wJpukDEQDZc53e27CtTMtw36U8QS8De2doctAq8t",
+   "symbol": "TSLAx",
+   "issuer": "xstocks",
+   "coingeckoId": "tesla-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5432xbYVorAZDLBp9MvBq3bniQnn7htcyj4cBDvXnmVpFE13Vdw2VkGMh4Yhbufo8WtYssfES13fMUY3BUavNqFk",
+    "2z5UPMP5MMyXhGgtCqP8VZe6eqAxpcoFmzuzfRHpSVuUzPHNGAjQS53E1kjaMiMYJbPoBWYaACmSRgWpAPv3wRP2"
+   ]
+  },
+  "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+   "devnetMint": "9AFktTbg25n5ZBr7mVCb8Z6VdJjmdHjXqTSKPsx4fmVa",
+   "symbol": "GOOGLx",
+   "issuer": "xstocks",
+   "coingeckoId": "alphabet-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5J3BQEePHB65M6xX7yoHsfxy5uqmhzMPjrR5cW7okdaiy84nWgcDVgo6AGVVwVuDLVfWNTaab3w2LNfCKEhmxfvH",
+    "26rqQdJQKUSMWSCVSDBtXaesdWKkq7gMCQT2LqdhVm1c5poEHgEcCq8hXA77bRxLrSqDMU6t7js3jNRYDfia8kS7"
+   ]
+  },
+  "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": {
+   "devnetMint": "79WoTUSDmEKe8R2w4BYRm8BUhYfxaEEV4hRp4MZLCnrq",
+   "symbol": "ANTx",
+   "issuer": "xstocks",
+   "coingeckoId": "anthropic-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2JGSw5S9HEvhrggsTiGse3sQpNT5sLYEwRqXbz1EdGr9Mn7enHAcB3agmx6kMLH5Rk7anqiQM9MX1AtCTTQVjVqB",
+    "3JgKDXLvmiRM4LTXNdNaJNqpABTUB5vcFUX1aCsRmMrwionygHmvQZmaCexqaiuHxixMyeHAT6etf8RznR2crvtG"
+   ]
+  },
+  "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM": {
+   "devnetMint": "2WkydCb1pdaUMYmw3qtb4tA1F7HYrZQhf2rpZc1SMT6B",
+   "symbol": "INTCx",
+   "issuer": "xstocks",
+   "coingeckoId": "intel-xstock",
+   "decimals": 8,
+   "sigs": [
+    "54DG4MXJvDM79e22wZmFHdcDFFJi6jWL4h2SaV4QQrRSHxChWmyMYJHvmdEstQYdTNQpDvNjppSr2C8MHWcbd2P8",
+    "3izh2NaE3T5HRimjcQmy3Uj34cQi1UFiXiDcZTeoQz39WPJyDrFhNZvWvTosDmwVf3d8jm5NwBzs2zQpj9N4N5g5"
+   ]
+  },
+  "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj": {
+   "devnetMint": "8e7RwkqrkPhy1AWHK1t6DbXy6xGAoNtGfwTNVqxxPgRw",
+   "symbol": "SNDKx",
+   "issuer": "xstocks",
+   "coingeckoId": "sandisk-corporation-xstock",
+   "decimals": 8,
+   "sigs": [
+    "52vZQVgo7gWccQzCVCX4GGew8kzCcUTWwKWSRJsNzCBRVJ8VLRPRd6RogFUhmP9Tu6MmALFJWY13pVNrASJoxzvi",
+    "2eSQJAXsoVqFHVud7KEUtEfzNbvhXZ9gFKnTnwrEk2HuANrrhBfMDXeXB8aarMjw3PiSS4AB2vt8kZjAWwmoJSa9"
+   ]
+  },
+  "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+   "devnetMint": "CqQAqVXaZXArnnxA35msQRJw68aT8DuTTcGj4hjkYDPj",
+   "symbol": "AAPLx",
+   "issuer": "xstocks",
+   "coingeckoId": "apple-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4tknfYA8YTdutZAJ2GaRh35bwjnhfb6GpNxiC1QppZE5N9C7crzZTt4uocXu6kVH76Z1BhAny5heaQCDRdL7BHNx",
+    "z2wx7T5viQ37j485gRAPnxikBSvn6g7eKKFNP9CxYvcyHqx5hSh4ZVeYhCkMAFZCXYuV7NcMgtGpGNrQ59NQ2ir"
+   ]
+  },
+  "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU": {
+   "devnetMint": "9tc7HgSvFYr6xbKUsnZtZrMUNHbE4SzfW5xQXB1MXBjZ",
+   "symbol": "SKHYx",
+   "issuer": "xstocks",
+   "coingeckoId": "sk-hynix-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2xM89VkUVwdiVzmMqtGg1x5R9oTyPU4xysEqe6ZAx3CorkYTPc6148GHsjHyrd8ETCW57jawdxXHkjgHsS3huphx",
+    "3X74VgW45SQKkcktFjLtDW4LpPZyCe5JwZ7ksD443Xn9j49mHCnWrtZkWTMVoLr4Ymc4TghYjpAFC2PdgN6nNcco"
+   ]
+  },
+  "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu": {
+   "devnetMint": "5pDN7QjcgeD1cn9mYmEmqHcUV4bRDBuuQ9nFpf1DiC9J",
+   "symbol": "COINx",
+   "issuer": "xstocks",
+   "coingeckoId": "coinbase-xstock",
+   "decimals": 8,
+   "sigs": [
+    "cF3hUGtGZ6VBuGvSi8g8XDdNKMwXgqF5Nog1hyA1EjgVfcQ3eRB8j3P8SSXfswynXcUGAkGWZ9Kz3hrWkzKo8kc",
+    "2NvYCwBRBypx9F2CjFm6spKMc1uLaLwY41CJf1bqj7rYhQkyhRf2zW9Dxhc3w4kaxzc3ScH17H1YSFYxSLaEawW7"
+   ]
+  },
+  "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re": {
+   "devnetMint": "6QFSUD1yXjeSvb5apRHVFid4BE7g8UCdrsnHm78h93CX",
+   "symbol": "GLDx",
+   "issuer": "xstocks",
+   "coingeckoId": "gold-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4ZDgDKRFfnhHiViSARSAKj1p8itonHPsJfPPXyQZXoWdxAvMkeuTHcGgcfBhS2b1sQtkJYXvz9hLuJnNTPEXRwn6",
+    "3nzUTnKrmQJ9T7k1PHZgg8rXJF6hELK4s8WjSxqmZEBzjU6ZwThbu3G9zp1QneYLnntw7WkT5B3xxfS9EhosV6MD"
+   ]
+  },
+  "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": {
+   "devnetMint": "6EdvVWYqTTjzWYVBbfqBntESoUuTBEKmHYJDNhFeG8yM",
+   "symbol": "AMZNx",
+   "issuer": "xstocks",
+   "coingeckoId": "amazon-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3tqDut8YFB2G74unJWQULZ7r6jaNgVXfNNZE3XuCgJNZZvH4W8rGSohd8Fx716ivBAWJMp43EJrCw2bAGHo2qV29",
+    "2BeAnpBDSRqAoQg9Gt8z4BBHoWEV46gcvRDG8KL7XDmDmZxKAu4iFKEGgNNf7d2Z7T1GaMLDxGybTo4PxiNgQGP7"
+   ]
+  },
+  "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
+   "devnetMint": "Gdc66utS2mu9YPGQV4aTqp8cymBnWQ3BBzbRUEXph5Ku",
+   "symbol": "METAx",
+   "issuer": "xstocks",
+   "coingeckoId": "meta-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3UHN3iJkwotoMefHemXynsSrZmDUwuuQx9ssRun6ZaDDhg99XGmnXCojYqjuvFoVoPTVCZetdtGb7EQJWftakKHr",
+    "GjuCuf9afosxGmu4TUrJuyHjy4WsKMMPpp8DMGtBHo1XmTU74rGuYXuDiZ5DYswBMiqLpE19UmTWuiJHvB29fJ9"
+   ]
+  },
+  "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg": {
+   "devnetMint": "EuZK5dRgt1SqEeL1Dmc9Jo9dP89ezFQi1tYS68Ss6Zg1",
+   "symbol": "HOODx",
+   "issuer": "xstocks",
+   "coingeckoId": "robinhood-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3YFEimXyrvzmMPxpJ5LaFEKb2BecpVnkiTc4YQN2o4m8PjzUKoUnRUoyxnFQ8ZdhLWRSxEhtYeNPj1UttaCFeKUR",
+    "2eJoQZqPtVu6iq4uCMptgJrz5s8Sa6oxUKmJvJVHcQzBZhtefd1AdVggYBEUaiyxBSyuEk6oiyDVquqwRVVoPYXD"
+   ]
+  },
+  "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc": {
+   "devnetMint": "Fpu2y2gCRrhoADFGXVr8kg6ib7t3DywS8vkMcTZMStnZ",
+   "symbol": "TQQQx",
+   "issuer": "xstocks",
+   "coingeckoId": "tqqq-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5d1QWQrhiQHWb6Rcv2hQT2BSEJLyT2G71SCBV9xHLYs6gkonxCfywoZyyCx4dAxkg98PKbgGVWsneS66XahNTyoW",
+    "4zuQ8dJSBwySnEVyhsX7HzMJfjdMYnbWcJQx3oub9fKVATD7MxSJGi6uDBUC5csfdMWcQYK9YGyRE2Xq7NFYzjf"
+   ]
+  },
+  "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": {
+   "devnetMint": "9XBaE4YHZzezCXqWZG39LtwxujKwXJjXcCMW29yShfBo",
+   "symbol": "MSFTx",
+   "issuer": "xstocks",
+   "coingeckoId": "microsoft-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5MAMyjmCQPUCXiiFjSSg4fUYJsn7G829ZQzvZgzSPATMX23yR5v3TWnDUZY7j1VvuxyLWxR6bAt1xnQWnLWpat77",
+    "2RTQBVbDZCEfKbhQWWpMDibdmvJMsM2QTJ5AFFLMBaMonVBm29VN8Qd9oHKauuyvCiR2s1gNTr7wYxL8EEV8izNd"
+   ]
+  },
+  "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF": {
+   "devnetMint": "4xNR4FmjjfFi2KfG7b8zynBdH9Yuj3XmEGeTgpyhgFUj",
+   "symbol": "AMDx",
+   "issuer": "xstocks",
+   "coingeckoId": "amd-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5WDPuccgPX2pkkPYm8nErV9gWtnzmkwRMasGG3yv3VpD8HcH8JZfrfWwJwEGtBwLCATzQipSbpZUw37ghSpr4Axg",
+    "4ZtrwEZ3donJpZrNP5GJWXLskTYCbUG38jzByqxNfQmV4s63Dn8gHUpQi3yAMNziJWnD1v8BE2AgM4MVY477uTgH"
+   ]
+  },
+  "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA": {
+   "devnetMint": "3nUz2jkoRyUaqgDSpcK4GerqaUnGEeQTo986tuyJvG2L",
+   "symbol": "MRVLx",
+   "issuer": "xstocks",
+   "coingeckoId": "marvell-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5dC3KtuYo6TLTA4iAxu69ACiGN3hSscH5wybNPKMday6BwKLZvFbtnify3zYkstSEJcDHtBza4xGdgDziuR7t4fn",
+    "324kSkNA529Vot2F9MkEEsPXaqDToyamPPqPva6aUD3aqAe6vTb18Va5gsYKhJqnKHBag57Eis4Z8Hrq4DUqzjSn"
+   ]
+  },
+  "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": {
+   "devnetMint": "Dze84XqbQMrdvFMP2R5ivkafXR6nuLDfBG1hFAdxQSRF",
+   "symbol": "AVGOx",
+   "issuer": "xstocks",
+   "coingeckoId": "broadcom-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3945sF4D5QPaJAtcBBywfomizm2AvHw1NQNmc4tZ67dtUWKWsuAMiZ4mjWiBumfLV3RFjS88b9padYG6SWLhQKHb",
+    "5nRTYs3tue1iGbnaU8y8csinSTSuL3qWK3dY259EFPanGabafmqkQvXAL7MBiqHemqVDnCve1GDmtFCeoZr3qiuz"
+   ]
+  },
+  "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV": {
+   "devnetMint": "13gwxZLkv4kcAGCjmJbkgP1QFD79cS5zU7VFGFM5sTkL",
+   "symbol": "TSMx",
+   "issuer": "xstocks",
+   "coingeckoId": "tsmc-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3tYyfaTUeTSJbhfdV92GBXQioXbvGYiS4DDwCWY74p7t2TooAfBM4JoBZDYuABKqfas3cv34bqKYxEk47pcy1wdf",
+    "3DTBnh2BSJYNxZGBK6o7MvP5JBimkA9mZsLAhe453yi9v9rWEy91nNWA7vorjo1mYPZxMznFCNVZNAfyHSp6fbBS"
+   ]
+  },
+  "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL": {
+   "devnetMint": "BR4AXVKGhCFrfqUKvWbiU5mRCZYemEgcZ8NMVntKFVjU",
+   "symbol": "ORCLx",
+   "issuer": "xstocks",
+   "coingeckoId": "oracle-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4VPVNHzbArTRAg3iMnXNkPdiq6gfBg4DYEhiyNVdtXotepoKZq5RPPkjVKCon7ySYSbwyaNCS56RKECFVzCtzyJH",
+    "2BdpY9KkofMvqwNT1VT3MT32CQMVH5msv9JJJpwhrgYuhnNxSWAwiCx1M9Jkw7DaGZuApNPqL7ThYWFtyYLrkaJZ"
+   ]
+  },
+  "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn": {
+   "devnetMint": "7o2zTTysRhB9bpmBD7RFsJzYNC6zwphTQkzQMuK5Sx3p",
+   "symbol": "BMNRx",
+   "issuer": "xstocks",
+   "coingeckoId": "bitmine-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5YDArLj5tmR9N3TNG1SMvDCHhxdz7EmhtVx3pUu1ShtJXoeUMXVvjoxazRokXfx8fJ3FKovrhLj3Fe95osD32azn",
+    "45fJoyyVYKVVCddPUNqZJYnBfe34yCS4HGkhGjnKZseoCpXLSWfWZG26RincrFfginQKfKb2TVcWYJA9Mn5TDXc"
+   ]
+  },
+  "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4": {
+   "devnetMint": "yoGPMtKYnbLnwxkWJrDXge2g1iASoLRe82wRwJyyTR8",
+   "symbol": "PLTRx",
+   "issuer": "xstocks",
+   "coingeckoId": "palantir-xstock",
+   "decimals": 8,
+   "sigs": [
+    "PAJqAwts4pCZE7QB6QQunTqE9qY1e9841Erhm1v6tFR7HTrAocEyv58bLMfcpeiJ4W3eWe6ijgPNiChVJMcvPWX",
+    "2R3uQTTRZRhYtjJ6KPBo9c1WN2f9dMtSPefcq9qFQuR1Kp9zFzEweUuF6SRJtkg2j9HsC5YcMtyVMECrXB1YQgVo"
+   ]
+  },
+  "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": {
+   "devnetMint": "GAroK9bqBHGt9TadWCg5PjGZXTa73zhBDPq7qw3Uubhu",
+   "symbol": "BRK.Bx",
+   "issuer": "xstocks",
+   "coingeckoId": "berkshire-hathaway-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5UsGP9TDa18TTQBNwAWzg5yXrCBpwfBFGJdTjGh5tgK9nvWSxTm1pbU5wBAArNDEW8X1HpHZhUHZkmNa8J43FhVR",
+    "2Rw6Efbq5nkU68jts8hFMqBWUPNVcrzUXm1kJ3XPm9J6K9hWYshL1iT9KPwqJHZNpLbC9nrLmBt1C6fUpN5mSN1k"
+   ]
+  },
+  "XsEH7wWfJJu2ZT3UCFeVfALnVA6CP5ur7Ee11KmzVpL": {
+   "devnetMint": "HykjTcsN374nfeoemqCrQvc5QcS8dtCzGrxmWQQ6D74t",
+   "symbol": "NFLXx",
+   "issuer": "xstocks",
+   "coingeckoId": "netflix-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4EJoUcxeiKvESkMjoDGfMQHE4xN153jUCsnQtqM7qKdUUoXdLRqwdzPF8hcXXkegzo6cWAvnUhQPzdW2b9z1HjJc",
+    "nWHNjuzhSmy44r7ELiGegUBcyamvPGd5Qwt1RU86yRqGJKvwibCmQW6U5h4PHGKYMoCg4S9uoEMtqejv19Mz7iy"
+   ]
+  },
+  "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc": {
+   "devnetMint": "5X5iWKd6dNBffUmWMLpQ3U686zmuF7vKtLhsPe4u6vxy",
+   "symbol": "GMEx",
+   "issuer": "xstocks",
+   "coingeckoId": "gamestop-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3bg6zDJPPDQGZ4T2Qi2K8czCb9aSMscsodZgfq4LPWnkLLHNvv4cBQm9czSsjiR3sX2szJtvaQJKKAotnW4P4nFN",
+    "5HrKt9US1doXXpt6tYgTTjLQ4Q1HzsdwAYHMGCHSTALLRpBAX6mraXduupBRyKpvePf6t2FemV2hVgWSwrncVHSs"
+   ]
+  },
+  "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2": {
+   "devnetMint": "2QLG2667GMCrfZcLjk7YXEW3DtGi17YHAytmAmoCVJSk",
+   "symbol": "MCDx",
+   "issuer": "xstocks",
+   "coingeckoId": "mcdonald-s-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2Reur89j7FRuZpgdXgGSv4w1QXryDFJxuSQcAsqLSF88k98GyT3Xs2TcK1btEF2naQCiATkuaChoLNPzfU4cZzdL",
+    "67gopnM69tcvqzqcsLSKjCXKHSmijw1VGwhZmaNypNJ6wuMD99ch3aZRMpfDZznW8C8HQun7fdHt4GhMRq3KbHr2"
+   ]
+  },
+  "XsssYEQjzxBCFgvYFFNuhJFBeHNdLWYeUSP8F45cDr9": {
+   "devnetMint": "FXkqWxRHHGgykVWsWKVj8u3T8r2K8HBGx6VhMZbMjm1d",
+   "symbol": "VTIx",
+   "issuer": "xstocks",
+   "coingeckoId": "vanguard-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4CAWDvfs3x4LxDstE46TF2DJhht4uCJWRKTpM3tmLWrhMuvcc2MxAtns6tTFKt9mzBVstxFxcwH47a84qLmyZvkU",
+    "4gFZEXyLdponCW9NJCzviK2WhdXRx15hDRgZ4YxYpZkhPeGANC7XuSJChfQE5BtF7dLXyAapnHoQrG6XbZuwYznL"
+   ]
+  },
+  "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm": {
+   "devnetMint": "EyjGTEDhKmxnk7bXpTxRCKpkmSD1CX1LJVMfUvagqWqq",
+   "symbol": "SLVx",
+   "issuer": "xstocks",
+   "coingeckoId": "ishares-silver-trust-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5YSMFfhVAkPf367jaS6u93NdZtExYiMekqMj7rtpHGv9wygZycJ771xYKKg9xLH2fxJiqHMy963hC2CSrb2AkLih",
+    "3TtPzVociYAUbiNW7ouhg28CQQSnwi8GJTvV372dgwS81XomYMUFwpBciuwqBEjnmQT1eWTGREx7Yk5Sg33Qnuqb"
+   ]
+  },
+  "XsguBZPkM9BDmxspmWe29EmrYZBv21ENcC27Pqh7grB": {
+   "devnetMint": "8384kZcrGQKRBqn7JMEdbMqhKgWGiqiHcAHWMfr1cyqe",
+   "symbol": "MARAx",
+   "issuer": "xstocks",
+   "coingeckoId": "mara-xstock",
+   "decimals": 8,
+   "sigs": [
+    "43pVpV5QTN5eBENLk8qMiwSGFNYCzFxJ4bLEHzDwsE9P281vTRpcx43jtiXgwRVFad9cYBE791HknuJiF7zLmBQx",
+    "5EuudbbQvLVoMxLiYAaWKrZHGuE62rB7NYNXRsRcasV6QvkdgAhNMa8HnxHyn22kmZmRxjDkDZBViBgmTqCVszaM"
+   ]
+  },
+  "Xsnuv4omNoHozR6EEW5mXkw8Nrny5rB3jVfLqi6gKMH": {
+   "devnetMint": "DqonFWrMhwsnWk9XPTnttGFyzoDYPbmZefYD4QXZGeoB",
+   "symbol": "LLYx",
+   "issuer": "xstocks",
+   "coingeckoId": "eli-lilly-xstock",
+   "decimals": 8,
+   "sigs": [
+    "kUA6uH3hR4sHjGeEtEVAC37EEPZLmXEai94bhv4Yb2qNDqM9ZVkZAoQLgh2t9dPLp6Kvt7YkpEKVfrV7Rwa5HLF",
+    "eQJ7KkmbmtQhwmTrJhgfXSGsZSKPYzGJBDfVMdgEaM5vTa2ncW2Ut4W5skAgoKR83Nsps8SenjWE5w6tt8jak3R"
+   ]
+  },
+  "XshuHQ6o6SVpUNawvnnTMxsZ4tacZsNgVCLorv7TkFq": {
+   "devnetMint": "2KRupQCzsTHFYtE7GJ4H5QDPTDeUsZryzbDnDBXKtn5U",
+   "symbol": "ASMLx",
+   "issuer": "xstocks",
+   "coingeckoId": "asml-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4PB1hFeLnaFre5cUmiX8DnojXCmwrntfdaNEAqZBdCbtPeJabMHvqGASWnNL616KR1agyFFVgGsDVmPGMu9swEH8",
+    "2uHACy4wXYgSXobzkEeTVto5dmHzAKDRk5moQY59JfeziDm7D6nRyo9fzQZHpRLMET15BxbQvgpCxa2qB2HCKNnd"
+   ]
+  },
+  "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ": {
+   "devnetMint": "anMHGhz3WVmjpNJNpstX5DVMoUjkfDvdfqGTLTfyxoh",
+   "symbol": "KOx",
+   "issuer": "xstocks",
+   "coingeckoId": "coca-cola-xstock",
+   "decimals": 8,
+   "sigs": [
+    "aW6wDJTSFT2QG6GJSTKM3DgsUB2E2kRbUGRiQLkLcY3CoTPgokwFupwJ9sYVfW2uKBhNupeYJH5W7zbadnPQNC2",
+    "2Xh3dFDyFhfn6j6LoVhoGmtj618GtXDtWUXJQQWsrHscvJa2WMdLCx3PJCC7tJ5AJC6gyfb7UTYs1WGRYS6P8JZK"
+   ]
+  },
+  "XspwhyYPdWVM8XBHZnpS9hgyag9MKjLRyE3tVfmCbSr": {
+   "devnetMint": "AxXjZ8nF6x8JSD4votvVfg2UWGLvrr3KXiktvAgzjeo4",
+   "symbol": "IBMx",
+   "issuer": "xstocks",
+   "coingeckoId": "international-business-machines-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2kzhDVtM4CTPFHnagmWWsw1rkyrxjVVMjJSPAVnjZ2PKWk1Z7aaK48qHUcuAM17vXyxHkBvx6YguQepfYedQZTjd",
+    "4oQhrdcxuDUZRme5bKzAQybYFhj8Q7Kwx18ihiHFS2sjDsaM8iQfwcAct9LEDW7fTmUxMk5M16BZ2HYHi1HErMw4"
+   ]
+  },
+  "XsPdAVBi8Zc1xvv53k4JcMrQaEDTgkGqKYeh7AYgPHV": {
+   "devnetMint": "3vurPxdj63PLNjoypsxsobCxmDeLgf5cSCyjjhxHra22",
+   "symbol": "APPx",
+   "issuer": "xstocks",
+   "coingeckoId": "applovin-xstock",
+   "decimals": 8,
+   "sigs": [
+    "chRm8GpcCrbXDKJ9FLVw45hoHjJomWvYJsu1VsezPbmsNMSoSngnrQ9sjvzWcLMojy2ND26SoC5dDw2CNPYfA7B",
+    "3Fmxda6DLymvFSVod3j6s8grEnvnbnsGnAZEUyLM7nAJVWw9tnEb2obnwqGhvfS2QTqMj35fGDsMBXnHy4JsEhXN"
+   ]
+  },
+  "Xs7xXqkcK7K8urEqGg52SECi79dRp2cEKKuYjUePYDw": {
+   "devnetMint": "HRc1zpC2VPkDBkzECE3DDkT2GLqWw3ynYt5AJnqTzsFs",
+   "symbol": "CRWDx",
+   "issuer": "xstocks",
+   "coingeckoId": "crowdstrike-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5Z2b2DtDJwcdFVegMQ1M7XjGeEFfoy4xnii56tPuX4j6nTe4Mgr73XPmHDnRxyBKiYyj3LGysqCnsFS2hipALBVT",
+    "2ZuDCrCXPMWpZs82g4zr1Gzgta8xLFWjJe9QLwvHvNU8PBVbefRHmajh9oWjgNQGST9PtYTurEjctsLa1fKpGYHA"
+   ]
+  },
+  "XsqBC5tcVQLYt8wqGCHRnAUUecbRYXoJCReD6w7QEKp": {
+   "devnetMint": "4oKDhXgcaqUom3eK5gA2eyhn2EHqRenbvcwk6iRYPEa9",
+   "symbol": "TBLLx",
+   "issuer": "xstocks",
+   "coingeckoId": "tbll-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3sPHprPo4J5omtNLx68XGFHr89E3DQJoT8xJVqCKMVarR8qWUPVa7ewwreEde62Dw8vFojvEJkoSVfqUArtYF2KN",
+    "3iYXeLdCEq7QESSxPDszayiPixigVLpNaso5FzC4sk2aCwNe3ztipU68F2LgiRUJXZpv8owL2zvasbmyoV7aYXYT"
+   ]
+  },
+  "XsbELVbLGBkn7xfMfyYuUipKGt1iRUc2B7pYRvFTFu3": {
+   "devnetMint": "C5wbYG7Uy8ZPJNaEBenf7PsLRmysyus2KaBHmQB1LdUy",
+   "symbol": "IWMx",
+   "issuer": "xstocks",
+   "coingeckoId": "russell-2000-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4ztYFQkdSJNe6vXeKaBzJNUEMQjx46Kr3DoEHMB4C56Rsm2bJUx8bmcFu8UzJRnk8hL9By8jqeizvEFgimAEqUpX",
+    "4uXwFstnkvFfQw8HeUfVz78HcFdJhynR6XmSSM9oVJsnHKKz2VQE2EBGLCEqfbS6BvArMzS2RJwBh6VikKjcyeou"
+   ]
+  },
+  "Xsr3pdLQyXvDJBFgpR5nexCEZwXvigb8wbPYp4YoNFf": {
+   "devnetMint": "HZGtrXfvEnUqoJESjHMyCCv1xAWhtuNLEfMvoyXHZfew",
+   "symbol": "CSCOx",
+   "issuer": "xstocks",
+   "coingeckoId": "cisco-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3a2prX4aAuyHgb35nKPj7DuVDBejQksQrR6X9wyzcLAjhCvr5hoVH8o7n9xFReqbWQyiXRwRwuodThBVfnGHMkhk",
+    "21jjPEoiXoCi1j4AsY6FuC4dSfx5txrJVpHaXdB1ZYZgMp4hn5gj2dU1QxRfFcEVh5Bc8kaioq1kELk7HiVgS2kA"
+   ]
+  },
+  "XsMAqkcKsUewDrzVkait4e5u4y8REgtyS7jWgCpLV2C": {
+   "devnetMint": "hPkmoYdt7bKV7JayJGCHCiHVyoU8LwZcJzbpJ4vgT3U",
+   "symbol": "JPMx",
+   "issuer": "xstocks",
+   "coingeckoId": "jpmorgan-chase-xstock",
+   "decimals": 8,
+   "sigs": [
+    "457qhHbVDtwt4YrnxXDGnxeKydVVrDiiBX8QEADgZDrCdmUe9Ge5aEvx8o2dx7sUJsj7k3jMXdqHfYJiDJfAjJoN",
+    "2V9YriUvCsFJ7NCzGo1fUdwznvxwzeuf3vaNBx5LUvbxUhb6YahgMRjovbcTp74n2gDXxaKShkV699NrRv3Avqq9"
+   ]
+  },
+  "XsEdDDTcVGJU6nvdRdVnj53eKTrsCkvtrVfXGmUK68V": {
+   "devnetMint": "2QhXEXm9foJfopx73RbJ38mbTdqHkQbQ1tLrFDBfv2J3",
+   "symbol": "VTx",
+   "issuer": "xstocks",
+   "coingeckoId": "vanguard-total-world-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3esLURbBimYTYspWmNV9GQG2QQk76nokN3Q6qNRZi3GPAe2aMpkZizK1fGqhSW6dn1DgM844xsHJpWyugFCNGQnM",
+    "7Ge6AztbRJNgdk2e8fzjrNBxypp394MUhF1UxCV6G4UDMH2gwkxBvB1mWhsyASFMuPJsbVgLwvPYqR48ziZES5z"
+   ]
+  },
+  "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh": {
+   "devnetMint": "BZxKCQrWFxeccuHjhDz8iGmdaMBPqrKj4JTC5RfmCEtc",
+   "symbol": "XOMx",
+   "issuer": "xstocks",
+   "coingeckoId": "exxon-mobil-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5YxaFTKWBKFfPc2sTBu1KcPjnFRCN79db45Gz83sKCMVCnebu2aRfui9L9SxeRUSNxBnE8xJ61GLuQxijTSHNoEv",
+    "3p8CGsEUuHGrqkUWosnmwLKYc9vjfpTVJuL2n2M7MrbFACkvNFHxYNFuLhqpmYUyst5DKTfB4vVmvtyNpR5DxRdn"
+   ]
+  },
+  "XszvaiXGPwvk2nwb3o9C1CX4K6zH8sez11E6uyup6fe": {
+   "devnetMint": "BycTZQFtuNRuhSMXhC7athh5wiLYx88PvaFAYqVuJ56D",
+   "symbol": "UNHx",
+   "issuer": "xstocks",
+   "coingeckoId": "unitedhealth-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2UtiAW3CCSgPsaX7x9pU4PrhZM1Ch9wwrjK8BJsEMyaGAWJErzMjtLeb2suyPdduCcNFtakhVaxyUmpixFimYeW8",
+    "4kdQ2TLhLu3fvJaJ9zZqnfgc6rcLVSyySnWYkyz9fK18gLrk27HNNvnCWKMusEcbKGCN1bPdTVxMGAgxncLew7iE"
+   ]
+  },
+  "XsGVi5eo1Dh2zUpic4qACcjuWGjNv8GCt3dm5XcX6Dn": {
+   "devnetMint": "CTZyR8jbW79u1BH9PMQU3TEbLiKqRxbVFDMzS3nbQVM4",
+   "symbol": "JNJx",
+   "issuer": "xstocks",
+   "coingeckoId": "johnson-johnson-xstock",
+   "decimals": 8,
+   "sigs": [
+    "xvik2LctsX7UnJCcPKiXsAR45naG5c9fUGgthSQrgJyEPDFa4gNeRRnbMCEcsGjJDAo2JKUPekBPvHqZyxRtGEe",
+    "5SKaADZdhYWJuPpQL6nw8cAxiRwwyUwC4Eq7UDFZV9C4ARxGitF2xm9otk2DaZPWvtCAhZ8NcsJa7YQZgR5sXqR"
+   ]
+  },
+  "Xs54CrhmpVp6uxZXwgSTegrRH2kShh88XFPzgf4BExu": {
+   "devnetMint": "9R1DwjXQebDpskfp37oqPVZ335Fi6zdJ7WUdMAxTiSJq",
+   "symbol": "XLEx",
+   "issuer": "xstocks",
+   "coingeckoId": "energy-select-sector-spdr-fund-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4a6QTeTGucPA8YefxYyKeXigWTMx7SSMAMdpvp53T82h2boAbPetm3WMGsDj4YZGCpca4ZxLdVuUkw8t1QXxVusD",
+    "3b7Qz4uUwyrpieDTWUBvUo1acgrkGaCnkH4WLAUQzNDrYWo9hMJqjNvkv2wTzVa12nm1Q9Q7dyQVibYcUaYiaaCE"
+   ]
+  },
+  "XsfAzPzYrYjd4Dpa9BU3cusBsvWfVB9gBcyGC87S57n": {
+   "devnetMint": "GFTbfrL1jm18dFjU9itAGp8ErFYSjmQ4FuVkxxmoDMuV",
+   "symbol": "NVOx",
+   "issuer": "xstocks",
+   "coingeckoId": "novo-nordisk-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5sckaxBGeBiYXkfMagvWGsAzHXDJrZTVQL2h9ZEWf9dEeLxrLaBeKXvqMvvskAzNiwhMqXRAkcsEYoksG4Z1t52E",
+    "5L5g8svryW17HXuXQKTGGxajfMty6ExZEmRumrFFaiZ9uA6YjbizhN95mNKsc2Sk7PugAPgwBmMqMFu3dh1RgjC3"
+   ]
+  },
+  "XsViHjyRbiSBskjizb1gszGTmZqtAH8TuqwJ7sB5AcP": {
+   "devnetMint": "YmnUiJD6s7C646pX5dReSdkM4sMhgXAzKaS8S99nf7M",
+   "symbol": "MRNAx",
+   "issuer": "xstocks",
+   "coingeckoId": "moderna-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3cwEsFteff3mEsouR8LWXtJZR9ZZz2uQiXL9dVa71L2xcZUbVwumY4GdV9YpkpEzzeapBpKfwQWsZA6rFWVQc4Dy",
+    "4vY7aYL9wHcVUGik47z3KoKCMhEhQVAaUASTq4nCbybHRuLr1Nh2EwWyiDei1qzo2d6kY6bEuk32jR4wGU8zgARB"
+   ]
+  },
+  "XsBeB5z2oA2fvaVim3rRbqHV4Cxxz9nNCjqoUtFooXY": {
+   "devnetMint": "FSD5Dz2n9odBnmEb89CaJ2bfdCkSzrxZzo3JehGWtPj5",
+   "symbol": "JMKEx",
+   "issuer": "xstocks",
+   "coingeckoId": "jersey-mike-s-subs-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2SiTjzUEUy1Ne8uBkMQ2v1718GsimEcQxxAUz1ppkQFNA5ehG8Fj7oHHXp7RSJGLuD2RQLmgnrmwxf1xyoC3wZWC",
+    "2FzoNTDMpFdo5MFdNgPKoSkdz4gAwf9wKMyvnKTJxxEfiARFngbHBwybBLeNUdhv7GpwvkyttvHLfc5zH298K7Wd"
+   ]
+  },
+  "Xs2yquAgsHByNzx68WJC55WHjHBvG9JsMB7CWjTLyPy": {
+   "devnetMint": "C5ivEV5ktrL32hYvm3gVXng41hMFarrKsP5Gxzy8kgEX",
+   "symbol": "DFDVx",
+   "issuer": "xstocks",
+   "coingeckoId": "dfdv-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4JZWBvxYrg4pqXnhRXGnP95aDqF8BMvwyYpfi2dKSiCXs2TPM654petWp7QhAQuWxbquCDJ21PM7YLBzyAUQ1Cd",
+    "3uL1WtTS9bmyDujtkJW8zyxzf6jixeNr3Nhav1xEv2hEjRTdmCKeYMgcA2n7oWQaR7d9uHTRH2XiNMm2osyLvxdt"
+   ]
+  },
+  "XsczbcQ3zfcgAEt9qHQES8pxKAVG5rujPSHQEXi4kaN": {
+   "devnetMint": "EUnVxfKwP2oBRSAcM6rRKDSwbPHsWmtfeEETnicoT14q",
+   "symbol": "CRMx",
+   "issuer": "xstocks",
+   "coingeckoId": "salesforce-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3KVJzHgUxBjJHcktfioFJZGsrJ4febxWsf45NuFUnSwhca8qA2cF85fL4c1qnPWiJKtuEHjWpcgg9KatChYTdmyB",
+    "5krGLvVXKdXc5CycWqbSCFuqtLE83P25PVDcnUhrdimzk3XAgNXtUS4PZfsfYi1i533aYWjYucR5CJZduX7VCyGC"
+   ]
+  },
+  "XsqgsbXwWogGJsNcVZ3TyVouy2MbTkfCFhCGGGcQZ2p": {
+   "devnetMint": "9bbR658EmqBUmyanA1jPhAbq5DPQWYMEXo57LiQQKqw8",
+   "symbol": "Vx",
+   "issuer": "xstocks",
+   "coingeckoId": "visa-xstock",
+   "decimals": 8,
+   "sigs": [
+    "X5ryRore2JXog82UagMpmThKxvBwcp6Pog4m2CxRYBDW5kpEVAhmTj1LJ3DUF4SWa8vLnB9maKwFDJ7GyfEcxpb",
+    "3s6Xw9inRVgqPgQTmDYnSGrYRytxQy5GDNspdrPKDBopvungP83WkgPHEMu2LW5YPMbyCDcmPtDL23pFDpbU343c"
+   ]
+  },
+  "XsgaUyp4jd1fNBCxgtTKkW64xnnhQcvgaxzsbAq5ZD1": {
+   "devnetMint": "BCNY1YL1WEEVEsocbpSi1hu9CWg2XeHqcisKudkrSY23",
+   "symbol": "GSx",
+   "issuer": "xstocks",
+   "coingeckoId": "goldman-sachs-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3esQ22m19ZHVRwV5Sau5bgwwpQZha4per2Hpm5Y1W5EDgbaDJMLWbpf46hEtH4FxTgPKXy1EhaHQWTUZXEynaivC",
+    "RtuHVvGqymsisG3rhWQDf65d3a2ounnW4YDTQZARxypJVRzhyB4XVqNbi7SXkGCLZWJSEcUoVNypP5TmjJ48pzM"
+   ]
+  },
+  "XsNNMt7WTNA2sV3jrb1NNfNgapxRF5i4i6GcnTRRHts": {
+   "devnetMint": "Hrmk8YVuXeeTinMGCrhpqL6xACThRmJiyBdmqCDeXn6r",
+   "symbol": "CVXx",
+   "issuer": "xstocks",
+   "coingeckoId": "chevron-xstock",
+   "decimals": 8,
+   "sigs": [
+    "WESVhDLx92RBkfEmURXua1GniYyC5u8weVGr5ZrjzJFNv3BhwqaYi7Knvj1VoLWiF8hUtHKW2TKo3RpBGZM7YWe",
+    "2ixa18w78Wjsnayy1bgPo4ChM7rXkHwf2wqDxRRNWx4jLChvhtMibDEd8mkbzMzUENGb28o5DQigJnWpmHJowxQg"
+   ]
+  },
+  "XsYdjDjNUygZ7yGKfQaB6TxLh2gC6RRjzLtLAGJrhzV": {
+   "devnetMint": "Feoj1yZwyZxdmx1yy1WTwWRdyfY2DEdE8mwjQUPXHkgQ",
+   "symbol": "PGx",
+   "issuer": "xstocks",
+   "coingeckoId": "procter-gamble-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5gguFd6M6x9Tidac1re7EPuTm7gqiNsZrgKT6QxDBXEh5fpTLdh7jcKB1Ep3kpCqJY8wBa8s7ws41xHHQyzpqLuB",
+    "47puE2uRSD2XmSjH6fMwe49nb2vMN2Yu6fcX9WooWxvy4Z7UfEXH69cF8vQUq9u8DxRbGL2tow2N8JPeMh52PTLR"
+   ]
+  },
+  "XsAtbqkAP1HJxy7hFDeq7ok6yM43DQ9mQ1Rh861X8rw": {
+   "devnetMint": "EmEaqpvCNBGQE2mExY83murWGddQcFwRzKuohCkve1h9",
+   "symbol": "PFEx",
+   "issuer": "xstocks",
+   "coingeckoId": "pfizer-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5AxReaeSUFnKuKB3MxVcsovCFMYodFPkuLprwjyZpTKnToeTF93VAmycxFND6BBG5zwXqS5QrQiA4Ee9hvX8FcC6",
+    "2rB2q3mjRqkPwnK9Q9braRVit2fxNA9UXGW7FwQ5Kz6h9J81T5GAtunAo7wjm1CrFfQtgLLueD3c4D5n4jFWUy2Y"
+   ]
+  },
+  "XswbinNKyPmzTa5CskMbCPvMW6G5CMnZXZEeQSSQoie": {
+   "devnetMint": "2ntz1w4dfLVHdqHEeuoB5nbjNirDQVsrF4nxdnKp7U46",
+   "symbol": "ABBVx",
+   "issuer": "xstocks",
+   "coingeckoId": "abbvie-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2jaxMuiwnx2Gjw8F9DQPELHdAdzjXrhncEQr69qg8MtfYEUCzbTWd8uW5zBAy4i4Z3wL7M8wstEqX4VgCo3ThnM8",
+    "41TbDydm8MFa9NF6hAe4mCP5GDZPEoV24GQRuK9MzoBxSAJo95X3TPnTKz6thT53iPozXE8j5d93jEBEfHKwU95d"
+   ]
+  },
+  "Xsv99frTRUeornyvCfvhnDesQDWuvns1M852Pez91vF": {
+   "devnetMint": "FKtZ8rpezEhciciKjGdtCqD91G3FhDNQBDtbG19JoWds",
+   "symbol": "PEPx",
+   "issuer": "xstocks",
+   "coingeckoId": "pepsico-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3FGHLN46CfPLeW3R6zogJsTnPtaUzjZSZEs8q8a299Hquzg9i6WmauB6nDGMrJyegZzSLNE137PBMXP3YRuZCxRV",
+    "36X5QwpDuyxcUsQvwGHcRUYH568XL8b75QuJz11Q1dUe8SrTpehEwdhNgGD92znfd2fDVcdhJvpyA5NFnHKttx2c"
+   ]
+  },
+  "XsybfiKkD4UmjkAGT2uR8X2sq9AWFtvGJM2KTffoALZ": {
+   "devnetMint": "K2FyS45L2jFPyJ4QAhkynPcUhvyGUg5yjZ6GbQ2grMS",
+   "symbol": "COPXx",
+   "issuer": "xstocks",
+   "coingeckoId": "global-x-copper-miners-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5WkBrLcnh25k3kxEFTE5ymGby5PLKKGr49C4ybUCXzSWLonHvxGDCwVwc5TxcD5B2RDnjCv7PerMJU47xh2xtqHV",
+    "3mihDnM1ZLKBRWeBNm6KSemutfNhJuQtmmBMkha4QMAo6LrsstqvYRkEgUc91ptyxLBbENmCaVuXEFkFJ1zmnnfv"
+   ]
+  },
+  "XscE4GUcsYhcyZu5ATiGUMmhxYa1D5fwbpJw4K6K4dp": {
+   "devnetMint": "EZezuUbJGsiq6hW56hLRPgZ3utTqzvPPWA96Q9pD3AgJ",
+   "symbol": "TONXx",
+   "issuer": "xstocks",
+   "coingeckoId": "ton-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5CFJ96Lc3rrco84Sm2rrcnekTsjK2SvxwV7CJ6wJWxmw49QbFCx14f515ge6v3daVhxy8e2DxHprPoJNXHmbbsci",
+    "24UJLXBGx19afCjUkAV1RApWRGq9rezNVn3aRHNhmzYGsdvvEusDBHe9tMEViawvNPgD6EPNHV3afzxBvrw7qw1C"
+   ]
+  },
+  "XsAsZLF4MmsvS1sDxRMrUz7REjHfwbC9UAMXSRBqgEB": {
+   "devnetMint": "BXzmUHbJoEknjgYXXaG47oz4CTf7UABk6gyowBSxRpgB",
+   "symbol": "UBERx",
+   "issuer": "xstocks",
+   "coingeckoId": "uber-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5dJ7euKcSginr8nUWFidYbQXiEB67ih6ekoofcNbeKgrQg86PULRtRnT5AmCQzrNwez5o6s9Ly2FPnwbdfRy7SMG",
+    "sQ3YZVjjJFW7CjuBtYa8mLaV25bjmrMCUENxWCNHjzLL86DBwkEwVaXGHoLB71thFLP2YiZjawJAawn4XcgJzmF"
+   ]
+  },
+  "Xs7UsqobM3EJgMeHwdAbmDBCZH1G5WTCjatpeYcCr8x": {
+   "devnetMint": "14ZK5x9VLzGi7DqyegVRnzhRropbvdiMpnNJJ9wGUfiS",
+   "symbol": "VCXx",
+   "issuer": "xstocks",
+   "coingeckoId": "fundrise-innovation-fund-llc-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3LHUpzcnQJuQwMCRx6qSzjUyWCV8CkrPxRADVvuhhcTALNjPS1apN6LwJNvUXX5ZP6oRm33n6uam7uqH5Kyt2PAL",
+    "3N4AG3rCzfz8QzAUGbf69uYcEceseGPcQMwxfG6QaXiYA3yo89pediVczj6nmbXay3bk5QYZVe8NrkGDLNYJzNqX"
+   ]
+  },
+  "XsFnZawJdLdXfBSEt5Vw29K5vdBiHotdPLjUPafpfHs": {
+   "devnetMint": "4bGQ4gAYEjmqY5ZvMEBSSUkiFC5p7twx6KAyCS3r8Z32",
+   "symbol": "IEMGx",
+   "issuer": "xstocks",
+   "coingeckoId": "core-msci-emerging-markets-xstock",
+   "decimals": 8,
+   "sigs": [
+    "GpWcipk2GBbGALkJRcWHsxX5926faKmBijiJdB4dEhGJv7qNvpoo2Za64Jj131KnU3KtYT128P9PEdycj2o6uBq",
+    "37M1BVNLssRredQjQBZAtnHTr272zcYPStaus11Z587qV8az21ZbN2bHSB9ewsuocEQEqJDBc2uAWvqahtR9QH9g"
+   ]
+  },
+  "XswsQk4duEQmCbGzfqUUWYmi7pV7xpJ9eEmLHXCaEQP": {
+   "devnetMint": "ExzGWzCkZSczY6PuSJeYp2Ras8tMrB4aSdskNAVPXa8L",
+   "symbol": "BACx",
+   "issuer": "xstocks",
+   "coingeckoId": "bank-of-america-xstock",
+   "decimals": 8,
+   "sigs": [
+    "Zaj6pKPg3V3EdhDBwT4n6ERJCiAH3RNjeDhhVMqVk9tNataPtVa9Cwo9j5XK1j2t9jn251SWGARePRGXZuJLUHM",
+    "4zUrdNPXA92MXrQ4cgD59yiwoi4SrAH8vMQSrAsz43tAzMv1hgWCMUX24oajpBTxCFNkWnGEVKK3JvReMWGQW2rm"
+   ]
+  },
+  "Xst6eFD4YT6sz9RLMysN9SyvaZWtraSdVJQGu5ZkAme": {
+   "devnetMint": "9dJcKb7dzYnidh74DLwN3sPFR1k8tbkVXdvAFAtgZ598",
+   "symbol": "PPLTx",
+   "issuer": "xstocks",
+   "coingeckoId": "abrdn-physical-platinum-shares-xstock",
+   "decimals": 8,
+   "sigs": [
+    "63yhU3V1xxR5R97cLHyQDN8VeoWgKs4C6iHUMLXnUkph9usYXNXyrsQYsvuXyq7ZjPcKTRjHQxN2GmfnyTZvdSqx",
+    "YsAs4hUo1WuCZvMb8qgFwZEqeNcH9kTMj5qafnejPesJoeb237bXmojY5Kp3WRmSLE7AX85K2eXAPQnuLV6i8Tk"
+   ]
+  },
+  "Xssu2cDLdZXZYrq17frTVrb3meumRCAzEf7pXyxoWVN": {
+   "devnetMint": "EX2H3Hq9g2SFh6cy9o2EP9sVCd9vGsDWfBxSNRhBoYzS",
+   "symbol": "CEGx",
+   "issuer": "xstocks",
+   "coingeckoId": "constellation-energy-corporation-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2hjMTiP5www65tYrWttS39i6YyzN2XLVutunaYPd3ddZWcRgKMvLGXn2U9qfQgTKmg3Rur3YWdDM8ue7DwWmBvfG",
+    "54NJpsvQnXNmbgtccQh4FNPAag1qeeKb4RF8gh3qoAp966pL58YWgCWNVg5mYbjLMzzvgQmtzVpguKTawANXtRnw"
+   ]
+  },
+  "XsJb1p4Ks6VFggq68JyMz7S3kdRfkqh4wA6EMyxi4DD": {
+   "devnetMint": "BvDUHvgvuKPE6WLL5NsPnBdrShJ3GSimdk1LVJqS3oEi",
+   "symbol": "OKLOx",
+   "issuer": "xstocks",
+   "coingeckoId": "oklo-xstock",
+   "decimals": 8,
+   "sigs": [
+    "32MedVMdB3kJTvXzLn1c4V9hVGXvoe1W8Y38j4EHYsGkLebYybiZ1ybyTg9QtUoQEWPxXgSmNFHmYtwPmEo9PApq",
+    "2JHpk3TjvoqJycJoQvhaHVnk7o9jbusDAReJJkZqFAgY9xmznmnxbPxgPhdoXtL68QKfPbojqmu11BnfVsafbNQN"
+   ]
+  },
+  "XsWAnFM77x6YvpdaZoos79R12o4Yj4r7EVkaTWddzhU": {
+   "devnetMint": "ADtTmnNxR2uKnTD95bZg4b9Jbh3qmMbupk9oGeNjTXcv",
+   "symbol": "SCHFx",
+   "issuer": "xstocks",
+   "coingeckoId": "schwab-international-equity-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4pCLvmk47XW1sqr83ctPqdaWdeFf9iMUx6YLiihT8Pxbof7w3Jmxxg1jkY82GXQ73Gv3QvHDP2jobsHAzs67vCb7",
+    "63ConVALuviZ3sfHBtqUjgMyHc4zst4XkQmoA5aEK1VhYQt45osUfus2xvgQVP2x2hoGsikR8tLBsmrUEwFjxnfU"
+   ]
+  },
+  "Xsq9sEQjYiUTSZ55RrbHAzVfz8HotwFGrqgxkgiv4LB": {
+   "devnetMint": "F5Nppjo8TSWJaXhAP5cKGGP4pz55Z9ztRFM6aiZuAVhs",
+   "symbol": "URAx",
+   "issuer": "xstocks",
+   "coingeckoId": "global-x-uranium-etf-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2kBNs9DUVXb5fSLJoTeG5Qcb1zyf59zzYsZrBYFmGpmLY8JZAY8TrXjvw5uMfoxLXh6WDcb9KxcihxaeUJo7tVYw",
+    "3PNyEh3PtdzfwJjuWTdLp7wQBGcu3xwdNqwgxENXxygsL8UxXiZ8RuCgVPuUiRQqsfkFJmX2j9k86AxpCtDSVHh9"
+   ]
+  },
+  "Xs151QeqTCiuKtinzfRATnUESM2xTU6V9Wy8Vy538ci": {
+   "devnetMint": "EcwTZZDHyA9M7tzVQ2UCTSMsPz9kKib7xbpBwMtw66kE",
+   "symbol": "WMTx",
+   "issuer": "xstocks",
+   "coingeckoId": "walmart-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5PtpeaU4MRat6hhebq19is8nR754syPD9ei46wKGtFKLD2NJGX6TyLbB9iKNWj67BsCUEgyHNWtt3MLZeNtbghet",
+    "7Dvypbzm4BPDD5wpgF9W1AotGzh5iYUUYoaJd2ZfwnmLiD6BkzJ3yK3UYyBeE92ZQsrAEcTDbo3KK8wjHzWubWZ"
+   ]
+  },
+  "XsnQnU7AdbRZYe2akqqpibDdXjkieGFfSkbkjX1Sd1X": {
+   "devnetMint": "6zRB7T5KzCHjyi6K37tL6GtA1jQFAkXoeheeiVzWGArL",
+   "symbol": "MRKx",
+   "issuer": "xstocks",
+   "coingeckoId": "merck-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3RvPx3EBEmHYedg1sD9eYJA6TtNTrFdDVv4XrH6BWQ4iZKryfMBrafC3GprHXhR6t43c1X4iCzvJnX8SNNH1U1Tn",
+    "4W9GXT2bHdHLcF9KvtQveezoyDSqNsN2T4MRnykfK2jyoYzPvK5ZHbyCDx1KxL69QFQPEwDfR1RWjdRpZ3He1CMW"
+   ]
+  },
+  "XshWQWYVp5ff8CrAEsGmLVKD47nBWi3Ygn5v8wXK27G": {
+   "devnetMint": "GC1m5oXT9tKjrG6Zmsd3jau7c4nCaF6ChgL5RCGDaVAJ",
+   "symbol": "PYPLx",
+   "issuer": "xstocks",
+   "coingeckoId": "paypal-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3H1fJpmqD4p2ahTZw9hY7yTQ2KdE2n3vSawqPuNSu9mtsf6tpKkCbobWTsfWWH4NwQqDm5tZqnfD7hLmbag7Copn",
+    "jEN1J2gNMD5eUTkJ6mRFRWYK8ENUWkENPFRrSY8f4GtGTzbS4bNSk7HM7hrP1FJtxXAQEDxfK8jMtDnKooynUeJ"
+   ]
+  },
+  "XsvKCaNsxg2GN8jjUmq71qukMJr7Q1c5R2Mk9P8kcS8": {
+   "devnetMint": "HFHUhoQ15tVji5HQSbUXK4Xy9nGgr6DzkRLnpfN6Z2iP",
+   "symbol": "CMCSAx",
+   "issuer": "xstocks",
+   "coingeckoId": "comcast-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5De8RgY9jjqUcoE3r8EFu3J6oj5NTqT5sJJMW98bkqv63g9wucfVWnzZPb7r3UYNXgkd2LuiHyfU869r7cRbxSTh",
+    "iw15NV5KLqYKdpp7LTbmKVNuMJzwuZDCtAwR6TGBuMhJyyLCkF3TPQgg3LEX2yHnHiA43dmf5fz5MtttSbYKqCH"
+   ]
+  },
+  "XsaQTCgebC2KPbf27KUhdv5JFvHhQ4GDAPURwrEhAzb": {
+   "devnetMint": "5yKhmQS3kMKvK5rLjznceYsvr646D8kbdadZNXBbvSHg",
+   "symbol": "AMBRx",
+   "issuer": "xstocks",
+   "coingeckoId": "amber-xstock",
+   "decimals": 8,
+   "sigs": [
+    "a12ngUKqcGxCaFWs9TR3dpE6xadqpNK1oCr294VqQYv4yMnHuGAQFW5BJJDRBTBp8dJiz1FHYa8ApAbw91Z1Aty",
+    "iPbDtdZN6DyRe1QRQvP3dCDAghGjFZvi4NXiuudm7aKW2PHLmQriWbptKEkRKSL9PVcDU7jZn4iyD5MrCdf3wNx"
+   ]
+  },
+  "Xs5UJzmCRQ8DWZjskExdSQDnbE6iLkRu2jjrRAB1JSU": {
+   "devnetMint": "73qVyRVw1wo62bCDGM63QL7NCWW7yWLcK7pCk3BHvikg",
+   "symbol": "ACNx",
+   "issuer": "xstocks",
+   "coingeckoId": "accenture-xstock",
+   "decimals": 8,
+   "sigs": [
+    "mF2TZAEMtsEwTThz1uNmPkq1XpFhEDxDKHcCNUmqnX7ydsKJ5KToqeRjS7JbXTaupftZgkCXmsb5u9ST9twEhEg",
+    "2JyP5T2HSjnMM2cAwqqv2ba12mKVLMT8J1rp35UF3AzvLATNkFQ5YmXGvH3D6oNYm4wj2inGa4Y9a5TSNwFDkfx8"
+   ]
+  },
+  "XsTTtPA5V19YwHKDv4xeVXNM6kdsQNJvg3MyWkRUckt": {
+   "devnetMint": "8xhXCDkQ28Npzauhzebrw7WrLcNgLhoZcKPdVZybbiNL",
+   "symbol": "PALLx",
+   "issuer": "xstocks",
+   "coingeckoId": "abrdn-physical-palladium-shares-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4cGGtu7Bj5tXtNwfwdrjxRVxFewCRzhzjaPSrUz7mMsm4m7jsnsdhFS37tQqPV7ns3fQGCGC5wykRwh8jCoEGXd7",
+    "2y8XzFrfGxuSZxGvsEBY6bKUD16BQtQVPaNnZyk2TBoS9DMihN8ZHMj1zvfu3fi2ckur5SzWbPiv4ZsTpm7D7S7w"
+   ]
+  },
+  "XsfCC9VL4DamVGNgdJpfLXB3sBVa158Gbx8sh7NzmTk": {
+   "devnetMint": "Eh7pbukv1z6n1HEpXvKKiBWJ6xktVzLcLTFeMJgazo4r",
+   "symbol": "VIDAx",
+   "issuer": "xstocks",
+   "coingeckoId": "vida-global-xstock",
+   "decimals": 8,
+   "sigs": [
+    "43d3UVzVL8mD9v14Qqvp2B5aYFrg2ZcR3WNaxRTWYhZvt4bQRA7SLfoWi32g4qjvDybUH3QFzoNASNGqEYhw9crV",
+    "4D7tvxYb8BMvAgHKQznvmLWrQpvDPww4pHTCrSMNXJvN2HFS3wbS9dEW9uz3WRp3m6EMhAxVJuRKatddy74rJUmp"
+   ]
+  },
+  "Xseo8tgCZfkHxWS9xbFYeKFyMSbWEvZGFV1Gh53GtCV": {
+   "devnetMint": "BbKXFwxiTK2LfqbHVzbShv5C6oUNVV4yW8Dj3X6Rf3Mk",
+   "symbol": "DHRx",
+   "issuer": "xstocks",
+   "coingeckoId": "danaher-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4gW7ezScTWmdoenw1MUsRez9SpxAgycHVoGfdhEN9YTi8TRhW7kU9AfMwJGFWaNAb1pyyWxcYwYbuvRhSvWkFe1E",
+    "4pX7moUmLS9FoUDpCMGzioZ3oNNFQxrHyBHR5ZX13VafNtRrD65Y6k9kxHAVUgYYNLq6CPuQ1CqUwyFDGoC7aMX4"
+   ]
+  },
+  "XsHtf5RpxsQ7jeJ9ivNewouZKJHbPxhPoEy6yYvULr7": {
+   "devnetMint": "6KWPBm9shfrXquiMam2qZZ2zZ6gH88REkDeSiK8MgtcM",
+   "symbol": "ABTx",
+   "issuer": "xstocks",
+   "coingeckoId": "abbott-xstock",
+   "decimals": 8,
+   "sigs": [
+    "QgpGppbjckspdwPKgySqXum35F8aiJbrV1oBtNxb5XkoghSejxLaYBFrxf1CcnLUH5qfmumSUzSikY1ufRZz5YB",
+    "KyrFZbLDYucy95EovyAXJ6K4hyZBcSjj29uKLwSkVPyBmaJhD7TKgVkHBQbVZ2QLUhsuhY54yw5wQZGchoZHRq8"
+   ]
+  },
+  "XsApJFV9MAktqnAc6jqzsHVujxkGm9xcSUffaBoYLKC": {
+   "devnetMint": "Gvdz8kjdyCJaYBcHPL4Ust5VTDsG7f2CwGBQQw8unQDY",
+   "symbol": "MAx",
+   "issuer": "xstocks",
+   "coingeckoId": "mastercard-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2rr2kjkShaWj7mU4p89JLhdPJi3nm5HBpt78F7Z2H3am7oFNx8xrRamnbEM7xuUMPgnVfbRxeWHGFH3KagTyNnGC",
+    "2tu2n5Woig2YJas8irERg666J4VmRmUvRsa2bKj48eM9jv29MXDixqx2c1X5mwCcKsMje2AcksmE4u7Gu3j4ezB6"
+   ]
+  },
+  "Xs8w8HvDjT1DxYeHzhSkRT8wYUahJB9kRC7Fuiic2Hf": {
+   "devnetMint": "DDB8eHNem4N8V8s36tRy4XaVMvGBXWp2KS1A5rUjinWX",
+   "symbol": "SHEINx",
+   "issuer": "xstocks",
+   "coingeckoId": "shein-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5vVWWXsAmzpjNp3xY64u5zhGHQYFu8DBMbHY4QKVmRDxxQZmWiWca25N5dvRQ2oXifiPeHSmd3fmJo8EafophQHv",
+    "4qxSi27FjfEihj4i3z7jiXLsMYWZDhYipWkoVQ1LyLufwqKJ3pkD3ZZLSmCSFJas2NVmDooxHgbR3Df9VhAUJmNc"
+   ]
+  },
+  "XsuwUbQSzCJN2wZabD1Gxf1MER2Ypa7hMzVMYB2WawJ": {
+   "devnetMint": "1o37q7skTu9b73NKinGKvSg6nsuz26aVfCFVekesz2N",
+   "symbol": "WULFx",
+   "issuer": "xstocks",
+   "coingeckoId": "terawulf-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3RmV2rahgoxPvt7dv4MRpMAvsLP6k6N2t6nRgfY2PBiHjyRnZRiBm3naZKydfqgsTojPp51USANJCrqcwjh4uVFW",
+    "34MhXS6ZH2DVs4JJkKcufNAn4jhdnUDjEmajMqZBSroony87Vrf1K34yUCSfSoT7y1fWeJHSQQcZS1GtEZxjQTrj"
+   ]
+  },
+  "Xsn3H7ACEpSF2ULxeiD6kW4jRZXpurh8ZPttyfoS56W": {
+   "devnetMint": "2MQLWr38xLATq73kAw38QLk6fQAAPq8DM5KqbygXSQeq",
+   "symbol": "CLSKx",
+   "issuer": "xstocks",
+   "coingeckoId": "cleanspark-xstock",
+   "decimals": 8,
+   "sigs": [
+    "55cc3ZDqKqmddrYVCnkAs6A3o2z2jcTRnkiCx9NkpFp3LSy9dzsEjtwPGGV3sjoNKB2v2JJ9gbhFmhDtMSVkq6VL",
+    "4NtYe8AQdfrsFc9KrRGCUKeaYNwQjwdRNBGwX6P4NNJYXTK9R5t3w2HTg2v9Fz17bvhXMjc9sv1rDHRQyupM9TVo"
+   ]
+  },
+  "Xs31mE5EiqjSHEaiX9QDKCN6NvSGCqpJ6f1FNq2wri5": {
+   "devnetMint": "G3cfibB5RHBYEHkiE6TrGeKTX1HhqqZkABxaaw216fkX",
+   "symbol": "RIOTx",
+   "issuer": "xstocks",
+   "coingeckoId": "riot-platforms-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2YLXtQX23fkLgRNu5mSrpxYZ2XRdJjNTtWbYvNWfQ6JB5QADFaMxq1MwzpZgwhtseiSWFhzJF9rXM7A9MJ7rV6Su",
+    "2W9kSCAhZuf5vhmdhdac15sXYrwHYpHVQCQGhra6ZrYeptDXFi5z9BxRKzWV5DFRjg2SEMLPx5yvEg3V9a6TfK7m"
+   ]
+  },
+  "Xs3ZFkPYT2BN7qBMqf1j1bfTeTm1rFzEFSsQ1z3wAKU": {
+   "devnetMint": "BbdJfCUzWrUShxb9bMMg3WuxmZ71MyfhKfb76eG5g8rE",
+   "symbol": "AZNx",
+   "issuer": "xstocks",
+   "coingeckoId": "astrazeneca-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5vivc9fwTHLHw8NVLa69EnyVSqE1AmraYjKvCE6knFaSTF7eHaGzkk9UGPeVudGrttcE8Jneu74SYXicsnHXH5XJ",
+    "2a6xvgdGkr3stdwhw9jaonJvPUrftRuWkE5mrp4i4w9CHb1HeUcXqWhKkfLcTyoMKb5S5J4N3cx8Vnf29mQUH4v6"
+   ]
+  },
+  "Xsba6tUnSjDae2VcopDB6FGGDaxRrewFCDa5hKn5vT3": {
+   "devnetMint": "5Fz7ca8bvzvs61YobBjb5Lsh7JsxtRcp2RjbkZP35cEU",
+   "symbol": "PMx",
+   "issuer": "xstocks",
+   "coingeckoId": "philip-morris-xstock",
+   "decimals": 8,
+   "sigs": [
+    "66AGjFPuLxJBpsmDpXJWBJ3YMxZ6Jru5YwHr1pBGHYjYawxZZoB313VZFD9tyMytGBMDWGiQQFFGit3GodBMqanv",
+    "24GSNHdq3Va5b7pcuwmPLEpr1yj5poxRxKRo2APvR11SiEDQZfFjZfhd8miZEiACHp85yR3bc8pgNjbS4ZqvTf93"
+   ]
+  },
+  "XsPLBFy59Q3hY59KLAJur8QyvziMF4xUxGTxXqXE7cT": {
+   "devnetMint": "Fw78E1xdEPqwDvuAFt3EsvCv6wjcXxBXsCoQRhNNgJ1F",
+   "symbol": "BTBTx",
+   "issuer": "xstocks",
+   "coingeckoId": "bit-digital-xstock",
+   "decimals": 8,
+   "sigs": [
+    "GytHckQ2YZucZnS91ra5r8iqgf6JHbca1emLgkB2YLtfCpEjxFZBogFricjR3MnTghNeQ5v8W4CE37n8WWjYPf1",
+    "4XykueEKFySrWGpGozF1w7C5MjHwozaqhmBgLwUA6SpwENRypCp8xVrf85TjsXLFtfC9igXEezjKMpMPuPrqejAg"
+   ]
+  },
+  "Xs8drBWy3Sd5QY3aifG9kt9KFs2K3PGZmx7jWrsrk57": {
+   "devnetMint": "3o3pDrh8hKVDuE5sTjdTnXZeGZdr25fvdsG8pShw4jBn",
+   "symbol": "TMOx",
+   "issuer": "xstocks",
+   "coingeckoId": "thermo-fisher-xstock",
+   "decimals": 8,
+   "sigs": [
+    "58okX61kbK4cXD1GEeAfLML12iSZMwQ3n42RjW2DE7rWnpqkwRbXMqhx5TYEWjyYHjNtNuVtVRLKYdrF7sFDYVhs",
+    "361GQ4hpAwUmidubPRGUDgbpTDoZuVu4aoKU7hTX4JFt1fJmqkKhssudo6v5er6L1BVYc7UtVTs9Wc9zko59CUoM"
+   ]
+  },
+  "XsSr8anD1hkvNMu8XQiVcmiaTP7XGvYu7Q58LdmtE8Z": {
+   "devnetMint": "B4jBRF5sXQTsQMZSy3VLGkFWe5t3LQq8G286ApxgwpqS",
+   "symbol": "LINx",
+   "issuer": "xstocks",
+   "coingeckoId": "linde-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2TNjZGq1fe7bqL1HF2zGBzG3J5fiswwqgYwgcWBMLs2tw43tzz8L1GGBni963VV67nsDy354BEW3or82yWEpTuLH",
+    "3Zu4hFYN8LdjV6swJyNM2GoDSsCDSUZzfjJDZEyPa6BuTwynAsuWFFKZgY6fBUudrFHPtW9sXcQghaLYEUdD9RgS"
+   ]
+  },
+  "XsRbLZthfABAPAfumWNEJhPyiKDW6TvDVeAeW7oKqA2": {
+   "devnetMint": "djBEThwhDKUk2ci3sV5xBXSND5VUf3jeM2nT9eXGUZt",
+   "symbol": "HONx",
+   "issuer": "xstocks",
+   "coingeckoId": "honeywell-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3eCefqvog1uv11RCnccXwMXVrFg9Na7CbsvGYBsgjPtwMGqEayvURwtPa8aFHkDor3iJsZqybEY9gUqeXWVkYBLJ",
+    "24CNEGP4UXHe8FK4rhSgXXtQhEJA83SxCjQtMJMYH9KvoGuSS7pqDe7FWvZ8g8RGST2hngZ3E6DixAKQGZLi5DbD"
+   ]
+  },
+  "XszjVtyhowGjSC5odCqBpW1CtXXwXjYokymrk7fGKD3": {
+   "devnetMint": "EQHZmXsosAEk517jaC2QrhNxzYwu3G6iso8udHcZ35qC",
+   "symbol": "HDx",
+   "issuer": "xstocks",
+   "coingeckoId": "home-depot-xstock",
+   "decimals": 8,
+   "sigs": [
+    "536XjHzFmjkBRjRmwtXrC61hQGj4DUni7mAmGaxRuFwqszxtFKgCMiXp5PXJhY93fMeg6vuGyZAWvN4pms9efGAf",
+    "5kQ9a5S3n7qcx2M63VzjzNofGo6Vazpiap25bcaHK9R7DMTjkyviuhs822PCTDtfcr757kYnk3jVLKK2xuNKK5bq"
+   ]
+  },
+  "XsDgw22qRLTv5Uwuzn6T63cW69exG41T6gwQhEK22u2": {
+   "devnetMint": "FWcs257FxY6xABT2fswRDaSaNxAkpfAryYoTSFPmS9MQ",
+   "symbol": "MDTx",
+   "issuer": "xstocks",
+   "coingeckoId": "medtronic-xstock",
+   "decimals": 8,
+   "sigs": [
+    "63sAP3T281TTRjXha7YPvSc6qanzDNDdrbJKDveD9AtCFxou6eMfjoEbz1ijRQ9oPNkgivsadYMGJFeeqvoTDPVW",
+    "3zovFvtfNqp2cym36g2oN3TVjsBHgQof3suf81K4j3qXY7C2dmzpfYYXrAtuSULE6Z2fHXz6jnu5QypE7kb8dn3u"
+   ]
+  },
+  "XsGtpmjhmC8kyjVSWL4VicGu36ceq9u55PTgF8bhGv6": {
+   "devnetMint": "CRi48rvir3p6uvB6Y3DdMrNFjnPMMCwT4b7fha2BP3GA",
+   "symbol": "OPENx",
+   "issuer": "xstocks",
+   "coingeckoId": "open-xstock",
+   "decimals": 8,
+   "sigs": [
+    "36HXgrB9n6eURQQiXyci2C3L8unLPQat1StEshzjZPw3WcNQDqBgGSxVvLNrkCKjF3ja64owGxTK4nbzP3cV36kY",
+    "jkfStiscCtfMpWmXoTX8Fmob6teGcKxnUd1x7rZsntPoHZL5L5sXS7iNunLBToUuWYSHiY91enS5GUweBfDadBD"
+   ]
+  },
+  "Xss5RAku5EH6UViFdvW7ss9xQjwQLsrs2opPMhb3k43": {
+   "devnetMint": "B3UXZBcoov3GE5SaRwuWmnrdCzHiCjaPpSf41UMfhXmr",
+   "symbol": "RBLXx",
+   "issuer": "xstocks",
+   "coingeckoId": "roblox-xstock",
+   "decimals": 8,
+   "sigs": [
+    "26oFfMr1cLENrmVbXxykJbEzUN4r4VzGw6L7YP9zGcffbYLD2FhgW7FvrBckzQxLeDzM9NM4uzT2PuvN2LkjmMjK",
+    "5EwbuKhwkMz3RNVqy4mLm5z6s8zJ37WsAafzjYN15qyAQeSfEj4f5xLw9s2PPDemHZBrhKiuSAocrwhudSh2Erfp"
+   ]
+  },
+  "XsvHMmbDcd14DHHW16PkxPGW7ks77ehxUv1E9Zmxgj4": {
+   "devnetMint": "6aKrDwNUMQJq412Pso9BmWpCcEBJmnN8FVAP36KpWiZX",
+   "symbol": "BTGOx",
+   "issuer": "xstocks",
+   "coingeckoId": "bitgo-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4MhSKWfLTEDbc9Uv4dwNSwpv2dbLXw2S6xhdyJtNGLu13XvFD5j6DrUJe2132KQYr4Mj2df7tKbjZaXaTVserPb7",
+    "4pugiqdewqK7c6a87iu182mcKFUvsq4Qx8aX6VxvQNp9AfgCDVuTZxYxgSZEF44dm5JGygtPWALEjEED6K7dkDRs"
+   ]
+  },
+  "Xs3c2aZenyRQwXjki5MDxJEJ2km27ef2rWQMFWx7QKJ": {
+   "devnetMint": "9jMdruhpfWyPyrWp1Crvyws5NBpSNcNeYHPMumWgoAUi",
+   "symbol": "GLXYx",
+   "issuer": "xstocks",
+   "coingeckoId": "galaxy-digital-xstock",
+   "decimals": 8,
+   "sigs": [
+    "4mgf3MWDDBkaEzvTuFDWDdy6qkxiU5QHNmmDASqdHJM9JRujTpNB2FTwwo7tekMw95xwBDSbPVeaRi7RvmHsx3Lw",
+    "rrxSojbo9C5f369KQVWficMxJsY55iT4icEnZhKmxsszdMbGyrLtK6fRhUGJWcQG2kgWcsKGLrzLzKVe3uhP9GL"
+   ]
+  },
+  "XsDZMGEU8zadWFCkTtPBoPWYcUX3JHVmghnwf2Mve2q": {
+   "devnetMint": "3rKBgysRA2htLDB7sHckXuxcB1hfimHfpoSMZ4nQddes",
+   "symbol": "ADBEx",
+   "issuer": "xstocks",
+   "coingeckoId": "adobe-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5DRCVV4cSznvLW1mRJVvn2M7vmMit3wve8tNPVFVVnKyWdBPfpj5PywRbHCSsH3ApRJKgctQR8hTXeJf57QDuFUr",
+    "5HQibxbUJQb9PdhXvj5oUgkN23d2FZP2BnwjGAuoN5s2tPhNnwNyLPqvUhgWYehdG5kY88d8R8LKc267198VBco2"
+   ]
+  },
+  "XsR4LAtaBgTKTRUhiijY1ba13nx4bepeEcag2Pr4dZ1": {
+   "devnetMint": "6Qqf3SRh9H38tsjcTDRVgXpXUNWnm7rWeT5q7VMo7gYR",
+   "symbol": "ASTSx",
+   "issuer": "xstocks",
+   "coingeckoId": "ast-spacemobile-xstock",
+   "decimals": 8,
+   "sigs": [
+    "BYMhqFxcbAnZpxV4wgY9eJmcq8CNhCamX6ZgjCTyRe11J5iUmp6N4Tpp2ari9ieJoRZWTmHEFPXxtuxW3KDQWZR",
+    "618LCHzPAy86E12FXD4EDAjK8rk9qiyvw5HHcYHAcn2HuyQ29hssJpCS9PChH1uKrFKLgHX12n7EPzxA41ddyQHh"
+   ]
+  },
+  "XsEoih2x6nZuUjFwzGoba6MFmtzCkzW2c4YAm6baQbq": {
+   "devnetMint": "DQZMCRq9vMx9JCLVnsCNTZ4wNcqRzu8u8d9XzfnhQcXu",
+   "symbol": "SBETx",
+   "issuer": "xstocks",
+   "coingeckoId": "sharplink-gaming-xstock",
+   "decimals": 8,
+   "sigs": [
+    "weRrJUrUESAov2QgnGHTXMVhhmFKsoCTJd69jbG3tG1cPBY6hZRkP8XMaQMjGSg49AHa7yMDZ7pjV8bEcR556hY",
+    "aSMk5wPDsm8BiHis8X8S4AHk5YCKHNviSVR5TcQsedzdBepTWWgUxHW8DVuewbCbK5Xy4cKsBmpmKKKYGZ9ff9h"
+   ]
+  },
+  "XsQ6NfzzLH8nspjrB9X8R2K64Zz7Tnxqu12juDiMPMW": {
+   "devnetMint": "GqymmRAJHc16cmGHApYHdbYJbxEWVwEMX7vHJ1FyJU3n",
+   "symbol": "PANWx",
+   "issuer": "xstocks",
+   "coingeckoId": "palo-alto-networks-xstock",
+   "decimals": 8,
+   "sigs": [
+    "33cVsQKj2ecfN2J2BR8tAaSuj9PiDjXtuybTEb4kzeZKhczVbfv6oyixL2RcoAoRw39pfGzbny8ei2SYdPbiZgKg",
+    "2yhXiRLQAp23ACKgj2rAr5TRzxfb2jNxkJPzJRpSZivV42qwpRJb4GKeLYVJjSHarfR7hmVFMHUm4qsit7ZKCqsT"
+   ]
+  },
+  "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav": {
+   "devnetMint": "6drAr7oBR3CHJ6iF6dquFibc53JiR2DkXJnGMNPjDKZc",
+   "symbol": "MUx",
+   "issuer": "xstocks",
+   "coingeckoId": "micron-technology-xstock",
+   "decimals": 8,
+   "sigs": [
+    "DSoirydtvfV7Nw75PSXrhmhH9S9tJEDWyFdYi2EBJFDHJktDM98jPtWsM1H5dFLNv1NGwMsAvU62qn2zVRp5kXb",
+    "UnPQpuCNtYiAEaVRs9Gw6HdWHK7sM39GZVPDvyAW6fZrxdos1mnnGAeon5n2iXqhdwsB4ARweKLHoAtcddUWtan"
+   ]
+  },
+  "Xsgrm4D6VBTfDx5bs7GNdjtmWDgZ8V79r3YpsYwf5py": {
+   "devnetMint": "6rkXHrLypDYqGsdp6em3unZVvHVdgZ3TpeDcdWJHPMxp",
+   "symbol": "SPCEx",
+   "issuer": "xstocks",
+   "coingeckoId": "virgin-galactic-xstock",
+   "decimals": 8,
+   "sigs": [
+    "3bDKnK1r8fUW9QTdPvKMvJ7v3vZMvpCUQH7EzwiCmRC8HPThhHNjrsBcmriThMacac2oU4b4UmWeNgiSKow6hg4A",
+    "CGM2V6tCfv7qfLJZDeyrrUhsxT1EACF4Jf9oJxmjnYLqPBnXTqWqUmzE5mrkEj7TMLv7xn7UhKgcH9P5JU9YsC3"
+   ]
+  },
+  "XsYMHtwJcWon5GkPHzdDbCCztKtKzEurJnbydxgjsqS": {
+   "devnetMint": "3Ge7fgcCxbZsrH7yEVUatSmwgmJ5FmvZoYUdMEsD7Uui",
+   "symbol": "BSPx",
+   "issuer": "xstocks",
+   "coingeckoId": "bending-spoons-xstock",
+   "decimals": 8,
+   "sigs": [
+    "5TRBfGSNdirfi2XjeAZvCMALg4hNGeAMreyfzua96ruU4kgdMevGRgPwHn3tTtg9rvPpLDpzCPeYFyXZrF1AeoUT",
+    "WFmeoXC1ihGNe8wjnxXiEypUDGDW89A76vG2qUhQ6rcsFbsXdwXu7bZQMZsEoZ6dA3nQKKhAVMWXmE9hZkqGFSi"
+   ]
+  },
+  "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo": {
+   "devnetMint": "J1c2qaZfix5wVBQbRyTJWFzTrZypAjPrz2Eh6dUdAZ71",
+   "symbol": "IVVon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "kBDpPrm46UvnD1T11LM4aNcAerxw7TTwng8dzbnVfjJ9dMhN5NHoFz2nbQsw4Re5yKPeE3L2QCSXtTKKbeadhzm",
+    "2e55h1nqUSEbZY2pufU65RR6qmb47fMmu3oUZcne8igSxRL226rmAaieqNFVmv4st776FM3piwk91bDecQehNc5H"
+   ]
+  },
+  "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo": {
+   "devnetMint": "HNNCeZLB9D3SVXqeQFeC9xurbtWua8fXBMVQ461YbwEw",
+   "symbol": "CRCLon",
+   "issuer": "ondo",
+   "coingeckoId": "circle-internet-group-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2d115SBCUEgz7LpRh3WfHLLNQKw5Ryz2UEzaf4TubV3CCdmPEW7L3mWYcV1JFdEMLtHyG38Yw5r3FDQJh1Vc4ZQb",
+    "3igUuBXBQ6uLzfpw4uqK9JuGmhhG9J4JvqyCZPnGC6VwLoy97WmmgKaEo6EKSqbMw8dv2TbZnuAYF3ZdLA4YphGL"
+   ]
+  },
+  "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo": {
+   "devnetMint": "5Cjc1RATBKx6YhfCNuvAeDjTDLUsqNQjyX1iGcXreQ8v",
+   "symbol": "SPYon",
+   "issuer": "ondo",
+   "coingeckoId": "spdr-s-p-500-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "2Si3HfcHjpGYV36bquzVZ83WRPS5J99vzrZdu34m7A1dk6hAGHhAbkQ4Y56CMUiiD1HNQj6dAL9Kiqz6GamWMP4R",
+    "67qhG437fQuLE6euTM773ewJDgwqrSudFwdnSmJ4TyA42EcY9RJUYB58DRtvGZeyYjJ7zaKq9MjGzdtYxcrXnjFo"
+   ]
+  },
+  "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo": {
+   "devnetMint": "9NXJDLh6ho6JhBHbpFHEEQ2dQoQC2uVSsz6vHUyKbwAL",
+   "symbol": "QQQon",
+   "issuer": "ondo",
+   "coingeckoId": "invesco-qqq-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "3PDyhPq1NNkTBMGwfV8x3JkcwhyyTooNNHrm5NWgXDJjaQ3b8tvp5XKoy3zs8Hyme3fXPVkUS7t3GyGSZsem8fn6",
+    "31Ku2GDQNHmFtJoCpmAidzbX21mNyo9YUmtDzD4cbyKiWcUe692BYLpDWfowbUJ3sCh2jY564jEjyxCAf8CUtENq"
+   ]
+  },
+  "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo": {
+   "devnetMint": "4TjbxVSiFCbYAcGQNafWQpfSqxZj9gi5gqv44AVbjeBN",
+   "symbol": "STRCon",
+   "issuer": "ondo",
+   "coingeckoId": "strategy-stretch-preferred-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5pyM6GLZEo3gTDJjJQKjD3wvZzqwnA1PRCr2adRxS18ZaXSSKJr17RYKVJFFyK5Gr77FaoR5PnPD1u6bKQDjzTez",
+    "22ATWC6faVq63jPfUWpU2kz9KBTmSzg54znvJjB6tL7RSLSthcNWzofTWvgNN5m7yYi7VyBk5DRgf9dq6T1QXjTY"
+   ]
+  },
+  "qr13tSwtPWKTgYQqf6XM8YoT5LrbFgacpVUupfEondo": {
+   "devnetMint": "7L4MB2jkLycoBCzzZH5pFEKyeobTMbS3yyCy3dp19bax",
+   "symbol": "BLKGRWon",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-high-growth-powered-by-blackrock",
+   "decimals": 9,
+   "sigs": [
+    "6Ba1nnbFG6rjEJ3a89gEftg6zSw4zSpavda3Jf5s7NA8jcdYxJS2aZh6mJoR9xyCKUg8vBu3FadCCALELNE2mRM",
+    "3kzeHRRoAVFCYBMMRwxWn5Bun8AiCiXCxmTqYQCFrh8vdAd2FSqR3WWThJc9zQV1KLiVJfVobLgDTSy2xm91ve9u"
+   ]
+  },
+  "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
+   "devnetMint": "5RDXwYGUeNfxRWUo8uHGUxdNavog5rgGDj39DX1vts33",
+   "symbol": "NVDAon",
+   "issuer": "ondo",
+   "coingeckoId": "nvidia-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "wSWgQDw5J1PEWahNmKthAysXDQXHbaeRt29t66j7MJ26RTBk3YJQGvhPZPqcCXN6HEDmVZAaLMmRbVYWSEQemto",
+    "36nwtNCvojJphG2vS4FGaodL8x7DZQ4b8kbprfFQxmcQjqxusAZDau4Pzac2xeaVJctFzmSAzMMj1zY9E2V7h8UL"
+   ]
+  },
+  "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo": {
+   "devnetMint": "EBcRW4ssVxtzFK2TmZZr61WMjfBHM1GP36LZReiDLkAg",
+   "symbol": "SGOVon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "QTDBgnU6JZK2q5KokNmi95pLybXMDimozbb2aCxPh7Cj5fpnHZZwMpCjToprzfGsX9ENm21z21TTSw9yHihm7UC",
+    "2nkVLbbZ8RNJ5npCpnsJRh7kNzXAmBY7fNUJaWJJtfpUDQkMHLrqbsfwBWcYyUpHgGSD8SKH4reWBNsaFjht4iPU"
+   ]
+  },
+  "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo": {
+   "devnetMint": "9PSz6oo5YHDSijDfCw4a5ynVskQ3dBCnas6bNoFv1xLz",
+   "symbol": "MUon",
+   "issuer": "ondo",
+   "coingeckoId": "micron-technology-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "KefHsSGMW7AE3jyxFoEohL1oJB4TodKYUwhzNLRFK1xAqoMojJb2TZLnqfWTr1kznMHfCWR2rLHv8FjjoWseAnC",
+    "4m81xPWcvcSRG82h5QqyzADeDqUMheyjc8HzEkTLmcyEuvMmLsj5ZWrdRtTKhM2FAdHr1Rjx3G2wrwsE34kxEWpy"
+   ]
+  },
+  "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo": {
+   "devnetMint": "FBaJcXJFDCXjUcENu6NZqxWnykvdhegt23zmu6hgdoGw",
+   "symbol": "GOOGLon",
+   "issuer": "ondo",
+   "coingeckoId": "alphabet-class-a-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "hGRcF47Rd5NuU3qj6YqsfGzabbo6QJf9SV9p4SLFqfS32fgqNSFPLn5SWZZwva1hzzu95NLqMTdcfjdCPkaJtKp",
+    "4azYg69fVnF7yWmg1v4TG8L4C9v9MLpQFFnxsnFUnYPXjgyALR2EWo1w4FtkJNMjhFDLqyoHDWhvwQMMYLBKtZDs"
+   ]
+  },
+  "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo": {
+   "devnetMint": "93mGvzA5zpf41SfzE3yshxQLami7bWwr5eEve5V5v175",
+   "symbol": "TSLAon",
+   "issuer": "ondo",
+   "coingeckoId": "tesla-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5HwHqySn6C9f9ksUkypHZw8yrPcH5xSFehgd5RNR528vYUydzQ3Rk1wKUkM95WpAm3i9oUTYGPBPVCXz42kHNWTe",
+    "4Rsqqw9RJz7LBJYiYH5tUQM5rBVbdTfNZVcBNm2sALxVBddQptfnU8NaHxx1uMYmyFBKAZHypWNfhazHTztNNXYC"
+   ]
+  },
+  "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo": {
+   "devnetMint": "5TdZVPmhiFUxVvZyzhv29dkZx9Q8DDHPHqX5PRfmwoDf",
+   "symbol": "SLVon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-silver-trust-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3rHBz9poNLDUGtmnNsPNAHTRVDdpeft2UESp8KK1QUUXjwP7oLoFHfo2gNyUVEZDEnfa7Fp58NkNdh1sAUUbsqKb",
+    "4Qyq9ZA4HoKrYgzwoeiEHL2dtSQbZDLHwXUXAhTVfcdTNLZjK2cPhtZSVD6xXEFxfm1H2cmxqfxPtbmLWW6UjQfK"
+   ]
+  },
+  "pvC4ogQRN4QtVwEVEB4gW1WADLCFkcTNuxvYVixondo": {
+   "devnetMint": "DqWjG9DFFEgC1zQKgPyzzmC1ZYPZL88T39kEfQkJyxsr",
+   "symbol": "MAG7Xon",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-magnificent-7-and-crypto-portfolio",
+   "decimals": 9,
+   "sigs": [
+    "2Eez8wekKghgE1b7fM8GJUW4WXWWf4PobACKWqYhhFhLne3oaS6y1LxUMbZUZe4ijkz7z9WkJP8SNTPgjdQwX5cQ",
+    "5TaBPoHGXJpnX34xR3YsvcNBBF3gSenGmV54pS8AXPSKA2LZg16ARVQkwYNj56v3qsWqdazTzXWxaxTesxtHUUBd"
+   ]
+  },
+  "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo": {
+   "devnetMint": "AqZ5dSddNF9TAjwdX8H6eWHvRfhUrFKEum3YUMVXHoAW",
+   "symbol": "TLTon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-20-year-treasury-bond-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "5asNUSbc4iESwZmACyDyriQHrAN5dtJXz31JgZs77PAsemuT6v9zoRNo93WvAidLuRtt4x5txtAKgi3Wtpv5qwBK",
+    "3We5ZidRon44P4TeAj1p8w7T5Pgszia73bJbKRC7jaix4Mz4DsBtoANMgtfcJ1hQMKToqnnCCMgfCdcjDokHfqc8"
+   ]
+  },
+  "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo": {
+   "devnetMint": "2efyqo1avAiiR6pkDanHz4GiBYnF7Hvj9KDXtQikUcin",
+   "symbol": "HIMSon",
+   "issuer": "ondo",
+   "coingeckoId": "hims-hers-health-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "orXv7zpNpSBydvP6X3EgEsQ3P7EYLBPp1Lx4PeifPfkCXG2M2zW19DrKjao3qVQsAFKkmaV4FdWHHR5Dd4TwVvf",
+    "4wwaTQvQeNJ2r4CiddYL48DqekVFg73jpNhDAzpFG5ArDeo3hzAH47eY7vGpcJkWNFCZqv4h6PJnGtpETde7RvUu"
+   ]
+  },
+  "CPcYDPoNoD42Yqvv2kKfB93RqL73vxnXEoRRgqqondo": {
+   "devnetMint": "2XADpG7qv4G9ys3q2eAnh5ZzASJVcBTPs245Eg97Rj5V",
+   "symbol": "BRAINon",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-ai-leaders-portfolio",
+   "decimals": 9,
+   "sigs": [
+    "cQuVv97UeBL5NM9Zh6pKkYcc7dQeAr5V7bDhXx5rxFqYAfULGBDnBQcmEff591hjJWcFeAXNtxctFUsktsD7rz5",
+    "3ZWZdxYGhNKPtFsDJYppeZjuLaNvgJZYKk27Fs1cuBpZE2Us1a1Ec9bhEEwdAWYUgvYxXWcuBW2SyHgBdriXf8dy"
+   ]
+  },
+  "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo": {
+   "devnetMint": "8yjs9wdUC44huW2FEVNH2o27LgRxNn2WhK6ByZDJJ4GT",
+   "symbol": "IEFAon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "emsEAQHVkmyaByxfxfHw4Bh531e3ScBA8X1g2e19DqP9aoe3fKxJkWrN8sEW7QXyC8QHzL1iSmaiwiwVfnx9PRi",
+    "5mmuytT5oNi5bHpNDT6KrvM8YyKu6JhWrvLgVDaTDcndXRxH6CDbCutYwrcY76iZ1rZoHE2kaZ3UPCkNb3cu4dSo"
+   ]
+  },
+  "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": {
+   "devnetMint": "ANQtdQxhqeufTrtNvuj5a7QvcwKWHiFYR8jg57U8yBkc",
+   "symbol": "ANTon",
+   "issuer": "ondo",
+   "coingeckoId": "anthropic-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2HHdg6zQmGQ3AXN2mY9w8ED2GqD3LcwKktvBFEqCiAdV27MhYR4Fm4wNJzbpKBonZxFV87yFYLVVSehgBp6BnGE",
+    "4kLedRX9tpF9CNhN5HBjJfVUoVJ1pgbNvVnZaPuUzLYD2sAGwGoJWiyDECayLykhxCLnoyJ1rv2pMHxrua1Nf2iT"
+   ]
+  },
+  "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo": {
+   "devnetMint": "24QkugS6CfpFXsP3SPeNw52j2YFDHVbcBvjU3ciXVpfW",
+   "symbol": "SPCXon",
+   "issuer": "ondo",
+   "coingeckoId": "spacex-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "UtfckzM168a595Nu1TeSmngEUg7VDvFohctb5UrN19TMFKqKwSZemuU8NE1saPtSErbhoicgha3SqNY1sSR5V9C",
+    "taTZEUewTVFJ7DBqLmyonFQYdF92GvskYndh4WisxYJC46HpPXZbwN7ruJKfRkZ4fiSM4MJw8t7d5tT5NUGT3tP"
+   ]
+  },
+  "13qTjKx53y6LKGGStiKeieGbnVx3fx1bbwopKFb3ondo": {
+   "devnetMint": "2F5dKF6h9tR317UyUyN5CsPJGaMvwz8czMQTctZyaLdr",
+   "symbol": "AGGon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "FYyS4vXDcXUn1pMmWdufvv5CTqFpw6Ty5zhNmtPm9yccpJzQh9qGMapoUYLRKb7LfLvB8xLo85k8wJrCLe82kTc",
+    "2JVMbBiPTor79pH9eykaz4YyLfugQg8ixdmJPJfVvxahxvtXgsirQeffpsdUH2oSGcQWB2QjeayAHsGLwXjx3RKJ"
+   ]
+  },
+  "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo": {
+   "devnetMint": "A4tucEkLbXFJHCapTmvFaiyg4nShiFkPoP9iwc8faWpU",
+   "symbol": "MSTRon",
+   "issuer": "ondo",
+   "coingeckoId": "microstrategy-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3QteVURBkvnME9AYAwuqmff9icpGQSywAfXWCSDjG1H9FcUZd32eYV4ibRgYQKNgCCito1agGhyb4uuEykiTiKPY",
+    "2fHbfa5RPKkEoq5ipcAqFoKenhdE1G1aYrMQ7QELmoWsRCmoRo8HQMfAmG8bMsQjSFgfWRYzDbLbLLBPoiUZH3r6"
+   ]
+  },
+  "g7vMfs5FrR8JjieeGC3c9sJaYPp4G3jGPfF4tkyondo": {
+   "devnetMint": "brz91ja89zCsPxVikcn5PCgRJz4g6M4ZryJsYLVjEM6",
+   "symbol": "DYNFon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-us-equity-factor-rotation-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3LK6HusVaJ4LmmYvAuAwT5FvMGXuYJzabNfj5tYs4hTXQCSiHENNxg2DHUarsAV3Nk4AuZ4ttLKtbqEKXgciSWkX",
+    "5rXnKSt4BH1aRfDdLyrc6aAJndXmKLSUWAN4JjNhYJC71p7WhoFHPDPAfbRKZQk2PaQTagGjjcuFQdEdaQ4BEjUt"
+   ]
+  },
+  "CPWkMURVvcnX8hGjqCTb8i5LkzV3VSvyk7SeJi8ondo": {
+   "devnetMint": "Bmo21ndAhmC3UdypM4R4LwRZwAoroH4JsXM9Jcxwg5vy",
+   "symbol": "ITOTon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-core-s-p-total-us-stock-market-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "2sxAjePJFr8RWgQo8TkiSdYdvUFtiSsNWWkQUZ9wZBdc7dxssp5LxEUhrtjwiiKEPL7tbeShVsYZxn2enZM4nrz8",
+    "3RB4QcBJBRBSMoqZJcDAtB4mf6zSs9w4x11ug8RPc6trDKPRg7eaoWDmCMR5jtNRzt4FZHcxorJ2LvPjXVjxQ5hT"
+   ]
+  },
+  "gNhrgh21pQozQoc7YtvhdKF7eJnSKwWa9dzHnaxondo": {
+   "devnetMint": "BWcao7o35PjfQnwp1eD4nB7vkEacYmrbd872GMVaPwbW",
+   "symbol": "COROon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-international-country-rotation-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2wsXAMimWo5QHDCmEm2TirnsiF6QAWYJzorBpZuURw1T3C8yqaPDgrd7NCK7mM14NqtMyV4pmwHAsiGnAjDVfbY4",
+    "22sNmgkWThXq1cqkmV7nmGzdM8xiWaVdMVZWxU45k38ptjkXeFkEQDm6Dg7nkz11oNdoYU6fnQu7vrXNsiaKc1ef"
+   ]
+  },
+  "AbvryMGnaba9oADMZk8Vp2Av6MtczsncGyfWaC4ondo": {
+   "devnetMint": "5N3H5RHmLgVhRebj7azakm1VjektwqDv7cwpriwMnJAn",
+   "symbol": "EFAon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-msci-eafe-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "4kPQ87G2Z3hkrzFsDncYCMcwaH17E8cqb2XSrmWGWAWa8UT88Mr6LVtPY35fB2kdRKnP9mHTH2KEybWrxoKLhmPn",
+    "8sytWsbk89Wp2XvJJLe2BebB62bQLxPgChdS4mEVvbUGZrB2dopyxT5Sia4EQuc3uNevumWvSqfAEDjDcATXJzE"
+   ]
+  },
+  "k6BPp2Xmf2TYgrZiUyWfUoZBKeqaDbvPoAVgSx2ondo": {
+   "devnetMint": "3xAEKjQVYhueswzRL1boFfWM6ti7N9emFSGZ9bG6gnZP",
+   "symbol": "TIPon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-tips-bond-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "3ivFVDZArfRD7W1gW7YSCrMP5T8Dmbn4SXQBWwmYdTERdbtJBJGn8VQSE6h9tpb47LCbzG78sTi61Uqrg3eG3acS",
+    "52Uw1BpZ1YvWkFuR17sC5Cg2U5xmndiTnHWV4hzhaBPWY5U4DhcayWAVPrmvncjXSUJtsCztyTuDDyfE7zZZerqy"
+   ]
+  },
+  "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo": {
+   "devnetMint": "CFa3x2LWB5LFmLUF2Xqn4WoSqtY6RQktNdeRCC2BAUsh",
+   "symbol": "GLDon",
+   "issuer": "ondo",
+   "coingeckoId": "spdr-gold-shares-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "62vg2gfFzgeZ1qShJ4yjQ1vXi1m7ubKSck8RhTPUd7b35ANtB5jt7W4ChuRugbHr2MHveFCUFimRQgPEgWcywdwq",
+    "2ukDCYDgtetuEd56Gbqzr8PPfjBLnH1E2bo7eWLustVu8UMxk6xP2tjhnkzkVX2rwNQWiKQpDWSkNR3KKfv1M3zQ"
+   ]
+  },
+  "MH63ApKFAH68mTP8M5ofkioN6AomPCV8Ar35dtRondo": {
+   "devnetMint": "FQEMR2kdx2MUEah6nnAd9bgDRrD527ZSF5hoApubMZVR",
+   "symbol": "BLKDIGon",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-diversified-growrth-powered-by-blackrock",
+   "decimals": 9,
+   "sigs": [
+    "4EMvpAYjfnVhpDNziSgm9HbMubZhty9NQBmYUZRYNofTs34ZZGvgX1NXxYAXHM32EmVGjDBdAyCBkWadQ3SysrrS",
+    "4rMQBv72KmuZty9NBua9hrNKrjMrcV1nepLcExWuwwZLqbisbW73TcAWsJJrqqMcnbjBJbkHk5HTWfmByLC2cny"
+   ]
+  },
+  "14Tqdo8V1FhzKsE3W2pFsZCzYPQxxupXRcqw9jv6ondo": {
+   "devnetMint": "7jhhceTXc3ETPQkfoqKYmgEZhACVyLecoYfpGs7itTpe",
+   "symbol": "AMZNon",
+   "issuer": "ondo",
+   "coingeckoId": "amazon-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2LYdmEVJp9TUvtNPHjMYvH957efAv2gtMqqtEAypPEG8WkAkLUFg5kAwUbR2CHGfYokvHL6jUajqhzwHJArxoMKX",
+    "3XHjuRiL5VSpk648c5hrbbrE7AwbYF2ogGEBuHFhCp3vfatL2scvsBSGbYNj8rBDB4FbHe71goYzoArbhprQfq3P"
+   ]
+  },
+  "mqL8yXQpeSvc7NgrAtLLPtRvUiWyLoG5RWLv16iondo": {
+   "devnetMint": "9C3qTmdxmoh8ek4okEupcGkjeKpPe1HwaepFhUH33fMC",
+   "symbol": "SOFIon",
+   "issuer": "ondo",
+   "coingeckoId": "sofi-technologies-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2qMF5CK2YGrrmqkudDqUkCJ8tb8RiZVaxCSHAP6JfhMqJ8Y2YX8U1eE1ydAkJbNbQyALF2zSqE1zzYeGyDiN8Qu4",
+    "2JvmZxWG1LMi9LTgcQQpLgP4FUhQg25qEo5kUfw96TGvKGWi27EJuNRbnKL9LudaNE1u3pA8dKCmrkRdj2vxJXLE"
+   ]
+  },
+  "fDxs5y12E7x7jBwCKBXGqt71uJmCWsAQ3Srkte6ondo": {
+   "devnetMint": "GGoMqrhQbX62NkZVefCEjSYkRmHYNN6udUEJukRwJMNy",
+   "symbol": "METAon",
+   "issuer": "ondo",
+   "coingeckoId": "meta-platforms-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2YZFqV14BC3c9NNUQESkBC9tMzB51uYvqd1wnmaUQPd4fGZFvBLLWZuC6MQdsJbJjxdFgzAaXU5ySK41Qcy8mvm6",
+    "3p5jEzWRUZF9MiT6nHQcmYJMg3ahZYADpQg1uiWUtWMNUBC7Mm8iyEeZ2MaJzb5bUnxFFGhab7Un15GG28XeVGAu"
+   ]
+  },
+  "cdVNL7wK8mf1UCDqM6zdrziRv4hmvqWhXeTcck2ondo": {
+   "devnetMint": "2mKurg7qqBa1hb3RzqBoEoQfzgKgbCpx3gHmLwqQW8re",
+   "symbol": "IEMGon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-core-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "2q4XPio8NkDuoueuuxYzMc9Yr6XruMPnVDiqUv9fpZVc9Ncw8qVSdMUniT3WNMG8e8QpZajyaV8VxpgkKuqMvSqV",
+    "3EoK6HuSvRupQrQjeyVpEQkxf37E8YV3QTUmZuF5HMoUie7mMV1samn3ExPMVk6YnWrhGMH61wiwcrc1mYLJm8Li"
+   ]
+  },
+  "dSHPFuMMjZqt7xDYGWrexXTSkdEZAiZngqymQF2ondo": {
+   "devnetMint": "4dtrtoDdgP2NGtFfzWokeEYrxnUszQbSo2ahjq9JcS28",
+   "symbol": "IWFon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-russell-1000-growth-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "4TQyiKyiehBrqK49CtTZG1gFAvzaHQhtNBRTrSxEXVz4sbfgvvmjL79vcMBbXhLzpbnBb2KboykfdY7hfSFPHgWT",
+    "5UbkoSuAxt4kx9fArRpY642z9VYcGcntJoZzT9E8rDjwxn11jqoa15hc5k3EWxxVavPMXqEG8sr3AGBBR3ZxdUp2"
+   ]
+  },
+  "PnjETBCLC318DRejo9cMQKAmET9PvW8AEFGWMNtondo": {
+   "devnetMint": "AU7MjCPAPQaPzLSP9XLvJesB6i42LC2MxTo7zHxMDbAR",
+   "symbol": "PDDon",
+   "issuer": "ondo",
+   "coingeckoId": "pdd-holdings-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5HZh9XTsKwwx3CqwKwof8WfRGkpLSBs1CuoY46m5rQdq1m2fi1zGpE1FbRZRcdMahn6zUXhksSbgxJHwRU3SyXj2",
+    "QFRCQzFFujLoDHKe4VgQ4YHDYzNku1FYZDKECZrVrgUVgqGLdLhJoGJar8RLc6y6fwRhx5kZhUs1qjpaug4mgRq"
+   ]
+  },
+  "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo": {
+   "devnetMint": "DKjNK5aTRLKfG5yq8sxXcLGN7jCrWwnxUc3eQz3STtaA",
+   "symbol": "TSMon",
+   "issuer": "ondo",
+   "coingeckoId": "taiwan-semiconductor-manufacturing-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5dtuqpEU6q9RuFx8Zv9KkcpZgEQAi6GxtZMDHhYX3uamoyveFdnGvgUsYT2godUzbTCxRS6M8e69dq82PHPtFSVG",
+    "5Ur3ED4rpFSqi4YauusXuihE2wtzf6ow9mUoUHZyafPJTNEzrPzPPGtzis67FVhcKiToqhEP7sretkgNkhgZaY87"
+   ]
+  },
+  "g4kT9HEg7rN4e5ZaEGHmzpkdM8qMbsZSHJojKeCondo": {
+   "devnetMint": "c3qHZVg2r9v3EdCnbxN4EvzFoYN8jykhtQX6QXPrXJH",
+   "symbol": "INROon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-us-industry-rotation-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5sKcHUCNd4oKrj2N5xJnroFo8aNJftCgdcigWo9AjfAyyNpY3mUC4DGWks9yoFALP3s8GUzWuHJuYQmDVYcjx3z2",
+    "aJZMq5SdzGP9Tu6zERYgc2zA8dr3z1Z6BLDJc8aU1pe3Y1iaepdTT8Jt4N4mVRkdZpAvkxgGxMxnH4w1cmzBkCe"
+   ]
+  },
+  "bBrSYBsz4GncqiyGzVL4aVrhbmWY3pFHdkxshTpondo": {
+   "devnetMint": "4wdVfKvnKYPbiKzAkaHhTHsmiqunsfFf1kTUX2TZbw7K",
+   "symbol": "BLKHIon",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-high-income-powered-by-blackrock",
+   "decimals": 9,
+   "sigs": [
+    "2AgjBWD6pdjsMZNzEaUrUJifs83HWdvM2UL4YJbXamkhXiNms6sz3SFqHkWremPYCzJUAWWGouuqMCbftVYwCZCF",
+    "5ac31noyfhPRtcxofnVsB1pn76fJJgfAbaAmSPqc8CKsUxaN1Zs2H3BFjw4iNbKRKtk8Sy2nWrfmb1LMvP5s4rPP"
+   ]
+  },
+  "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo": {
+   "devnetMint": "8BtVYfmipNG3eybvTtEbg9dczdtZpgSR1N132uMR1Ndd",
+   "symbol": "AAPLon",
+   "issuer": "ondo",
+   "coingeckoId": "apple-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "VDR96WVLVNSo7uqP3uA1Lzb5qHsX7QTMBdaQ6LFh5LTTjdy2wZx6TmfngqL83uijiEATCtUmr2zCcQrcYVy35XY",
+    "45XavBi9V7DqgvXLN28bKkgKscG6hM9f2P3RfQRerHxEtSf3dYiRpiDnKF7kTpBbzfrDvXhny8mz2sW1qQxxy5vY"
+   ]
+  },
+  "g3jQMP79SxnH1KisVw3C4SBpa8gSbPAocNJruJFondo": {
+   "devnetMint": "GEfdXtTH5oT52mnKyPU9hRK7kFasS5mnaq2HSihzgSbG",
+   "symbol": "BLCRon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-large-cap-core-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3AgyowQjwCZ2gsHBzA66wGJheCVtLthgWGDtHrk3SpqP2awn6hXKG9T2VoKZV4ThHTp66rABhGJbxhrdFeyeNnkV",
+    "3pkP1UngG6zj8sNkXbWXCXVMAmnLstQ8qKw5T7ZWDLZZJTEySfvW83MVpfTgcKFU59Kh2etp6mXSHrCe2wpqmDck"
+   ]
+  },
+  "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo": {
+   "devnetMint": "J9RZ99kf8E4sC8vGD1hoWqjXJQK7YGMDxmueNw9qr6np",
+   "symbol": "INTCon",
+   "issuer": "ondo",
+   "coingeckoId": "intel-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2KKDQyzYVJ1WzpwGmPwR7gHmtCJshtoct6hM9xGwVLtyVEEkaAeLUrPFdRtWtGaLq4w1rjrSYuFBLDDBv6K1BhDW",
+    "pCqMDHfTXdWDPoDkRjpDrvAMFaSGbGVTv7Aeoa1bmcNkmZwu61oi2rSG3XzDBSuUxEbLCRTWGPB3UXkPxM4KMEC"
+   ]
+  },
+  "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo": {
+   "devnetMint": "GvTGQpmzaLj94BfoGMtpPyjmjSbvhtZ4DMHysuW4Zm4i",
+   "symbol": "MRVLon",
+   "issuer": "ondo",
+   "coingeckoId": "marvell-technology-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2k1nF59K5Ms1uVg2VyLLd9vhBgR7gdszYUMhvqg3mepteDy2LcLHy2ZCV42zM97gXdeLwrgmyje9vxZJMfRKQx5s",
+    "4gMd7H7xEKPXJpmAHqfkMDBESthFkqaEQoRZmMeXE4kXTT3Zp7rPha2edoZY9yhiQ4vCqmj7yMGjgEazKLbvffsc"
+   ]
+  },
+  "916SDKz7y5ZcEZC9CtnQ5Djs1Y8Yv3UAPb6bak8ondo": {
+   "devnetMint": "J8CdbqYgg6wRzvuVY7xkbH9BfufTQKs1FmJVDTK5k8LA",
+   "symbol": "EEMon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "4CB6ik5J9smmjQFxKdbMFxLebnR2kbCndjFn1WihZUhw1Fxc2jZWzCEVy9V81U5LSgSvebJd7zNvjTZgp85UHbFZ",
+    "4YQtkSFmdS7F18YzYetCpj1fdPc5g1WWcadztL2YM5KHT9AZZJKPyqYTmsULUuDe7V31P5GqhiMNqv9h5x3DLCMw"
+   ]
+  },
+  "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo": {
+   "devnetMint": "5Cuux2VPaFYRz7e5SCBEiAUPPyxL3V5Ubvbkj2qHRuhJ",
+   "symbol": "BMNRon",
+   "issuer": "ondo",
+   "coingeckoId": "bitmine-immersion-technologies-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "3PXNHZRcW8cFikRX3iSTcgCagV3gBcSa5GAHQM8rM2APmfWUuAKg2sqiXSVutJxJue61D7fXRTwuLPcispW7oiDU",
+    "4NVA4qB1gbtUwh1PH7fkAmK3ArkPFVEL1f31HgVsAioPx7nhptZnEzKxP5mqEjCc6MkVoA9gq4NpgNrDtTv4LpAX"
+   ]
+  },
+  "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo": {
+   "devnetMint": "GQjUqMRw5gZGHPXt31JcqaZ3faWNmWVy2mFYxgL3rZpt",
+   "symbol": "TQQQon",
+   "issuer": "ondo",
+   "coingeckoId": "proshares-ultrapro-qqq-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2r3tG7BtZZHGUouTLam2V8doCcpmx2vDhU48cnZTjAXcegGYTbTjbo79Qpyy1Jpq9JYUTacPCtD2KgiaaJyQqCDG",
+    "4bQEeny4uznvedaCKrsELy1DCVCVbBEsTgR16N28UtNTbv38BvGJDKzb3RpQSXLTqhpdCqYKuGK2Xg2zLDovUd1o"
+   ]
+  },
+  "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo": {
+   "devnetMint": "FEeBUVDDwZ37anxNq9VDvw8sLfKDNR9JphauQbprgdzt",
+   "symbol": "MSFTon",
+   "issuer": "ondo",
+   "coingeckoId": "microsoft-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "MdzFZiVpmci8jwQibYc4V94gY4rxWHpjGTwk27KygqvZFXWu44w1NBbxDVAj5twYmkYxtuyP2KGbSEZS2XL3YHF",
+    "57uBDU1AvgkYjSqAbWN9naAqjtPd3XZShte5DLJkeVgZz8krbCp9pbYLRWAX2UrspDkST4zgcJeqEAGnqHA9zV9y"
+   ]
+  },
+  "jcA9zXHWuTuDFDDDDYJTNhersed1B5etkuB6X9Eondo": {
+   "devnetMint": "27QdJCo6hfpiqDcMmSLRwa9Q8uMK1RnBFr2Qg1UFxKAN",
+   "symbol": "GOOGon",
+   "issuer": "ondo",
+   "coingeckoId": "alphabet-class-c-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3b5W7pcKLYCsuD6cC1o9vv9mzuwUNndWGincCbr5ubZtZ5WZz7fNfQp2QxsQ7ntqc8AEsRkjpRPCeGN1sidKuvRj",
+    "2Gmo8KfXcNW1ss936ZWP1z23huwdrGvRQHpgT1wn5bhzK6p6fDRJqqhAjsdNsBV7c6jFP88JYiZpNof7c9njNd7U"
+   ]
+  },
+  "DX7g7WNjDpVzNK9CG81v7wb6ZbiNzYfkdzH2Xs5ondo": {
+   "devnetMint": "3Qysddat2CiknoHpKwrGyibwKFUcKNGHaVRA2D2ajcNu",
+   "symbol": "IWNon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-russell-2000-value-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "2i4x5wx5W1gN7m7pDXbqgasRAcYUm7aw4X6q7BymS2aD5eLxYndaxswtsfgKbhz2nrL2aL8Z3jTTTjQdeg614rBD",
+    "QiDo9oFMEXU9m5S1MdwiPz2e2XeXwCHV5rQQwdJs24uz4nU3zUgYjdnmyPpxNx9nfPMMH5iBY7ZbsCEAzJAxGV7"
+   ]
+  },
+  "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo": {
+   "devnetMint": "HeH2ufcEetRejLfTVBuJc7TnpbVDhVifcXifyNHfCew5",
+   "symbol": "COINon",
+   "issuer": "ondo",
+   "coingeckoId": "coinbase-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "57ZUMS8m384mqZSWnTEspVdUNug11fs7UNxBB2eAr9S85mUS3XXs9vFGcUgHAjtUZxnBkDKQgNAKazxP44BHfpXj",
+    "SDgr8ax5dNUzSE475EMnJatVFJufDte4aiXJsRCjUcFhpqFAFkxVNjdau4RE9ChzSr4b77rMd7Vuq7wLTomc71z"
+   ]
+  },
+  "gKkrSgVjRjdQX4LFErBka1izQhoW2VHXFcCS5Vbondo": {
+   "devnetMint": "2VCaxZkY37rwd3o9dVLAKYvdyRYU7kaoRZkarPSs2reZ",
+   "symbol": "BAIon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-a-i-innovation-and-tech-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "51acsV3TFXwQEdgzGR9Y9k9reXmNR92mB5ZVQARC2ZkeCZZbMoAzkGdT7N6AHTnXk5Cxq3LJkjKUG7YMNtWkAB1m",
+    "3ukRHKwnhLgdoSnuHv6AzpsHNgQG67BvDefPovKFNTKTb9QBbZ9avhoiQN2bud82SBQ5tMLDTQGsq7EqRpttrwE2"
+   ]
+  },
+  "1FWZtdWN7y38BSXGzbs8D6Shk88oL9atDNgbVz9ondo": {
+   "devnetMint": "2ut63x7Nt6WQnBz7dHfSxDxVV5WqSdushKg3mE5FDgvJ",
+   "symbol": "AVGOon",
+   "issuer": "ondo",
+   "coingeckoId": "broadcom-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4AqbrWk1QCnfog4vU89aUrG2NZwqyPdfuKb8HjXTZWhP2mEwqAqeFFFG9zHyFizmg5ac2WWr2Q9JCT28ya95uT4F",
+    "q31ABshYavJDLun4KASyo5D4stcGas8hs5rDBfKsDdQGpZpgzD82ywQ5LGjr5Lm9EFwng6DwGwVbQ33MaS1xjow"
+   ]
+  },
+  "ofe6mC87qNGYgSr9Ps7wMVVSbUFvpcJDDxskPrqondo": {
+   "devnetMint": "DEhj2CxCA5mfYP9h9972VsdQh7hkFvr1MD7zNYQ73dx6",
+   "symbol": "YLD5on",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-5-targeted-income-tr-portfolio",
+   "decimals": 9,
+   "sigs": [
+    "3w2GmiQWS8y7fFMvW29f3VWSjLw9n8S9esXhiB5Pa1ayc4L3jLKS9RfjoLP9aYdTxsQ9gqmoXUMNku3oaznKsEVC",
+    "feYjoHxq5waE4Uf5bikmYmQU3x5suTKyCgPXqVgYF7FMR7supeNfQv7ssdr1j9XJ7Y1HvkjgDcHvHMQ3E53tkKE"
+   ]
+  },
+  "6JLG8iUkAuqiBhL3j2ckDMDf5oWAa6awmyaWezKondo": {
+   "devnetMint": "H76xoyS1nK7bjVZFR7UVuuNUneon8Bzjbhut5oLUfEwm",
+   "symbol": "IBITon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-bitcoin-trust-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "yis7R1Nu6PqHZnfpow72YzCJg7gTtByVjp3X58gd9cZoKycXdbKHcBMf3Yh4fwWb4Jhd6dzvh3zwMYakVWgbHiS",
+    "4ReweeWa2QNTkCu11LVNzMuViucwtEMxNdjX5PDTRzfyxf74XikPepU12xH8wBs2F8vQ673XPWnVEKtMetAhezuF"
+   ]
+  },
+  "rpydAzWdCy85HEmoQkH5PVxYtDYQWjmLxgHHadxondo": {
+   "devnetMint": "2dNqzxgygmhzMVmrqRLFR3V681oFhdpU6jifiqNTu53u",
+   "symbol": "USOon",
+   "issuer": "ondo",
+   "coingeckoId": "united-states-oil-fund-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "343Fvhs2SbLvuLKiqUdEh8JwV5JfGfv2nSjMCVFGByqpKdf5d6R4doCYYdiV7WekWAYzHRrUKQ5iTzCBs1HLs2Dh",
+    "4YhWPVZjnmMNAGvaDiivmF4y4dNgJHcgJU1odvStb3astGP4yoFfv7Jq22TkHi1pU27L56VbWUJdG5bttkVmRXGn"
+   ]
+  },
+  "h3g2ZG8a74eVw6j9AxRmXRJACjyGvUUbozGfco9ondo": {
+   "devnetMint": "HbyAPV5ivUtsdFTbm9ZXSURyoDWJhxhScKfrSSqoQ6uX",
+   "symbol": "BIG5on",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-big-5-core-allocation-portfolio",
+   "decimals": 9,
+   "sigs": [
+    "Mn56HLRrETDnbCmu9tJytWpEdDtSqSUrmmYtnwNCnVj3RCM3ocgb1bPb9pEKwsJpQcaB1p43KFDHyo5qFpGfoyR",
+    "Lj1ttEnBRmEo53MqLU1vkzgz2c2cMKuihjAAb4EFCAjytP2cvyHFvhCAHVxhzsxuFkoZUSoCt7F7An1NzxF6ptQ"
+   ]
+  },
+  "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo": {
+   "devnetMint": "8zFc7K4qwnp6mAkyxctHRpKmNbejPVUeSPGxER98n1gL",
+   "symbol": "SNDKon",
+   "issuer": "ondo",
+   "coingeckoId": "sandisk-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4uJ2nhXA61Rh9KScLwTRhnjYF97ZARAByay5SdZZTEVEoiSxi3Pa2esfh1q2Xg6Ge9wbrspMDRZfQPqYoLJdNyhj",
+    "gkFC9dZRUf8PLRUSLAePGAiGitHrH29ALKGTMyDRbNyFk62mD76pRwczmwK2xD7jXQ3jHhdi42jjSxbgr7MGYjD"
+   ]
+  },
+  "HfsnTS5qtdStwec9DfBrunRqnAMYMMz1kjv9Hu9ondo": {
+   "devnetMint": "BdKL9Yx7v6SgshnmwfTR4pofdSptNQhy7YwjDagyA4zY",
+   "symbol": "PLTRon",
+   "issuer": "ondo",
+   "coingeckoId": "palantir-technologies-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "46Zk9uvsorSdUZ9QgaYYVWPLoGjpTjzE5WYZZeRjUSoZeB8aVMRCB7g8GckPAL14kQUMsGqPGqjnPkBWWBSEGWPq",
+    "4gscQJRsonmnAHNhCfHpos3wfnFN6FmEhyziHPtUcaCdk58e7LJrpgD1uQ8R4Tf6iz95HbQKXbKNwauz6uqWYnek"
+   ]
+  },
+  "dvj2kKFSyjpnyYSYppgFdAEVfgjMEoQGi9VaV23ondo": {
+   "devnetMint": "44fxS5KRyA5bhhsy7eN4bih1dW9eoQEEShaecsKUAsgE",
+   "symbol": "IWMon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-russell-2000-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "3ZM6D2yVsXZFXXP1qp6YQ9aWUGJMRPubvJhCoEYingfSkQkoezH7iPe7uKDNr9r6G2Ubvcy62QMdFhgx5Dx3ViVJ",
+    "45g8hPD8khTNQaYWuvoGAMumMsJZEGrWsxhAvCb5RL2PFzSfNyDtBmbMDCu8JzhErsuiYyPH7pSH1f2LWAELtAWm"
+   ]
+  },
+  "CeFbGYXDmkyfo1TXXzzZ512mtnCCewNohu6V15vondo": {
+   "devnetMint": "GCSWviEjQ3R9LH7pucchjNpZnUwLxMo94a1VBNa5P4uL",
+   "symbol": "FXIon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-china-large-cap-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3dGJwHUbinDYu1oRfq1KuGx7GBUJBquVKphiZBvRXWbLAh2qxzqpZFZd8c4W7tMEHnu5Dzk4gtasCXE5Rc4rxSn7",
+    "KpujFphqP1nbEQ1RXEdYmzurp5GHbeTA4wk4D3Fx4XzpKYTjfygk1wAFdFMXSnAKbeiNHJqZoF7mxLB7RPK7tv6"
+   ]
+  },
+  "GZ8v4NdSG7CTRZqHMgNsTPRULeVi8CpdWd9wZY8ondo": {
+   "devnetMint": "9qXszc5vBRnDN9oRmynxDtNa74PyTWEF8B8o14oe7b6q",
+   "symbol": "PGon",
+   "issuer": "ondo",
+   "coingeckoId": "procter-gamble-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "T7ZiAGmYndkhWQ3ZnuYoWL7xZ3YyNQoMfdwYzzLpeqw81M1g17kMTKw9EMM8pLxjd9WwzVn6mnpkH4pZz6Xzbzs",
+    "3CswJE9UVGn3VgChD7i3Za8NXvHGmHAsp2DBHsKD2VtZ1abdjmZUEcNtNpXp2ZY5VwTBUBSeJaWRJ9QAyznCyoWs"
+   ]
+  },
+  "cfPLN9WXD2BTkbZhRZMVXPmVSiRo44hJWRtnaC8ondo": {
+   "devnetMint": "FJ3mhtozNCWB57NABpAj6iTLKwaE8taVG68h6shQ9jKU",
+   "symbol": "IJHon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-core-s-p-midcap-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "ahvyFD3ZziuJsLa3gNxrTWbAegqVRUN11RMW7FdQH36NP3VUGVohWUPbUPkCTFqg2zJgKHzFFw73Axuuf2sMEg1",
+    "4Mt5fWUWKBhWp5S1tdoh87Cs5sNkjC2SG6aBCEUXMBMTcsaKSqd98KUy52m8jVF8NdniNNEcJgr7LS9deg9ydXGH"
+   ]
+  },
+  "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo": {
+   "devnetMint": "9661pT7TdkpoNTDRo68amd1EvB8bp1Xr4HEtJ4pr65yR",
+   "symbol": "ORCLon",
+   "issuer": "ondo",
+   "coingeckoId": "oracle-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2TkDgzb4nbE8eU42xmb5daFj2kXtMyqLzXRfYbnfvZLniJAr1oS3P6m4vYNjUE7h3sx93rH1hGgQkf1Qc5kebNmQ",
+    "29RHQLQvcTbQw83FBzDtNpebwJWegyFR2fWnwM9va5XdzWAQQVToh9tcgjhM2FiZWdksU4YRGXhzDyJAoc6J3y57"
+   ]
+  },
+  "1eLZPRsn8bAKmoxsqDMH9Q2m2k7GMNp6RLSQGm8ondo": {
+   "devnetMint": "2LtHQboi8ySxD6tc9bLxhtcPmTuthghK7cwiH9hwpBt7",
+   "symbol": "ASMLon",
+   "issuer": "ondo",
+   "coingeckoId": "asml-holding-nv-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2rJpHQ8mSPDMJsntmhiPsqbXaEbHbzbUCZ1MYy2YcqULabKptwT81cyPexQWMX7LxjRN4pLH7NqEsQ7VVSMV56rN",
+    "4Rgx3porNGERmytPHYCR2ARzuRTEQutAAJGg1nvdCprY9TjyGHj5uKsc1YfU6H7y3kmj7AXXbXq6xZrAhde4B2Tc"
+   ]
+  },
+  "DiRshqNDE68bWbGdLHm1GwQ76MvWQG3af6w1NdQondo": {
+   "devnetMint": "2AbkqXCajrawP1cq2Qpne4HLTfeUkVm9kpqcq4McxSDD",
+   "symbol": "NBISon",
+   "issuer": "ondo",
+   "coingeckoId": "nebius-group-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4firoAVCSzDgfJyxDs5etTLFVEXeuK9oobNCgAeLQdhntB2RDC7CFdt32NzwVNvz5mXbCQ9Sk6nWm6X7ezFonXVL",
+    "4ntV3XoimXc1U9GxSYnAVn1wKbgs3b1vMbQvd8cgUoSWcigsWe386jWFQdqCb1gJMFQmi1N7jSHEb99M85EntEfv"
+   ]
+  },
+  "C8bZkgSxXkyT1RgxByp2teJ24hgimPLoyEYoNa9ondo": {
+   "devnetMint": "Bs2DW9xMEsAjEThDEjU7d1rK81oZ3YPMfxDF1ED8Jm5w",
+   "symbol": "IBMon",
+   "issuer": "ondo",
+   "coingeckoId": "ibm-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5azUJt7SJPrJ8xpEetTY9pjhCHBV3edG4sM1ezSznm4yDHpQ2vcxcrXKQ7H8qtMnQyFU4pHqCqi32wQdvRwZq7R7",
+    "4Xs2SsU7soj9n791ULF7gVSYFPns6yLPCMM9MBCryGuHbNg8nxCh9F8srW5yj9W5Q9k8E64ks73PX3JBSv5UVGxn"
+   ]
+  },
+  "7tgKziACteG26VjV5xKufojKxwTgCFyTwmWUmz5ondo": {
+   "devnetMint": "4PNrb8JFvCE8sVBLEG2FJjSfdRZa9NJPiBCMoPkkRYEm",
+   "symbol": "CVXon",
+   "issuer": "ondo",
+   "coingeckoId": "chevron-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "7HQUd5XSoeCBLKMKton46yG5WSfSheXhaZSkiaQFaQu3sjpSKWgh7kFdUH2BpLZLc1rN8nyHHomB6aq37rsxQE4",
+    "g1sHJMDUhZxcKMmEKT5bGT76Vx9eQYPpidsRw54jhXQqnN7LKy1uMGS7rmVYEAsGxD4cviJXpc3ucM1xjkttwQn"
+   ]
+  },
+  "BVdXGvmgi6A9oAiwWvBvP76fyTqcCNRJMM7zMN6ondo": {
+   "devnetMint": "3UQ3WsDPZYB7XRiYwET7dJPo5i99YCEE9VdaBmCXWuS9",
+   "symbol": "HOODon",
+   "issuer": "ondo",
+   "coingeckoId": "robinhood-markets-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2CRhtbLAZRyAN7HnwmZRmo9XSFT7pAMusret4gZuDNbDnzaDbXb7kbfnsWPV8XJEgYWSjSAWTuCKDDzephdqiZcv",
+    "2ReAQGjqb284t6fBNFud19AzKBwmdmCWfLguEqKcerYYkEgicUnyWPcXhtYXm5e5cJdFPoh7EXmUpT9gmWoffh1J"
+   ]
+  },
+  "7DWcZE1uVc8m2mf9pV8KNov28ET7HsvHkhrhgr9ondo": {
+   "devnetMint": "GcTh4f8tXYukTkoTN3Xdqre7fH3jZtus135L7EAQEdg6",
+   "symbol": "CSCOon",
+   "issuer": "ondo",
+   "coingeckoId": "cisco-systems-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "Epxs5wBFVYJBfDRnSXqAnRc7FExSM4SkJramyaF8juiSNEYZWbEKdtYCMCsVJJc4R5gqHoC4QAKHDdSEpW5Cn2i",
+    "46sBT6aPWbqHDHiNXPshyMGgfgReuCXhRYp5QGvGwA6cL7JSjccmA4VPZZqzJgLQwgcnmT5NS3zm3vt8EhVmnv4W"
+   ]
+  },
+  "EUbJjmDt8JA222M91bVLZs211siZ2jzbFArH9N3ondo": {
+   "devnetMint": "7u2bDic34TMpJSQZ83mDDqAqn3ExW5Z5BidyyCKA82bN",
+   "symbol": "MCDon",
+   "issuer": "ondo",
+   "coingeckoId": "mcdonald-s-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4oGitqMZd4PdZBQ8EjTXi87tUNF2iKKZoURz3C6PZLRsiSuycHuEuGK4v2iHHw3c5r8q3cVtb9N2BkN6eECL58MG",
+    "37UKZCp8ZDoGz8B7B1EguttuHgVBQairmp2piCA9HPi6zsqr58CoLHYenCxs8mt47buQuMMq8fkggGTztB4Bcjmu"
+   ]
+  },
+  "E5Gczsavxcomqf6Cw1sGCKLabL1xYD2FzKxVoB4ondo": {
+   "devnetMint": "6t9Qxu9BwCi3bqnN6ZjdW725a9jiyp4DRAjjT3VtFmyz",
+   "symbol": "JPMon",
+   "issuer": "ondo",
+   "coingeckoId": "jpmorgan-chase-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "55iQLoRrmb7G3YDiVGvV18EDsmkh6piWPHg6ZnZWmSV1VbeAvy27qMsQWUYDszhjEYZC8ztCFk2UZ3EPsc7nZ1tb",
+    "4H5XPpY9jAxcMEWbRL9AHrWoK5dogLckWSuC9RVnrYsdWuLv9SJf2mzWHNJ5uR4E33sCof9tgwBjbHjMH6U5ZrN1"
+   ]
+  },
+  "gPwmyo4BM4qgYYCTVgA4eJmzsnYNVMUJYBecYkCondo": {
+   "devnetMint": "GaeviSbsDeuopHozFyfhuMikEMxBTi6WjjADxJukHrBV",
+   "symbol": "BRTRon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-total-return-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3tpDBiaedGpFjFxEyC3VgXHmJ5dcgrmJXypZYtAhtuTNrKSi5NMRXgzreHCcgAXPJ7V9exg3sSaiVUAJc9xeBhjh",
+    "45hucmam9h3N7GPeNUbNTtTbTDKXYqjBKSg7boNd85ifdhtV8tevByTVLsKXALaxfhykCj5SvAA1z7c45rkLRoRF"
+   ]
+  },
+  "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo": {
+   "devnetMint": "GMdeTHNAZrujyuGD4rZeP4DFD39KmKLTJM12et1JzWY3",
+   "symbol": "AMDon",
+   "issuer": "ondo",
+   "coingeckoId": "amd-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4kaFYywkiTbYd19i4yiZ7GR6253UxrQNDQMNXtg5rbwchE7MqXGQkvSve1z1eNYY6A23yqW1EMFkEnxg395svxsA",
+    "2GnH9U2tt2fp3f8efWLX9CNt3E2hSHztisf28adM4ovJFLvTARM3NUB2LsmH8fKvS7sZbCrXiikLgUNTEt8czHmV"
+   ]
+  },
+  "kxEW4oJL75K37VeXaZF1ynbHQATQwhECQKN1374ondo": {
+   "devnetMint": "2VcKpJSr5hPycyx2P8gdN2sHXoSyVjj9WQFMM99MdFxV",
+   "symbol": "Von",
+   "issuer": "ondo",
+   "coingeckoId": "visa-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "BwcXEStpCSxVX7WWgrtQoBmjT35zffqZk5iEujw2wRC6AzP14q8QKdCoSKZqcN2SVurS1NaneXBbsVvcZeG1ERv",
+    "3RumpNJQgZYSjJESyPEbRz2rnvxC8TwnTuegbQKQnKyUoVr5W8CLr8a9qXoACDpGDbDEau2ppj5arptkikniaetu"
+   ]
+  },
+  "oXeD5ZesXfJQ3mxtuZdMaccUsWrE8r1SnpYRP2Bondo": {
+   "devnetMint": "4REZhQ7bLrtPEVnoMi174S1tMF5dYWNRFPF1XAtkrjov",
+   "symbol": "DRAMon",
+   "issuer": "ondo",
+   "coingeckoId": "roundhill-memory-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2i1a4KBxRhjUkouphCdJ4NpZPgNXQ4RPxbc5ciMCsYhNM18ymMCNy2USzx6M892rBnrxc4K7zdRMJPxUEdmAG81g",
+    "64nac7WFapUwAk5qB3UBQfw6pFjcmCUSL667uzoEqZNYXRieuAcDRwBH1kRSVQpFXcdumbzaRkScbQnoMj9fpdbB"
+   ]
+  },
+  "hrmX7MV5hifoaBVjnrdpz698yABxrbBNAcWtWo9ondo": {
+   "devnetMint": "DjRVgRF9Tw8gG195dg7yUxybVSJ1XUf2QAH7BpuDBaqB",
+   "symbol": "QCOMon",
+   "issuer": "ondo",
+   "coingeckoId": "qualcomm-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "YLZbvMiTYtp4yPdKEFDuBGbALSPDDiJvVaVBTkbxSu2KgghQ32HYHqVTH6TxzQXrWCFSQ9TkJ6r4V7TnAFHoRE7",
+    "4mV7sYZAAfqKiMPAoneg8wFfS9KPPRyqKBi5gDk4mipo9N2emGFoc23Ss3y761FeUh7V4hUnpoZos6LtKj97msKi"
+   ]
+  },
+  "gud6b3fYekjhMG5F818BALwbg2vt4JKoow59Md9ondo": {
+   "devnetMint": "5zjYF4XsbkZUjMcF5CHiGahvLpLARQKVsejiF3LSmS5D",
+   "symbol": "PEPon",
+   "issuer": "ondo",
+   "coingeckoId": "pepsico-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "EZWtJPNya8Lt9fRYs5gpoQTSxtp4R4NB7o5NtAgNiW1B1KAEehV1MSsNKFnntLvEqDQZod1Y8N2cJWQYwJc1YNa",
+    "2bEpChweAQGg2kCsgnvkpvWEYjXmuXsyvc3m6y2yhbdcPmGUfGKqkqDJcc612ApunmkTLFwehhyrMpyG4HGdSBaQ"
+   ]
+  },
+  "kbmF7ERJWMaaDswMprrH9gHSLya5D2RMBNgKqg3ondo": {
+   "devnetMint": "5foJW7zzSs6S6q8xqG3VKkmJtw8FFdwcprHo5nguSmP3",
+   "symbol": "TMon",
+   "issuer": "ondo",
+   "coingeckoId": "toyota-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "xQq4A3ZHq3x7UyP4X76ZzrAuaY3s2sVv5xcuBePhmmScSxPxKztiTjyNERRmran7cRmQdCKwaWUNNoLusm8p2AD",
+    "ge7WpjjiRbRZ4NQZtfMf8NSHZQf8UKo3nT626XEGD7ZPjmEjcPcAgB1hMNDkEcnX15Lr3Cn3b3BqgSKGZS3oYFK"
+   ]
+  },
+  "iPFqjcZQTNMNXA4kbShbMhfAVD8yr8Uq9UtXMV6ondo": {
+   "devnetMint": "4KBD5AeFPUARtzZdyQTzRUcGB4dTvGrqZsYFBfbYbZsK",
+   "symbol": "SBUXon",
+   "issuer": "ondo",
+   "coingeckoId": "starbucks-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5wrTWa57M4avQj2FStFUYqgpLe4CKqkiozkFdqjhncYW8Jspm6vSv7bgVgj4xvd9GLDDbCF6GxTc77VTsJn2zQBm",
+    "4sRVPMYzyrzBAg9DU3JVyc9mjK4zpC32xR8zDmj9vfGbLJTThvo7Cw8L4oVSUG5b6z2ovgKRXi3ry2mqMKpUan9o"
+   ]
+  },
+  "GeV7S8vjP8qdYZpdGv2Xi6e7MUMCk8NAAp2z7g5ondo": {
+   "devnetMint": "HZ54X8du5S8tmQZt2t9BVdokWJFaghgb37zycprjcqZX",
+   "symbol": "NVOon",
+   "issuer": "ondo",
+   "coingeckoId": "novo-nordisk-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3NfLnPPeQEHgSPqZ6R9r3r45SWw8bvC1GGsZgngLozrfd8aoLTj33sHSwwQJHip5bJNdCNz7BVkXpCbSdpCrSVoM",
+    "2rAQTGLUuWjtXYax2L4cfPrEreYh8Kfyy4NbdEssnXhw7f4njbJACTbV4R4KwaRFwEzV4PT6Y2ahWJ9gpWEdJzKm"
+   ]
+  },
+  "B6ry9goGNvVbhq7gWHzs3p6emJ1gLaMhu4By9TTondo": {
+   "devnetMint": "Csdjfz4rw574Nrgab1DnZAVpqE51TezMmhqA7fWf8p8D",
+   "symbol": "ASTSon",
+   "issuer": "ondo",
+   "coingeckoId": "ast-spacemobile-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5sjcyvHFuTsgBwPvx2vtecuuNmsHsAQ8p3dG36yncbxVQhzvFNqX7jLcgACXPFNXAfuSqrVE4YjU9Q1cDtYq7xUZ",
+    "bXRA5o2xuFRzfhgEN3hnYuyTyZy7U3FrBdoX8L8McYatms6NAv6Tp1oWV3H8vyUus4ZhcLH3TmGebNvwcFCxev5"
+   ]
+  },
+  "GRciFCqJ5y2hbiD6U5mGkohY65BZTXGuGUrCqf7ondo": {
+   "devnetMint": "GMDjEbdLEzyTwcb4wv6dvYksxSPkv7koi7NUbd2MgA9",
+   "symbol": "PBRon",
+   "issuer": "ondo",
+   "coingeckoId": "petrobras-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "mmwjzX4X4vJW1morG8CTJNBV7jouxTdeZVSY7eDnnovSeVn56WbhWKFRcjDdSXAGG4X78tMsm5j9jQagJQtW3kc",
+    "3V5sveZ9GFvfWmSoGVAo2EEH6wTnYSCkuTZnKmjhEC7ejCHmsScEmwN96WYUNM7WnK1u6ydmMXxgDStj2h2qaNN8"
+   ]
+  },
+  "1zvb9ELBFShBCWKEk5jRTJAaPAwtVt7quEXx1X4ondo": {
+   "devnetMint": "BKiSiueHrwSUdiGWRnUCtoFs1ui7EnDUY5W33qbhD9QQ",
+   "symbol": "BABAon",
+   "issuer": "ondo",
+   "coingeckoId": "alibaba-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3wQox8vHUsSxbxs291puVsvHchzio68ew5NniSBGd1Un3yvAkymqWLwuQyYtxeQsRTCmPTdjnN9qcFTHE15ef8yU",
+    "GqFDg93zXWQffRjN1mQPtYuYRwZtFKyXQrNHMDYZYy3m9iUpeAfN594jUuH2yPx3XHphzyBJzy6VULxqeuJQmBr"
+   ]
+  },
+  "15SsCZqCsM9fZGhTmP4rdJTPT9WGZKazDSsgeQ8ondo": {
+   "devnetMint": "7EDPCceuxZgr25ZPXz5pWSoGxAwjXmbSmJFqnWi5AzZR",
+   "symbol": "ARMon",
+   "issuer": "ondo",
+   "coingeckoId": "arm-holdings-plc-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "TN3nUoMMtac91qtGf2yZvEaNhBkkMVtPNhga8WS3YFMYiwFidpC6DvG4a9e9Co8B7fzNWQhhuChPP83WM26jkJa",
+    "4yeEEPd8UFJSjtdo2YEhVxsbhMu5jJZ2pzZh5f2BYCMJhJqkwXNrjB289jw7TMz1W8kftWiziqBNFXGv7feNp1HV"
+   ]
+  },
+  "M7hVQomhw4Q2D2op3HvBrZjHu9SryjNvD5haEZ1ondo": {
+   "devnetMint": "L6yzXeBt9WJegf5zDtkMFrsSDbbtYfBzCeLcw4bNWvk",
+   "symbol": "PANWon",
+   "issuer": "ondo",
+   "coingeckoId": "palo-alto-networks-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "P7CjFyVvHRQkQuVXwmsSwdu2r7EfeM1dxDUuJa87gQKYfNMKNrMByXEzmmtdw2qwi7KiFfLYn225pLYNvY8qcPN",
+    "4t7KjygcvMsk44RNqa8ZrPXzq6Mp3dSUZWn7rXH3qvu5zcghgy1mV5ZigY6rcqFxbt9tQHqNtb8arzkCwG2SiYZN"
+   ]
+  },
+  "13QHuepdhtJ3urNsV9i1hdL8nQoca2G7ZaLzb5FYondo": {
+   "devnetMint": "89ueTZXFdLFhozLuVRsxF9TmAeA5i8iBmU6dgtjTvtCK",
+   "symbol": "IRENon",
+   "issuer": "ondo",
+   "coingeckoId": "iren-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2piTVzgJwTaGnxHVhLnSt2d5fxvpKCkLMVzc12HB5rJAYh6iB5U3vSWbQMBb6Vu5fMdeKwJieCLBTGT5zXCqXyof",
+    "59MczJgbT5MX3ucwXEJejtZra86zCvds2FMtYnSCoXxWZ1fQ8Sq5UvbWdEkhYhcU92hEwErVR9n6FK5JhG4Yqc1G"
+   ]
+  },
+  "M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo": {
+   "devnetMint": "GkUQKuafmurNgab7cTHNqEq4BRpig2WE9W5oUjpu2qKv",
+   "symbol": "IAUon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-gold-trust-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2a4R58ikFNwJTfMv5jW99L2HJK517wMUum8c2orPxGyWeaHnhe9SWwmvARRKRSdhVLC82A7WpV1j1kRYN1BscHBr",
+    "5qpY3UibD8kxv1fygCSGpqbw7Z93aTwHDeZqDWqa9MYGTgTJt5md2RAvRF2d2AWpYhwhd2cWLu8nq6RUq4oa41cQ"
+   ]
+  },
+  "Edik9MoFp8LAXS9HNu2gRFyihwYqDqv4ZmNmVT9ondo": {
+   "devnetMint": "5UUAxW5R5mwVWGvdLRnhAQo69JtyzRFq3HjQ5z4VjoSb",
+   "symbol": "LINon",
+   "issuer": "ondo",
+   "coingeckoId": "linde-plc-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4dZqkB8wnJY4aaWnpoem4fttGdry3h7745JYeF6AKJV2onykVGgk25F2Wdne4ryT5aok6TBdLKkvDyyCzjt6oJYy",
+    "4pWpWo5S3XZsPmWgD9Ld3dUk4jty2Jab69vQahR9rSXh4L19dYWG5zjv6PCaigAUhnJBuRpRxieVKsYp5EnzxyMX"
+   ]
+  },
+  "E9VQY3VnrpVSekFByzRmfeK1kxgM3UiKCoVVbdUondo": {
+   "devnetMint": "2uPdcDmmtg4wLqbkg5Tc7FuutCDeE2bYeQz951mHv7oA",
+   "symbol": "RKLBon",
+   "issuer": "ondo",
+   "coingeckoId": "rocket-lab-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "29snBrsWTKZqUgU6XNssGnGqWKdGmD9MRsQPd8cqmxxXrDZ9R9M6RistBWf47UNnYfsMikanyuMjZhuMR5kPpkiW",
+    "3gmF2ia8ZLjCwMKmyrdUFnaVaR6zwFiyn4VLbs9zjGdhegQuyNSFsGm7YJbDpbKxzUidbUjc4hhkGAdFXFRFEWRT"
+   ]
+  },
+  "aheEdmuryJU8ymy8LjYheZH5i2BW1UMsfuWQKD2ondo": {
+   "devnetMint": "HdSrj29KFHqfQ6DhjHWe9eJYdjHbEfQG3DSe7JZ5Pbzx",
+   "symbol": "EQIXon",
+   "issuer": "ondo",
+   "coingeckoId": "equinix-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "KhigAAdVou6jasrDgfKcLMYotBQ1u4YoyxqGhD72eqTLVsxQD7B83me4cXhJ2W1VuaTsdV98BhC7RB7jTA3EeCC",
+    "2dUncFQvVN4Z6S75pSzmt3wqybSqb1G5SUzvMqZxZYkL6rfuy8oM4YqiBLwAVjhn76uiKkQvb7HioarqPSAw3Nj3"
+   ]
+  },
+  "128qNYovdGv2YqayErcJgU7gDwbNVX1VuoxbtWz8ondo": {
+   "devnetMint": "7yVaVLN9cBVMpGCP16B7rJ4Y7P7ABqgVfLbM5SMNHVjT",
+   "symbol": "ABNBon",
+   "issuer": "ondo",
+   "coingeckoId": "airbnb-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "7mFZ2rVjmeVB5a8UfngHVac9Ws2FNvZtdqRTkD57VaZZEpJehMF7eXWvnj4FXbR9bbrsXSrU9ACe1RYVE1P9xZn",
+    "oG26qhhm8uzQrPjqUAiroG4afMqx97B1yfRvMxU9KJiurux9Cpmnky5cqyswEBHbA5jVGf3WQMKLhKUcUDCDkpC"
+   ]
+  },
+  "jLca79XzcewRuBZyaJxVxuKpUHcEix1X4CP1RP9ondo": {
+   "devnetMint": "2htqYUgQDmMgFk7iMBmcxy4C7YGZgB1aGcrY19gRfXoG",
+   "symbol": "SMCIon",
+   "issuer": "ondo",
+   "coingeckoId": "super-micro-computer-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "55NTSkndGuZVMUTVXBFecHLRghTC28xUBtokMvnEAeetdPZtUjB8YiEqTxT3xqD3JUTkZhi85a5z2kVgxRhJzjtM",
+    "rRBYfGGW6gaBJLhzZUd2d1FJm6x8T4a3SLwaaEsXY9oE3nZA47HGqAXX5ekYxgRSu6KBB2AoQraqXtqRBvTz7PF"
+   ]
+  },
+  "aTBfDuLRqYHBiG82bHA7DzwjSDTFre2dRtGH3S5ondo": {
+   "devnetMint": "A15iwDQLe5S8iRwehgzFTKMDPVn4FbpqdMUu7QPwKGqM",
+   "symbol": "GEon",
+   "issuer": "ondo",
+   "coingeckoId": "general-electric-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "sDuHV752KPYWPwPfR5v5kdyXrJcwnz2DF39dwvMzJ1nzA84CechAjv16nZKdhMTCE6UEoTf6h7vYJRFxYVSmJG9",
+    "GFosiNKTK3puiGuAcNez4RkArA5ZYgVHGq8hPi1nssRDMdNCVopQQamRxsUM2uRopWmwsobfmb3hMjnqpQuWU2W"
+   ]
+  },
+  "Huyb2fyDDjSuDKCRWsN9ci2rmcgPo6NFiLbx9ZDondo": {
+   "devnetMint": "8RsSY1BcyxYdoH9VB57uNkzFeMGwRfcgexdWUrw3ct8C",
+   "symbol": "SKHYon",
+   "issuer": "ondo",
+   "coingeckoId": "sk-hynix-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "59qNZs12tzk3hNeJDTAZnkF4Acz7u88koPE6JKja4LQMnR2Wz7Dz3yuCYBch4NLjLz3ugyhboEyLjGnFf1FjntZy",
+    "5AZzziNCFkvKFPiTwZYjccgRxnKKDhqJ6sBoTqbbUsx9hrzDXeRViNz76YW3XFg8FBrAHuTiYoqgQFpE7HaoZRmu"
+   ]
+  },
+  "c5ug15fwZRfQhhVa6LHscFY33ebVDHcVCezYpj7ondo": {
+   "devnetMint": "FWozxpXmiiWi9UZ6rmiU3hnuUG6zxQ2SXgf5oTtJcSNW",
+   "symbol": "HYGon",
+   "issuer": "ondo",
+   "coingeckoId": "iboxx-high-yield-corporate-bond-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "2MDAXfDbjoUksnbJJ7Q7RFKawKEgpBFF4KEeVXoCZBG146yPDHpVNFfrH7kDcXB9iBCtpWewhpkf2e4cXJ23RHXv",
+    "5vMsXziY9V7kWvdkHtzY119zEoyTMdiXSDoTvXxcmNsin7etrqK15kFtXpaMzcyq3LtiiYB67Lk59An9CFVxmrdq"
+   ]
+  },
+  "12LxMMJYVSf4LoeqjFE47BQQNRciaH9E3nbDfjH4ondo": {
+   "devnetMint": "GSst916NdMF2sr5YqnBEEukLej9Q3bLUhcLBCDTGFtQB",
+   "symbol": "ACNon",
+   "issuer": "ondo",
+   "coingeckoId": "accenture-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4mtNfsepbSio11vtqKQNSqV3qW7pmixSqv7z3LVwF3L3UvNXFzaZC3oWHY9fswCXroQYzbwoWp9wYqqa1cLKYbHA",
+    "32iWgwiwGpiPCCdZ8WcSXDn6RqCgpLzx1bJotDYbFuDDC8td9usnCgVd4GJiiWKWQDKBAcmsDfnE7AeUtwf9JSWA"
+   ]
+  },
+  "BpYiU1dBXU1fdB64jbR93wHEw3Y47QeRLZvUyLQondo": {
+   "devnetMint": "3agLBi82dR7x9VzC3xQ4xTxCFVWeqJsZB6M6jewqrhWt",
+   "symbol": "ETNon",
+   "issuer": "ondo",
+   "coingeckoId": "eaton-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "53nuLDSN8T82P2shxzRKPMEwFVDAE19T79mdzMuXPKxj9U5TXw1zuEtyR7aY5D2e59y3CBFecBCkYf6oeweqNBhg",
+    "5VcvnDBz1dcFcbM5RLgCTqWM1bgmTiMs1toUi9bQihuUXVpfADdepdwbJJH5jq1eQY1vsSzx7mMXDSbw87ki8Gdu"
+   ]
+  },
+  "EsVHcyRxXFJCLMiuYLWhoDygrNe1BJGpYeZ17X7ondo": {
+   "devnetMint": "7preFGoMvmFQo7TC78X8fwyNTAqJS4DFhaWZsXEhEmhA",
+   "symbol": "MAon",
+   "issuer": "ondo",
+   "coingeckoId": "mastercard-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "64ack9t1Mpfv9HiZ7CcQUMQCQHLndop6LTiT2XXvTqpvnGKCTkgmvRf4zshcBX9G9ajDLo4WdFgXTU5nnrT1NY7E",
+    "2XF1gnHGFG7tiYBcKXuDfxtigxZVchpWgGaZjd4ET9RguD1iir8q4iXgxD1grbXbNtDSySWU1M2UNYfmFL9dhE9i"
+   ]
+  },
+  "129gRoHKhVg7CvPMrqVsEB4uYZo6zV4yDZX6NBg9ondo": {
+   "devnetMint": "4V2uFyNKdEwfNWyuC9Xcem3FQqMYjmATuy49SmKJbjub",
+   "symbol": "ABTon",
+   "issuer": "ondo",
+   "coingeckoId": "abbott-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2ueAxuEw3SkBDxtPXqqEvzbKXZDsmuYkCpAyxq9X98KgkzdwtS5zxaij2YWse4ciaDjaJKNzQ5jRPKpPLx3ZSGM2",
+    "LSh7pMNbCMqphREVDseHwSwf3M74suDPEoNB7fkY6kTDCUgnaRAjCvdaDVw8oESPqkMjiKxKGs9VP7grzQvaYPY"
+   ]
+  },
+  "6btaz134wjHkR8sqhAYrtSM6tavftfxnRvnyMd8ondo": {
+   "devnetMint": "7d1XDJLe9rUMUHwXPKvinotQQa8ED4QLGrMWSnUxuxDA",
+   "symbol": "COSTon",
+   "issuer": "ondo",
+   "coingeckoId": "costco-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3uicaBhLrb7snT6xzkDs5n31BT2afGgx248P3VZKdj5KVDiZNhFAttJNdT4jodM38bucHwxz6AqZ9mUJX6nhpjuc",
+    "5Jc39xpocP7Cxu9Q3ogoh9LJHmP9zRUcN6hTXMrrEYbaCiTTRJzneczwmoTwBuKtd4jLFEgBoRntxaDm6DuhezWd"
+   ]
+  },
+  "CgZSv89BL58ybWfWobANKEU8nV9jYfFw23G2DZEondo": {
+   "devnetMint": "2vjKXaAzrBiWZ3Ct1fcVo2joPzdtXRtWu81v7fYjwrR7",
+   "symbol": "GEVon",
+   "issuer": "ondo",
+   "coingeckoId": "ge-vernova-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2EAWKXQ4oSqNAMvsuWk117fTHhBhJafqnqUJrWuKE1YD3uZw85pQrtREoxuuk4N3cm83wa3vp4Ehawv3exaDBPtu",
+    "4b3RTjd3R96q9aFYqtacyEdR6bcfbedCSXjebEfQz6Fecfe3bGQHwZ1w4jRfzSrLnWvnrYZS2eZsiEkJM8AzcKma"
+   ]
+  },
+  "BXMkru8ded26p71gJ3AMMwJmwZaYYfQjRo8vbZzondo": {
+   "devnetMint": "AKpE2CMRrxLrso9kHFn7VgPXN6v7R82c4j6JCLwufEze",
+   "symbol": "COHRon",
+   "issuer": "ondo",
+   "coingeckoId": "coherent-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3fuXAAtuUQ1iFnP1WiJMqqoN42eAMLPi6ZRJUwYkenUxWbMj5prrv33LBJ9GD5uYotE47CCD2THyvhZGwVHSe8pM",
+    "5QUVcD6UbF9c3t7kGsShAfxGfjS3ZCmnzEVYVkAtpQPxGPUx2amuMW6S2gCQNzQz2uLTXNdzK5nFPm8JKjtTsRJ2"
+   ]
+  },
+  "feZXF2iFspS6QKE4LSXeSESRXgrtvzbE3dZSyydondo": {
+   "devnetMint": "26XKjKXmhWhkBqzDUjiBrLSqbZVeyniWnnYnbHr69EwZ",
+   "symbol": "IGEBon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-investment-grade-systematic-bond-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "67KwEERjTSj597rKvk8dGant1CRefuQncgJPBowyV3t19ihXrqBTZZkE27ZG7NzpFaYUbbe94ymT1E5Jq4JkzW5F",
+    "4mVAnF2VwWe1B42inKWtegEEYz9u84FqtnByuQi3gtyKjV5Df3jR11WjSA3rtaynQqGRaHkK58RuoEK6aoVjPPwb"
+   ]
+  },
+  "BfPGpgNyxe6rjAru1EJarjSBAcCABuMF5L32v7nondo": {
+   "devnetMint": "GVccR5ZmR6fxQsYBqDmihyieghmSNniECu8tLi43xXHj",
+   "symbol": "CRWVon",
+   "issuer": "ondo",
+   "coingeckoId": "coreweave-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "xyYNtyP9Ri1iSxy8CUPuUas8mn1HseW8f4M5KS9SUKWbc55bhXUijj8k1PfntqceEbCYGgYxBu8DovtytP9EYak",
+    "4iRCU4Wtq5whiePaMDeVSkfqZvrYa23Eyo74GcwTijXWn9PaTXKq1QaW8XHLpwyhDqqWEexB811hKSYohETW7iqX"
+   ]
+  },
+  "MkN2TZSYTFBdMRLf9EVcfhstTwnazH8knd9hpepondo": {
+   "devnetMint": "4QPpKR9JuLz1rxNw5QNcnTB9Vg6cFirTafrMEwCcD7Zh",
+   "symbol": "VRTon",
+   "issuer": "ondo",
+   "coingeckoId": "vertiv-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2qrRKgMwMNN4iWgb4zKhMYaFXqydBJbXBYFwEG3JhYmwmQjDsVhLVK7mNT5XHkfBHxqGdky6ZFaM86p6xhr6M3Yq",
+    "4UcyztNeUkgGrJ8aDgt7wrMeWEW2c6AZXPBSB7N5VNkCimFBAXMBNpAUfLPUcNMcumhLNTDhKLkoENKkyNLKQaVt"
+   ]
+  },
+  "L6ZE5qCpVVSqLePz64CrwkgyWoPF9M7tB8BeFH4ondo": {
+   "devnetMint": "8XzxvG7GJpChzEFRGBkCaEWPWwkPvLDNh82BvmPwdUoR",
+   "symbol": "WFCon",
+   "issuer": "ondo",
+   "coingeckoId": "wells-fargo-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5FFyHnvmop1C79vdnpf77mxj9MGRVVu1LCb3W23vhyU4VJu1kjB8BPza8ZKdZzfqGFJ2qnnkyFMYyCu8PPBAEVyF",
+    "T1u2s16k24dVdQ7thTnZNSRZtMLKUbf9PZbmNoiNB9fjqCdVL9YGmhJkighQMA9kXtVBp4XynK3gLYQrqhMetdk"
+   ]
+  },
+  "7NWHifsBnn9DimUeNnsHdEXkTZhXmJTiXxcCngBondo": {
+   "devnetMint": "Gn1zDwbwhUbgHRtKXkqqGyPQVHCXv9asTeRMBoAkte2A",
+   "symbol": "CEGon",
+   "issuer": "ondo",
+   "coingeckoId": "constellation-energy-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "pUzw4m6FPqGhhtAvUJuzuWn8sYNMbxhn9mR5Sr1frbZFsktZk1ZEJfM3NxkkE3WxzrfL3gcC4k4ZduN8HNaR97N",
+    "577LayZ87sqysM9bkwTW7hw2TBWNaFu6gnAowxz3FSo6w16eBKawmsyiTtPJf8PWXUAVvuxU1tdXpP2oiF3AqSAc"
+   ]
+  },
+  "LZ6kyzBEniNHQ57cj8KAbkwtXxYbhQDKBQJo5npondo": {
+   "devnetMint": "CLVcgUPo4pEdckCnAEq3fMAoicx6nvr8qqfz5M15cUVQ",
+   "symbol": "YLD8on",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-8-targeted-income-tr-portfolio",
+   "decimals": 9,
+   "sigs": [
+    "34rfbBBx71onT59VmyCQxncSr6oyNrNivTJjhQbrxLD38e9KdLUJzjZ8QiRucs4Y1t1UFyyNvNAwtMDngkkePchs",
+    "5VK3aDvW3BN7qE6af4Zq2xNRFfndqyUhr7FimtbyHM3w8LLqSdXnnDKUTLzGJQPxCy3mcBcLD1ks4x83T1gREwCD"
+   ]
+  },
+  "mJf1xT3suXtkXBCfZcE9oUUuyxkvSgqYBWiX7v1ondo": {
+   "devnetMint": "2HUZhreqCEVJQwwfxZeBYJHcXYU9v8uTfxZrPuNGxp2L",
+   "symbol": "DISon",
+   "issuer": "ondo",
+   "coingeckoId": "disney-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3PQrYDCe2HF7cem8hb7DSUpA5JiwbhNWdut3T6MkzPsYBBM68AKcVAm6kGQvhUFHdoA3QqeazbxMo43HM4URdn5F",
+    "4ytf6AFsi6FoVpYBHWWFfhNYGmoxDGJ25q1UmzYDE8onnQWQmsFwdJzSh9nGyFpwF2rwx86smziieLpSTBV1AJFE"
+   ]
+  },
+  "bBMTGF7atoCizHMT3KCeqJzqR2gXFSUXr53AEDgondo": {
+   "devnetMint": "9uXxUyi8pLeV2dbMA4bfCQFUKqUp1Zci7r9p4F8io3gG",
+   "symbol": "BEon",
+   "issuer": "ondo",
+   "coingeckoId": "bloom-energy-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "66KV6zfqTnyfhEfEdcpZMEv9SuSyzsaZa4uUY5BeTLc2cVA3vABDsszmD5aC73PgPY1wCw5E4X528afbMuZjRa18",
+    "2bLerxKSaTLMmTf5hB81WUov8GipzrPMgkYPS9x27S3RptDKYAbNfn13wc5HeUvq1uK2uH9tfYHzpiqwJiiFcUed"
+   ]
+  },
+  "YQzNQh2YSFQ6nh91E8Ja71U6JuZDLap5jJCsELGondo": {
+   "devnetMint": "AauAtJLgGcqZrabdNMRphRrCWZD4GKDxsNuk9TSDgKvG",
+   "symbol": "GLWon",
+   "issuer": "ondo",
+   "coingeckoId": "corning-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4HnKGdxuUJPHeKYGwo1fxn8eX7X6TNhrpbtujbZ8BbCBxFcB5VbeeCoVtZR2SbQpLVkujavwVV8rbGxdzzrzzzUB",
+    "5cM3J2v6uhQNccXXCDSoCAegUZsyCMefYraZvjJFzyQro7LSEvcpvgzaZw2NPTK5zucJXG2b9Jbbf7fdBH5N8Zp1"
+   ]
+  },
+  "5owVsVFSHACQuippFYdLp3qWRobp2EGcwxMmsr6ondo": {
+   "devnetMint": "6zzQB7miRZfZx9tDmEhWgLVjATWXjvb9SoAaTquTypZK",
+   "symbol": "CMGon",
+   "issuer": "ondo",
+   "coingeckoId": "chipotle-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "PxCjJHb5LWVd54w2QmBejtttj5DjkPfwAFvy3zhqdJTG4XZaCEnoUZvUYANWp1pxoxxTNBZWoWKttUuaT3QYERv",
+    "eoKGpxCoudtDj7wC2aZ6gRjHgnwwmB2WT1szMNNnr6U9QFq7msr1nofe4R1pMN6PGSnNQHSzLx6fUGUAFFNuqPZ"
+   ]
+  },
+  "hM7B3UQTTR81mS27SxDDPzBbjejmo8fnpFjzgv9ondo": {
+   "devnetMint": "AoTeMZ2a8y5X78jL3dKt9ns5bd9GWDNKwkaDPdQcsZET",
+   "symbol": "PYPLon",
+   "issuer": "ondo",
+   "coingeckoId": "paypal-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2ixmuYr5BKeNb4yJa3mdd76wuwb6MP2FdkxSxxTKP67yYEyFNemWWz2W39oDBCuEbwSwA5CckM9T8QHDJyiPPVmo",
+    "2ZgvX3vCRMdnof5TFyp6uudoshdtj2HUoxtR8QNfUTkNbFcyqcwrLw6idfUfL692ntqjJHJsxaH9NLnEXgrXHSbB"
+   ]
+  },
+  "E1aUS5nyv7kaBzdQzPVJW5zfaMgoUJpKYzdnFS2ondo": {
+   "devnetMint": "9P9kddbFu5xUZt4VBpUrhkaFTSytoC6vZfwPm2huE5v6",
+   "symbol": "JDon",
+   "issuer": "ondo",
+   "coingeckoId": "jd-com-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "So8KD1Gm4TXiPnFHT6pEveQDj2cbrF6qagLpb5FckwPdr33iUCugvFktZYaAACg5uCquBRkf1xL89TkA9Y27162",
+    "4CaZw7L27XQ3UdYC6XY67KfNUeH4qqRK7zxxGbxfr3sKUS6aNiHsJrMq7PyeE2VSLJ7dbvJXgT1ws5E9TFtLzFGw"
+   ]
+  },
+  "kPBGL8vAwKN3UGmr9cjkM2dU79SC3nzTC9yu7F8ondo": {
+   "devnetMint": "9pUrzhStRh6ZpeqCRMhcWaeBwAoZSwTdWHKGqnELagq1",
+   "symbol": "UNHon",
+   "issuer": "ondo",
+   "coingeckoId": "unitedhealth-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5r2jJnnNCixMVD9EkhQMVSqv4h1uv5NuvtzPHYV9gdbY94j278uMWgxBHCR1JFPTbJTi7XAGYB195mAQ6HzmGarJ",
+    "fGDZUmq3Jm2KGrmpdYv3Wf6f9goPdvhMTQWbvCzN69V9HucfyHxnz3NjJz1UfRPQGNpEuje1Ss4m4eg6TyHZJae"
+   ]
+  },
+  "vZVGEJfSM1hS4XdFVAZL2Fr1cbPzJty9vWyax68ondo": {
+   "devnetMint": "JBVrgGLHKQ5De8y7GXjsfawpv6bQS51FU7nYHKoXwZ21",
+   "symbol": "SATAon",
+   "issuer": "ondo",
+   "coingeckoId": "strive-preferred-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "euXQx7XMyGC93pgQWiw5XTppv34TT56Hd7SZmp3iQ3f3RAGMBq63W3s5V8rj7F4XfvoKMrqZZ8vpQtShTonUbux",
+    "3LNU6zzi19aaMQqnKmnkhRBMrsQ2SeJnqgN36cN6crMb9jw5N5ft3b9xi8AxLpbTcMHpgHNQxRCgbrokFDowyHq7"
+   ]
+  },
+  "Cq6QtvHpXbJWtFaiMhUDtHy8YVZ95gcD1oZ1cohondo": {
+   "devnetMint": "DpGKUMsa9R9CK7nDemGktVTYxHXVeeWTh8EnyHX2gGT5",
+   "symbol": "ANETon",
+   "issuer": "ondo",
+   "coingeckoId": "arista-networks-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "5Yd5CW6NabfzfE7ZmDoZGLwcUqf6tTwi4SAtXWMvqPYejVJFhPJwsPxdK1GWDgs782agdGLQXpShyWqfPW1G9r8Q",
+    "2USo2eh6jkbT6Gz3D2tVbtwj3Ead8ReHAvqRG9VsEwpGQk9GYrg68iSrQnCT3Ncx9j6kCWQoBHgChyp7RFEj6116"
+   ]
+  },
+  "BchJRy2snmhJZf3rQ9LJ3ePs2BGfYgfvQNo31d2ondo": {
+   "devnetMint": "EapM5GkrfqmpWAYk8UEXRNeKJuRBW3g2dxhVE1JDMuk6",
+   "symbol": "GSon",
+   "issuer": "ondo",
+   "coingeckoId": "goldman-sachs-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4tjaTjahYQYQFB9PB3fu8sWVPJYVkArTn29jaN1z3v3x5MRkBFnJtkFbQRCazzL2nLtZZK8dWkdsHj1gcRZJg6Ry",
+    "64xKFd3y3rbyaupTxgL3djzZieArMAiQxBYeK6x46QDCEMpQPdFduotAof2RhW3tU8FGd2MHeLKCh7PvWsnL2UWj"
+   ]
+  },
+  "mhZ69E1vDnAsQJXAwarLYSX5tmgeMajXBJ2rXAcondo": {
+   "devnetMint": "8Jos3virASZJY7sub8Gzp7hduqaXTy5MHpdrStArGR2k",
+   "symbol": "BINCon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-flexible-income-active-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "5soz1VS3vg4Tpo1tmhnodhVYqxDFieek33GCUYdUrjF39xAQM4KD2XvvGxvN2jDTDU3CehDYFXN7cT3hbTKis3p1",
+    "3mUra1hLSCVbY8QgLg2XyTxFhsd7J1AYvcVTT2YdF4aC2mPmJXCaMcE2amohjPeYqAcvyM29mrXC3oNLbBNDcJkD"
+   ]
+  },
+  "BYN1GKCoFEfJKY2B2C989aMoyeXXbLe2BQv1exeondo": {
+   "devnetMint": "9pq2QoJRrJhaWJumyjtQGs8kYmz1F8xtVTQ9MEmfs27v",
+   "symbol": "SPYSHIELDon",
+   "issuer": "ondo",
+   "coingeckoId": "ondo-us-500-capital-shielded-portfolio",
+   "decimals": 9,
+   "sigs": [
+    "xSPqFJVirMiWEZPHsdEYeoQG4m6BujoppQQtLwgVTD7Wx2tfuproWFT3bzLKHFmBKWa1Haw2DhcnNbNBUFJB66S",
+    "wYgUXNot8N7cGzcBB2L7EWsJsiyN9FJnqzAGpT5sJR5eri2h4jJYjic4WPAJPezFwiahvMH2Y8RMRkFgf7K3F4q"
+   ]
+  },
+  "1YVZ4LGpq8CAhpdpm3mgy7GgPb83gJczCpxLUQ3ondo": {
+   "devnetMint": "6SRHXKsq1igE337SNr9NfPZLV1bU6nReW2CjJFX7jQLR",
+   "symbol": "BAon",
+   "issuer": "ondo",
+   "coingeckoId": "boeing-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3qDmZenfmKpx7pUdR9avJPvfma1Ew4x5t8rdb68F96h7vhDyC3WYXHL63guvCnrN5Yun9XSjk81HmZVQtTxRdHnT",
+    "2xeLZ8167KeMLGfihk3o7doThPz3jzky64Abfop2Y45UwFj6m6cb6AoZdHtof6kYuQiAVRkfmZxvgHVr2FnxFJkd"
+   ]
+  },
+  "D8KT4Jd8qiKKTfkM8ejSKCpWGR1o3GFvnQGp5ERondo": {
+   "devnetMint": "HVXWpmeizhy8yNKtd6p459sajGqRQNwFS2N38GYSDQ71",
+   "symbol": "INCEon",
+   "issuer": "ondo",
+   "coingeckoId": "franklin-income-equity-focus-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "41MzfQvw19prHKVsYsSLUyHm72ioXU7iDQu7cqAG7ybTFYFL7cfifWihn57i4raL1aY3ZgqG5i3hqUeTU174dhBH",
+    "N1faemcQrRFutSK6AMByyz5ADweZjzjtKWiQJoEYmsexDLvrj4negECGH8nWHSq8UbfHYjVwf8GXTQ3uEaV58yN"
+   ]
+  },
+  "JrTYw7A9jihX5TwpRStYviEbsYf2X2VJpZ13719ondo": {
+   "devnetMint": "7h93snRLgTyq3D1W6FNZUWSBfEUbpjNAwKTo24Ps3BfG",
+   "symbol": "SPGIon",
+   "issuer": "ondo",
+   "coingeckoId": "s-p-global-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "1LgMFQA8RYJngx8cCSV5qZEKk54i3VYPWvjRUgjfzNKxVjqQd4xrzM3Zc9dh4bVAoqTYrd5kHquVTVCBXCjW2BS",
+    "5jmQFCuzaaFEypyMHvFFXBPNJ96bahULUnRL18wGP3v5njqtB3rzYuqKG1Skb6B6GbmjSpgzTRASyarULG4bdqeE"
+   ]
+  },
+  "fkznXN9GALK7f9zVr2RwRHWCPhwoima4zB3JbbNondo": {
+   "devnetMint": "54SbSwCWL36N3dhRuPwT2XEARbF5VgJupvRExYy4GAqM",
+   "symbol": "QLTAon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-aaa-a-rated-corporate-bond-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "tp7GxpsoShmh2Me2VZaKGDNgQyk5vSobhtcEwiJvc3NTfCWp3XMidiktcwMLc2i6bFzjmhkY7bXA24DbvtSrWf5",
+    "3G6QHhkjRMtyBHHYFLT5NtHLu76xac77gPR7XC45HPVwBogRaKeCbNobLaYDDuVCbAhp7yL5c7HJrEBYkw6LqXNy"
+   ]
+  },
+  "gfKuBLive7Q35MYgxPgNx7qx524zQJ9RiDZJFZoondo": {
+   "devnetMint": "FTEQm5CXmBtyobDMQGkvQkKkGbVnBaYivyu3QAG8CrwU",
+   "symbol": "IALTon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-systematic-alternatives-active-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5bvWsYp8UVqzoLz99CziFP65TRLseq6Qij2d5m7tbk8PayGZWbfQRMVzHHHU8BX3MEZG8WxqWZz6jejaTHDHfiyb",
+    "4muqvjag4E5yhGKc1cni68EhzKNyQMus6nqNjSParmJ4KpxHBxx4q1wyf1Lv6yyZk1GSvnV54x64EbvzSp89PwkZ"
+   ]
+  },
+  "CZ9GBn1okotqKNUUqoxk4PF2JVi59bw5GWvVo6Dondo": {
+   "devnetMint": "98M6GWHDRPaGwkN8veq4xLds6BFFFHxww2sKUFwzw9TS",
+   "symbol": "FLQLon",
+   "issuer": "ondo",
+   "coingeckoId": "franklin-us-large-cap-multifactor-index-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2NXpKuyK2zTeZM4YxdGTKdSWPw4cQtcs15zung22PjAYJfdLD6HdCfgbzkG5rxQt43YNWcE1W2VwuoaeSgyBqRdX",
+    "GYKNFbqazJ8zyYs3YHeYfhkLWBY72JoDgmtYS88uGpCevctwHSsX8bJH24Mqn9cGQbCvioqoyQAWCBDKkuZVPna"
+   ]
+  },
+  "g646pcdG2Rt5DH9WZzL7VVnVDWCCMTTrnktwE74ondo": {
+   "devnetMint": "82NE78Zny6iRSYfG6PpLHuhcPVF4guGMNDwLbPtE4DTx",
+   "symbol": "NKEon",
+   "issuer": "ondo",
+   "coingeckoId": "nike-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4dRaMoRVRn1W5sKU5AUHQsHHyhqwsgPvxsPePJmqe4JoHYofsE8kgSXV7JeeYCc89VQgQgzLXnwZ9TVoP32H9eZz",
+    "2yopFh4YCKoQXcCPaRLy48k1n3EhHiyF1H5dEoLwREoECFuJwsBMCv6M4LjfCRM5nfauxFBhCxpXtRhLHrfLeMAt"
+   ]
+  },
+  "LitNUakTges74cjDJm6HHfFNKGPdySkp3MWSYzYondo": {
+   "devnetMint": "4vvL1UFeWtTVNqzny1dyJMEnbdCRQxf9Hj4Y5r7DGjZq",
+   "symbol": "ETHAon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-ethereum-trust-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3u28SBTchfkAPfszpq4gVaWheAGSjT38wWMX8FduUjSHe82s4XGnGEGho6vKWZvsCySXZZW2hxdqumaGeGnpKCwc",
+    "5suwMuzCQ4fykJGwBouW54XrC9ecV4Gohsmey3Wkup4MKHi3KUAVXAsTWPWQjfvdGALp5mtRgtLVvnaNshos4WtB"
+   ]
+  },
+  "G7pTVoSECz5RQWubEnTP7AC83KHUsSyoiqYR1R2ondo": {
+   "devnetMint": "HepALSXK4YHyEpZqkw1EyF9wGa988b5UfB9ybC755DGq",
+   "symbol": "NOWon",
+   "issuer": "ondo",
+   "coingeckoId": "servicenow-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4DCfqLWWXMp8wN5ujycWFjTVsW91FeBEc1M1DzXKexEBBPj7ANFUbZRrropoLSzpNyajHZzzc8Rks95V2pLvCHxm",
+    "5Gae9WoSJhSpBQ8uMTejHoxZhF2cmQiAggyGKWSK2HSiUcMms9CG5N4ZytVXtAkHESNtkgpRJp588PfYYRXexgnm"
+   ]
+  },
+  "X7j77hTmjZJbepkXXBcsEapM8qNgdfihkFj6CZ5ondo": {
+   "devnetMint": "Bi7uazwtAfh4E3VTheQChSSmAQTFUrugk8dkQ3NRTy9d",
+   "symbol": "COPXon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-copper-miners-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "4sYY3MpNFafsgN5JNGDcFcwCV7NwEBXeJf9KtBLp7jCu9kngqiULbSKCzwyUVGz3wTrsAGbPPpC8YD38t3J1YoPP",
+    "48hWFc1Q24aiAqKxM5EfmRUZs67c5SqJ9TUvq4e42qXp3yeHTXMNyWnujUtaMnGhRKWTVSWUYs4SgbncdJu4q8aT"
+   ]
+  },
+  "soLM6jRVdG1PdurSAQDz5qRtwWxXPM6EBvwrkBjondo": {
+   "devnetMint": "8B8NgMJN3oBsnNF9Hh1in755s4v8Lgj7u7bS7nAtZqiv",
+   "symbol": "BOTZon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-robotics-artificial-intelligence-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4bK77uf6rwh9yCGLmpLbFGGCXFsEJowf2N3oK3dRNXk6BQ3cyBrKQfxVbKDstu2KRg9JFmQtdv7suU5GrYVgqVe7",
+    "4j7G6dCMeqJBynypsgSYRuvC7Fvmw3WVNxzBJBXnifBu4RVydGbbcUirtCUHASKyKXjY7qndM9WC4tVaKih5PCM5"
+   ]
+  },
+  "KJNeFW3kk3ycPjXpC6cbuyckjeYHacc2ekhtAi5ondo": {
+   "devnetMint": "HRW4TUB9DtebU3ydvzUhReDTavkQ8jSQriP6hHKHGnMt",
+   "symbol": "UBERon",
+   "issuer": "ondo",
+   "coingeckoId": "uber-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4JVHw8pgQ4rZSZ9UtaoeaX6iDWcr2r5PmUK1CBKZvd3KUa7XU2Dkov8Z8Uu3Jhk16fMobtS8dV38jSduK5R6NQ1z",
+    "3743jQdAwacgPcDHqhtPdSG6LDcD8X7BhUcYUCeJb1Ef9mF9oegE4GAyVdiDE1gVy8C1it7oguWxet7nH6QdRggW"
+   ]
+  },
+  "1WxT6NdK7uqpfXuKpALxL2n3f7Rq61XXeHA8UM4ondo": {
+   "devnetMint": "2GrytP3eFPYMpfrgLWSDECkAHeGXGXGGmFD6QC273Ha9",
+   "symbol": "AXPon",
+   "issuer": "ondo",
+   "coingeckoId": "american-express-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5jbadVjPCW1GgC6Gee8s64Q6CqS8X4VGV7to5yhQqvwC82NtoLmggLQfd4ipCZpMYF6QTwcN5wFXVLuai53aUZaD",
+    "7LP5127ZRz26JGcBQcAWH74BVTdJtj5WEs7cDaP97u8mSdLPNH4FHA191YrP52WUXQ2ZPbPqEj2iF7afcrX5jhk"
+   ]
+  },
+  "aau4XCAZR6p9uC4vgdHdh4ip3oW5pr5PrNs3FJ8ondo": {
+   "devnetMint": "FREMvt1LRbyMf8Tjc4xyRxjWrbE84y5ZvqQoz8LuMVcf",
+   "symbol": "USHYon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-broad-usd-high-yield-corporate-bond-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "3me9q7b4wmXM7WrCrHkae7jtZHxPDcczqeDXX4NsBL86pCkiUvsyWhV4gpjmodddtTnFKqW7oTJ8MA3cRBAEuo35",
+    "7UYN11v6YC885vf7awGL3KGoH1jCAW4FEtrGy9LnP58UT2MnmDn3qR86Fw1EnHKyHotpA7gnN7ETdBmf5eZrjsB"
+   ]
+  },
+  "jCCU4GwukjNxAXJowG2S4KCrr5g6YyUB61WHYvGondo": {
+   "devnetMint": "1NqoCHDDoNhYRgC93NKxbTkcnsb1W7JzMBuGtC94zrj",
+   "symbol": "VTIon",
+   "issuer": "ondo",
+   "coingeckoId": "vanguard-total-stock-market-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5R6qcbPx4hMkaE6cFwhg9StjvbatVa6SRwB4PE79A92CN9LQW3HPcbx9AbPrKqSWfqzddBdGMzDjBEmmtWWi6ad7",
+    "LaKPvdfVMmP6xDBKbP97KR1m9NgPh4ob8W5tytYZZbm9qRpd381tvkaq7MY53YWkXsUezz5RchWJAjiA12aGHKs"
+   ]
+  },
+  "YrquZHx3f6sXsnZZAQiVsyQfvHwLmn2XTkDiZ1uondo": {
+   "devnetMint": "45K6K7nFLCXeon2MvFxJ3i6UxUMK6sjYcdWZZMnUG8x8",
+   "symbol": "LITEon",
+   "issuer": "ondo",
+   "coingeckoId": "lumentum-holdings-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "mz1ZaNK3yUEdbUHAX5e3j8igxZpLjSLM8DRW9fGnKfoSjVtWc83xBREYFErkxksg7Wu7WRuh3jNhvWiFcGXfzh5",
+    "3f77V4AzLE4rxR6NQzYipstpY6kGTNcN8aBTPY49roYRYhJxXbo9t9iHSMPVfsV3LWQKWLhKSNsm3evVC58uG1Vq"
+   ]
+  },
+  "cY3kDrNWP6DUZcWSQmA6Y4Nf7q5qS5kZ8zF9iLnondo": {
+   "devnetMint": "7PTDtcx94G7yj8oP6yobZqiRgZx91H1ysMR6s4zBSJeh",
+   "symbol": "CIENon",
+   "issuer": "ondo",
+   "coingeckoId": "ciena-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3QRMA9BvyBX18NKBmC2Rf9arjeqADRNP7BLorQCanXN93ZYbe7S8ors1TqsWfdy1GVtfgZRjEhQM916Aq6q8vW9s",
+    "5sy71EoUSFpE4oNbUDkuT6bLrPFp1p94cciJjsY6sfAXpNvndZLaRAiPRQ6XjTvUdcFbPJA46aD8MUo4p9CaTqDG"
+   ]
+  },
+  "h6MW8GFpfzxFa1JNn6hZNnBF3t4fj9SHAXKy6LXondo": {
+   "devnetMint": "3ZcwgEU5fFvuGdz2wjwHHKEMNQU5gXnMWkGoWMB1tvRG",
+   "symbol": "VSTon",
+   "issuer": "ondo",
+   "coingeckoId": "vistra-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5ULXD7V95QBEmLGJn4wACz2w8V3aUN7cuJg1hVFmKy3jpapNLRWGYSEnVaykQgx3sRdAneLuLhtGmhQxjEHX3bw",
+    "5LU84F1pHZ1WTsioA99S3hcsrbJo79RqCeEyGHWbJyiYxuXxcVh9LHA9GMba6TbFx7PGnYY5W5JatJoivW4V49EU"
+   ]
+  },
+  "83P1gCFBZfGRCwJuBt9juxJKEsZwejJoG66eTZ6ondo": {
+   "devnetMint": "A4TDk691NW2UN2yxsXuDd9UUuTZ9VsxSvZUYe5q6VNpH",
+   "symbol": "DASHon",
+   "issuer": "ondo",
+   "coingeckoId": "doordash-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4DWwYKXS9Y2Mi6rtA7fLUqrcqc9cM7sk8J5bHiW51j95YtKhiWG9sA93aLSe3Go7mKrJy1TFk5wUHrnRLd1uMZfF",
+    "6o1yDcgLKPCAKXuJhiUCDcLSPFeiQQsDMf4V2U54GFroD85RWt13G2YQ1VxtUHAUeBPGCNefMYAv2PdfV3CLCjL"
+   ]
+  },
+  "g4KnPrxPLeeKkwvDmZFMtYQPM64eHeShbD55vK6ondo": {
+   "devnetMint": "Ho6oyU7Lrs44CGJbHHicVcsqkmcE7YKhcrh2DdJkSgVp",
+   "symbol": "NFLXon",
+   "issuer": "ondo",
+   "coingeckoId": "netflix-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "23cSi84uYdSHHsaU5YYbAahVToXQa8pmf8kR2CQg5NgjQvwhiC7Tx2aQGhiYZhvt6m9Y5nGAHAQTa6EoxZDbRbZd",
+    "4wpVojMVUTyCYzGWBWUnHKFS1aguQWYCMBz9QCN3skQRV3B94b19d3ANDqR5TSyjhfr3UpfjuMqUqiRyHPdMziYN"
+   ]
+  },
+  "7D7ukbcnUNYt7Et5vtsDZhAy28MKu9pkHka1Hp9ondo": {
+   "devnetMint": "F2Nq6bPqfHHoKJgw3MKiC5EaFcB9PqqQvijJF7QQJCy4",
+   "symbol": "CRMon",
+   "issuer": "ondo",
+   "coingeckoId": "salesforce-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "DkyXjpjTiYAwKhqNnUZXx5okNzDPrb5usfrcb1nDsF67BddFRt1CgX5UmgrPBftn7tBbzsggfH6LceqJiDgYewB",
+    "UFvGSCEMyE3kruNdH1Z9sy2fmPprv52QzYDP7Njg6VB3UU31kKwYGM5QkaGHKpqfpwjsc1ymsuKT5TKvhbahoLw"
+   ]
+  },
+  "14VXAhoa1R74vi1ZuiQyGLJrnDMfoFBPJSCpGVz3ondo": {
+   "devnetMint": "56RxMBQLLp7AkeHbtAj7Mz1DKFyVHE9SWuYqD7zaBGUV",
+   "symbol": "APOon",
+   "issuer": "ondo",
+   "coingeckoId": "apollo-global-management-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "oC5j7qjfFt2L5G5RnfNQjydLELhRUEmVGb8ro9v9aQZupLuYBaGiQ8iGcP9souqS6EP2xFFamZs7ebtXz2q2TUt",
+    "9VKPNkaGpaDH8vd4b4FEhCDAPWkhUuJ1HHvsTiFyN9cgJ1CwpULwaxiyfBdTat6U4FhV58SoQffstptdiJvjF6j"
+   ]
+  },
+  "54CoRF2FYMZNJg9tS36xq5BUcLZ7rju1r59jGc2ondo": {
+   "devnetMint": "4ae9hCgA2kbrPCSMxr22mAVNjYs9MHvgrhj4Q5R6jLGz",
+   "symbol": "BIDUon",
+   "issuer": "ondo",
+   "coingeckoId": "baidu-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3sqE4fWJhb5f1XX9b7L8FgKwWqfgpqqkfe9QvwTucEmZ5n6ZQUoL5hU8Q5gfVCJKzR1ZdFQxv4G9oZZMiditbvgT",
+    "wbBCUUv9QoAhvPeg1tBTFGE44oc7kwk7kb2bycbY4gCERJdfgNvubwMyAzHJdRAk1oqpp4bcyXQYSKUdWnkKHXY"
+   ]
+  },
+  "12Rh6JhfW4X5fKP16bbUdb4pcVCKDHFB48x8GG33ondo": {
+   "devnetMint": "HdU2ekchJ3KCYHWdBnckUzx7Y4Yut3z5PZK59n3uBcLV",
+   "symbol": "ADBEon",
+   "issuer": "ondo",
+   "coingeckoId": "adobe-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3V3kXcCs9qsv9ACM3TDo8AmHHUyHe8YAh35qJzBRBb21mk8X53v7QKyAzxMnm8LjCVSY6eWfdADg7z7fayEg5oDk",
+    "2px2RzhE8GsBRuob1Qfkj1CzGo2bbm3g5d2yqqK9ZNRpL2Wx1uANi2qMr4dtnzVKxLfgWNCwkhNpf9Y9qwZDTmRM"
+   ]
+  },
+  "jmnrdSzu293vKTWyEx3A2ZRVxxytJKW1wD3CLzkondo": {
+   "devnetMint": "6o6eds3uygZqFW1xB93mLgAUHreSpdg2zJxrUefw3Jqk",
+   "symbol": "AIPon",
+   "issuer": "ondo",
+   "coingeckoId": "arteris-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "583EgwVCR7YDFbvhaZYrzqCnPLsbpnRVxx8fsfayrJGM17aRiQEhyXk2HS5MG2yfEFCGkYWenKrXkvF8mf1e2NYS",
+    "3ZpXYytByjkqKB7zyHXyGwPipusofL3FUjtYLq6xNWPCzEnjsMExUwAy52F6dxGMT3uouyvgvZBrpAqtE5A1cAcz"
+   ]
+  },
+  "EN5pHc1LccUSojxb7kkyQi7v7iJN5RpDq6qz3DHondo": {
+   "devnetMint": "7nPcCj4WEBoUbM3hY781B6gM3TXX7NdM5tzUEcM4Qpyi",
+   "symbol": "SOXXon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-semiconductor-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2HrkuiJfS2AG2y6xurjcRbrqETpjtmzTyAP47U9FKuYS2DGa5xxzhMrCEBHevEUfYMH5oHGePPzNE8ozXFWvYKMn",
+    "3LqEnmMKkwMbTGU56YLDnqoJwBWnyg5mzncvFKULbcoZj5DJU1nVMLy1fHuBJf22bEKNyHjB26ZE97qPvBDAhhhG"
+   ]
+  },
+  "C8pSaSgjkiTWixS3GM6Hxd6HKnKrgAbY9WDgfVeondo": {
+   "devnetMint": "9ak94qYdumAyTG8qBQwtNCbrFcs3qRQSYkdZ6tmtEPaE",
+   "symbol": "EWYon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-msci-south-korea-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3AFjhJMRwryH4BNz6B5BcySPeQD7hbdbs5ptYMXQyC3PPfee8wZCuZEDditVimUTBmiB9Ct6trud5MFM9H6f8SDt",
+    "4uCkZmUpYr3uWBpn5xphtLrTKfEDuprZ51ggQkSA5UKZJxYKjZ46jLc5Dj4omhaFTZMs1Hc4Ju2t3bPSDYCjafFU"
+   ]
+  },
+  "ueEYw3Djy9GVu9mrP6jum8qNpxshgcy7gMfmntWondo": {
+   "devnetMint": "6Sx1LXaHt8LzDkqTQg8gHyZkK5pSTZVYq8UXmdpSVag8",
+   "symbol": "QYLDon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-nasdaq-100-covered-call-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4rJRej2v97PyXLXf1Ly9HfXtmAg9MY8FuFknjc1tYeNv9DczF2tp6ZjUVyLH8uZZpLtDqTg8Hc8Ur9ubht7jbFab",
+    "3Zx1ZtjQ5EJP6rRWrm5HDtC1t4JHvcqMaG1ovWzg4TRwXkUa6nqSQGbpeFZyQ8zyAo5pg5ADNBy8MazCnAuj6fgp"
+   ]
+  },
+  "jzCvs2Pk8tDcfsFRqnEMjurgaQW4iQfEkandUR8ondo": {
+   "devnetMint": "7mxhKtpceH1n5wWSYsxnpTHKVg1u1QbskGqjABx6WoEp",
+   "symbol": "SPOTon",
+   "issuer": "ondo",
+   "coingeckoId": "spotify-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2n7HXqY7MZ54wqnD9iLnC2V6hSBvHJf1sixz8u3b7obrHuLKA4H47osKtEnsD1XHd4vVgupSuqdXf3FFh4ngvE3g",
+    "3VH7MvN6A42YwkwoSeDAWMUg2MUkFogr5cCRbhchVTFP4kZbdqvvUHumSDYweJ3MGsfvpYDbpYWVzhMKYzznQzQB"
+   ]
+  },
+  "7eRX747PSbVtGVx3qD5UFdkNM2BfTy86ikUiCMhondo": {
+   "devnetMint": "3KYS7NkWAtCiG8mqzCsPQxy76PiYM2JdVk3WkeCAZpaf",
+   "symbol": "AMATon",
+   "issuer": "ondo",
+   "coingeckoId": "applied-materials-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "2inpQDmQ9Vvn2gncwTPLFHH2SaifiXBC5HTiCFzuxzkr4SiL4NtXoCPHA77JHV1XBxn8hZjv2TNtHC7fYxJWRY6Y",
+    "5Q2rNZdir4LLKZ45xbrmeow2xDZBRVB9CEZ39JmUbLD5oqXYWRzLa8BYJV7bm3Pe5gxsoWNGtEJTDgi8jh3ytoSu"
+   ]
+  },
+  "EWwdgGshGngcMpDV34pWZRSu5bkAuiKuKTTHKQ8ondo": {
+   "devnetMint": "5VH6U1s8KLAdEnQbqrLgG2LDue2wbMn4732EcJJf4LQG",
+   "symbol": "MELIon",
+   "issuer": "ondo",
+   "coingeckoId": "mercadolibre-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4EwdjpGMbdH9ye2Dq7ytSAKyGHdxDQBwPzBUWdtcPyVJtuoqbcUE3DoXYf7uwab2sRFSx8c3Mg4RVDmtrpMdDbBN",
+    "5QGwTPTH1CXJnGAq18bUEXpny4YphyR6j9C2cMxE8DnNuaqA5asDzFHJXf8FzaxnoiEN1RifpSeRUP9Mb1f1UyAX"
+   ]
+  },
+  "KZtqx9BJbpcGY7vdzhqPXM3ECKChxE5YhXaDiwRondo": {
+   "devnetMint": "2GDbXZd95xis3fAwAFtZ9voDBuvdNiSHkieQSSPqkbzA",
+   "symbol": "JAAAon",
+   "issuer": "ondo",
+   "coingeckoId": "janus-henderson-aaa-clo-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "4gt5wX7gPzReCPk3Yfyttq85uPzoJw8K6fUsEAyzEoiWjAipg9tyNQyriyR6bEsX8SLuYnyMfmdNfFPL27GWC2JZ",
+    "5BwHAMHYECXZShaEPCgxzpo3dWmHLmNB9JhQC2M3Q9rdPsNozHg5K373FUEHrMJNy4geNGKmi6c46B5KgtdUdkTD"
+   ]
+  },
+  "Ao5rKFRQ54W3DKSAtqfhBRPNHewwWRLNLao2JL9ondo": {
+   "devnetMint": "2CvN4dMcYS2c3HbHk5bUnfYwz6LrryYgMiUvDRkaApAT",
+   "symbol": "FUTUon",
+   "issuer": "ondo",
+   "coingeckoId": "futu-holdings-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2Tc9bxrLsgArfwmJcSD5rjsDMsFSWZ5EcYBnPgUPTjzQHZcPRCQEWvSxSzzy8PyR214caxiqGShMQkfPGMBsZRHk",
+    "5KcpBtZ9cKijC7BQ7To3BLZwwef3iWJpYtnwfrghrPythDfrnvJ5qu8H4mKwNhYEFBQvp1NS5a85kMtB2uWdWipy"
+   ]
+  },
+  "cFDP5SsUBeKrV1RkKHdaofHBSfRW8cBd7DiaPTSLAon": {
+   "devnetMint": "EMWjK9oxdRfRA4TNge1C3nnS3uo1tszCJcMRcA519Vzy",
+   "symbol": "DELLon",
+   "issuer": "ondo",
+   "coingeckoId": "dell-technologies-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4yUohdJTZgaiYizR4CWGgX4xqazkmJxnFkQzioa8V4RzN8RUxoftpDMYc7x6VoqgzQx39GDdyZR7guYpjH4gbHcz",
+    "2PMRJMUJmFnWDxBiqStkqHU16mXBxdAVnJnEXNH8gZJFQyJSGrgqrv9697EfPPxRqSGh2HJSECdgCFSFaMP8qNJ5"
+   ]
+  },
+  "wCr7YFeYDWyYSebsoMY75g8c9pguGeVB3rT6kYjondo": {
+   "devnetMint": "9kLGGyFrh9aK5owFdhg25yy9kUvFWJ3X2dtyKxgBijM",
+   "symbol": "XYLDon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-s-p-500-covered-call-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "rmUzkDVd1igN1k9h4BzpvJ8Uw5ZknyLBrBanmZN56xZtjRL7orkqhV5r9VKRo3hCYeXuVw9uz7FubTVYQjbP6Ue",
+    "5XWAM5Twmq9HLpH1kPrg17Jrm5DkzV43qBa3zQcaqmx4sfCAiQRfDLCj2VKx8phgLJshC9ziSYQpwRD5eRi2UKzi"
+   ]
+  },
+  "wFJoeEYpKg9oRhyJy6BWTT3J95gmXBLvoeikDQNondo": {
+   "devnetMint": "DbMATvQdZMRmhR2to4tYgkyApK8wVC4VCBh1k4XoeTbm",
+   "symbol": "LRCXon",
+   "issuer": "ondo",
+   "coingeckoId": "lam-research-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5PMR3RRVqW6Bkh4vt8nh9JM8h7F5rgxxqHMg24eeSjcSpSLdCi47iscPv5yERN5esg4dRPN8CP5bBoh5m68fNiqa",
+    "NWTGT7wM5N2tckAGS9F5ExY2HgXcm6mg6zKbgCRGekARZdC61TYD9zpyL693oa3YrTVMjnuxbdjjfACPFKFcr5a"
+   ]
+  },
+  "cfxyRHXjqoKN6hF3oEGu1bpEEFGcEiVXoNG4UUCondo": {
+   "devnetMint": "4XAZ2bYiZp75CDP5SavVc8uqmJwK78JeHSpc45dVLFab",
+   "symbol": "FNon",
+   "issuer": "ondo",
+   "coingeckoId": "fabrinet-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "44wcM57wLkAZueJAg3MJezG8J2Q9XHuiUdfAgahrCVB1S2gnkHMsGupUS4v51FvWABZjiqjD4EkiBJStkEJ1wsKS",
+    "3NpeRkUeN7oxT41XLWZLb9jsbCWBBFWosMLdjJu2jHESesiEJnGhN9NfDp7a9BPGZuwK5KvyTmR1hGG7kh6Pemqs"
+   ]
+  },
+  "CozoH5HBTyyeYSQxHcWpGzd4Sq5XBaKzBzvTtN3ondo": {
+   "devnetMint": "8hA7tJHNfUTsbfi5utBVqNBdRTgKhx8ABYmmxG6onJSm",
+   "symbol": "INTUon",
+   "issuer": "ondo",
+   "coingeckoId": "intuit-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2zPXCLK3Docu4Fmh9rTmJD9VjBmz6h5W7dgoysTPGwPY3wePPbAtPzj8sgd8HDEa5DkvigPxfT8huYD9p3YZqGzT",
+    "4STmR8ZEtbhUDBVDbZFjBW7T72P71oJTSSvpzGKNCVPFchd4VNSHUsmWXcgGM9ZPP7tm1c9JGnhGdc9Ec91Ku3ux"
+   ]
+  },
+  "aznKt8v32CwYMEcTcB4bGTv8DXWStCpHrcCtyy7ondo": {
+   "devnetMint": "8eJB1p1QitBZmseGbWbDNJ2cTkNLgWnixtMQiG9uMqva",
+   "symbol": "GMEon",
+   "issuer": "ondo",
+   "coingeckoId": "gamestop-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5ia1ACP5AUYxuQAM4VGe3ZjWfLPKRHJaE5oxfmk3ggzs9FNyTQc9LXy1eBLdXu8TBTEVYPXxcwpBXNaHmrsJk3oE",
+    "2AXJYBnZb2XEhfxtVStqtNMvpEts7vxpScpQCtVTqmpTo8fLKUqv2rZ9YjFaQv7CFQPdFxxXzcEPWPeqqyGthnqB"
+   ]
+  },
+  "Dig28Tf1ufhCBAsjTmFkXCgcNgMqDMYj5A2rDQmondo": {
+   "devnetMint": "EsbsYNT6gY47osePAShhY3TFEdWswCQcZ28wLR1NmcQA",
+   "symbol": "NEMon",
+   "issuer": "ondo",
+   "coingeckoId": "newmont-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4MBrvxCLkrX4dLyxG2P16THzUQagPyLndcbqhBPLujDUYGf2EQayk97yBn3jz2siKLhQpSgm4X4gCxKbSPY53P5S",
+    "62fJFvbiXMyVMkQ5jAuUXxWJQCJYNuMruogXiqe47jET8X49awy9NZ3AoLp9BFZmvyr93wfcPUvAsYpBK4QN12wy"
+   ]
+  },
+  "jYxKRFuXr6PEkzPpf1wWF7DhLL4gxGJ95Pv2NGrondo": {
+   "devnetMint": "HRCCYyVYttipnD1J6G55JFTv4GnKvQiK8EVCzoQg4aMN",
+   "symbol": "IGVon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-expanded-tech-software-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3R38BfdfmPGXsFJc6rT6cVU8ZTdDr4PakXdaR9oCzCasM2CjXi2DqGz6T82UjHEzE18YSjKqy6C3F3ToP8YgyryW",
+    "DKGqcxy2ZeV9WAEueb5kBFgewCL9ZqdwZHqTNbKnXpYmubszGgVT8FXQfzYVZPp5QocdCcm51HwQCZsawha7heD"
+   ]
+  },
+  "t29YBAB7g6xzgRJkzmc5NkQ7YRjE3NF8mhsLgppondo": {
+   "devnetMint": "Gkjj3UxRFvaSqotKuh75FnjTzo8E2eQn4rvwyeSSXiAj",
+   "symbol": "DTCRon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-data-center-digital-infrastructure-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5DBSDC1VtJjTghXUNdbDBftqL94MLM7Q42C6kuPKj98VwqV4y87WPHmNcsdTUMh4JFTkpn4R8zP6c9QsftXeKS9K",
+    "RnpmLHow2heKZtfjVzN7giVBBjvBoMDeazFAGUxjVGUsK8NZZ3DH5dezNZhiLcAaQbBDy9KQYavATPVPtKVHeaN"
+   ]
+  },
+  "bgJWGuQxyoyFeXwzYZKBmoujVdatGFYPNFnv1a6ondo": {
+   "devnetMint": "9nJmV4jNzHbui3ryKFiqTo55rKqkAszxnnGnM8oHhJt6",
+   "symbol": "BTGOon",
+   "issuer": "ondo",
+   "coingeckoId": "bitgo-holdings-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2WLih3xHFWfy6EoKyn4ph87qyDM7Ji9ktRtDJL4Tsz3oZ3Q2dh7oiKHLS1mdDbJpgwTDtQnHvgZqNmX6TzrX3K7S",
+    "2oBKYybZGEMXnGihqyFMFm5tePVwaGAd8fvpB6gAB2HvneXRUfbA14ydhuQa7V5RjzNG2AG6sgvqst75B6A152e1"
+   ]
+  },
+  "eGGxZwNSfuNKRqQLKaz2hc4QkA2mau7skyxPdj7ondo": {
+   "devnetMint": "4mUzCFDDTVkDXwsPjuXYMuiQhst3HLtbPcNyz7BbbxQi",
+   "symbol": "LLYon",
+   "issuer": "ondo",
+   "coingeckoId": "eli-lilly-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "vkXaqYakp8Zih8kp5AHZfo1VFcRAKMyZFyrkgXUNPmzgSfg96jBB9WGcDE9Askg7tryMBs21bZtCproq8YrHAY8",
+    "5RiqgXtrzKZ5fTvYhNEdKFuk7NQDfLLkeG4U1HZJBoVHNptHErtSoMmVwDWGD86jQZgEQuukwfejkoLWQDbGz4Jo"
+   ]
+  },
+  "HXFrTf9v9NdjGUTnx4sojR3Cf92hoBsQFUxKTN7ondo": {
+   "devnetMint": "8UrxYMq6iFV6uWzN57matjrT5TZ4A49tsDTRkD5WCm3V",
+   "symbol": "RDDTon",
+   "issuer": "ondo",
+   "coingeckoId": "reddit-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4TxqbzhvgEFRZqiGzfuQYydZKesPfSXaGbFN5LgqNoHwTXSPDzD7cV5Bx9gkR4mg2JkSTEezy1HExnDokXL9EjWc",
+    "4tKZyJBje7KutDqZ6HSQEXJmF73bKTXgDUvywXhgMf3JnevcrcxUWYjhTMkGiHEXasqpNYDXuAUCTWQMk8jAh9CY"
+   ]
+  },
+  "ivdDracs2s7jCP698dJXKSEQdVrNj9hasJL1Uq1ondo": {
+   "devnetMint": "8TFBKCBYi2TsDaMyiovkZA6aFHYu22U1mjazHpBjxE8u",
+   "symbol": "SHOPon",
+   "issuer": "ondo",
+   "coingeckoId": "shopify-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5o5reDTXQHk1gyiDYeuzpMjfGbV5EPGRNk1jAKW2U2kemDtwoyUPPPz8N8NcBzJHQ6yjpTTQuKXyBHRqHGHmTLDG",
+    "4tRQwFfdQUBhAKo7rnZU6kJt3d6MayrQouALpi1Fao7h2sKBycJvXFBby75iJ3DRveBKHuex3TuKcNJREFe2UTgb"
+   ]
+  },
+  "CZ3FxxSto7tsjkSkqMek1C5p3RCFFmkwKqW57nbondo": {
+   "devnetMint": "F71bNqowrra6mrkUio2n9cinxiTibbxqxNftipSsQhky",
+   "symbol": "FLHYon",
+   "issuer": "ondo",
+   "coingeckoId": "franklin-high-yield-corporate-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3qwPTZCaBsMS8RrbApKi556QNoD9DjyBHyJhYEXtMcx6VSyEFepoV1kBFyGNEVoh8YEZY9QJXTXpmcn2KDC3RsQD",
+    "5v8vdhcGDNdXfc2Jn97h8ZM4qT6VP8JnML3HyJa9vMiPkuufzGRfsQi4SVpxJrs8PgkFFkX2SRQJLThufLqPijxb"
+   ]
+  },
+  "14Z8rQQe2Aza33YgEUmj3g3QGNz8DXLiFPuCnsD1ondo": {
+   "devnetMint": "48PDsMcDsVKbj1NMbsy9i7X4EnpN3tFdVCqp7fkH8s5d",
+   "symbol": "APPon",
+   "issuer": "ondo",
+   "coingeckoId": "applovin-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5SHxmLSVNWRammfbnuqcaakknJTtTuNRnreANwp7oY8UshRPFarZVDVsxZxLmUawmmG9UsPrxJf7eEr7gXyYjFc",
+    "5ELaz8S9rWHNn9Vpn1kwQJKwRQ9Hhg4FsYZXSvEgxiUGuTQHS7cx4ZVqXavMybsjzn3whdudeyfvXfNnZsDDjAVV"
+   ]
+  },
+  "81xLFvCzFaUM3KDxSHC75pXu3RPCeSeCbmGBY8aondo": {
+   "devnetMint": "27QcQBBrr4D2EpQqt8tqz8krXgfrzUhm64yC9BEiraGk",
+   "symbol": "TXNon",
+   "issuer": "ondo",
+   "coingeckoId": "texas-instruments-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5ezbZgZ4mmdfHoHgjTxqcK78UuGReFW3iCjHqhqTa2AsDBf2LNLn53gxEuP8r5GscxAfS6Aem7xcJk1yz2s6TEuD",
+    "2XoRmeeo6K3fi6tBPSbF1Ep3nUxn2zGibkyBhWKLXnhAB3rP64nRDUjzs4rvpCiR3uq73WFQfEUKpGi4NkSiYEXY"
+   ]
+  },
+  "EvzskrQ3vUUkiMGG1DzfSDyG6H2WCMy3v9G8fzzondo": {
+   "devnetMint": "J9NsBYaQZfzrkGzKRq9t5npfPB62WHLT7r6StA7fXroX",
+   "symbol": "URAon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-uranium-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5Q61gLw1UmFYQkPAoLaCs9AY3myUXMBDj35Q4wD2qESYHQyZmvn4MSqr9yYKAMJuEBYmKe9J1dkbnGpjqW9ARtG",
+    "3azjTrKj2S2Xb7WzsYG2dzDt3BddxzAP2UneQg5cc4v7mfwQ1KisQ7TdyDuPLi8SgctyWP8tNNxYdQ97rhso6Fov"
+   ]
+  },
+  "CYqLHM92EhmF83iNgfN4A1j2ckjsHigRvXu7xHCondo": {
+   "devnetMint": "GCfXgdy1kGCdVL83J4ScQuQ2vsUJCRmxCBTda2x4jyYH",
+   "symbol": "FGDLon",
+   "issuer": "ondo",
+   "coingeckoId": "franklin-responsibly-sourced-gold-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2iX7z6mfhEfR85z57JwkYon6EvThYnCMRbCNf3YqnqTqRjZriXSBZLHnNX1a2aGHVzUMqoBRU3TVLDcp3FUzF1Do",
+    "4noS9pQzxocgvweB2StiVsp9H7HMecF1mHgbsMBRF5rxB6fhYhvDSLhdnytty7WbjFgZzBZzEMhT2iRkzxQJa7V7"
+   ]
+  },
+  "i6f3DvZBuLpnGSqS8x6WPeStJ7jNe5KewD6afD5ondo": {
+   "devnetMint": "FXoJTENCrmtiDVtRbBRMa6rJELELwT6N6oUZ6C6Pv4Mz",
+   "symbol": "RIOTon",
+   "issuer": "ondo",
+   "coingeckoId": "riot-platforms-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "2uzxubm2rvM29F2kcd1o4yMyUnWgGuGiq4bm7mKMR2TBv8KwhKTCNETu4iUXeBSp2QJrQBaz7BMLZrQnaTmo1LqP",
+    "2JT8hyjL6E9y7TZCXaLhZZeph3YpSCFLegDFcjEXrkFM2RUW35JvRKyb5M7U5bGeq5ks7jdyjBozhWNCDgq42t4T"
+   ]
+  },
+  "CYAwMGyuNSDu7NpuccNwcxMNS5Bu9akxU2Jooyiondo": {
+   "devnetMint": "xxdsRtTippiEdLQy6dPdTy5gBiD8gRDrjGZqVPEnmB5",
+   "symbol": "FFOGon",
+   "issuer": "ondo",
+   "coingeckoId": "franklin-focused-growth-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5r5muEsHA2iScCnoogjzHN8SwFdkHurf6XWvuxsmnwYdwAqn3hNym9ciX8tLESgsHJBZqWfqT6nMXrRBc9GZZxQo",
+    "54QMagiL5F7zd6C9weMh4FY5wTfFbPfu48SwrugUm3ysWbAB7wiRS9AXmnZLdyJMCwj64uCmJYpuEK5VZkNTk9Mg"
+   ]
+  },
+  "1MGRpPrkhEsCm2GCWD3rsvEU77xTTLAzfKXeFgFondo": {
+   "devnetMint": "BkhdwZNtuTELbDvZppDd3mBTt7iihTHDb1basCFz3kvp",
+   "symbol": "ISRGon",
+   "issuer": "ondo",
+   "coingeckoId": "intuitive-surgical-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3G3cipq4Fq6yT2mZaWbxV3sekQ98pfjVeVzodTTDpHK3d1cJR7LKQKm66V8uYWu1Awa1MNfD5qkp99HvRwn41cKv",
+    "5QMrzocHLqFEtdKVeL4Q7FYX99F4YD39e611VhnoJGYzG1qGF8oHygDnpWH67UWguY2JqSdQysCa8V1fffVNS3aE"
+   ]
+  },
+  "JmFLCBwoNvcXy6B2VqABg6m784ubkXpaEx3p7S5ondo": {
+   "devnetMint": "94znCDVSdU8QiAtX2uZvKtnfTCYsMSSUA96zpkk4irh5",
+   "symbol": "SNOWon",
+   "issuer": "ondo",
+   "coingeckoId": "snowflake-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "41wZ6BouY17aMMyT3JztNeJB7NkZAV2JJAVHothNX2yWfk3MjHGA2AuephfN9nGwjffbsEVHuv2wKLS15KBT6sX5",
+    "3DXPphArm8rUn6K8hK9YK13nZtFpsU1WabjyRhbtAgUagdwijtieV1HphG2jMbo3dJkfyH7m1F7tMjErjpDahqjp"
+   ]
+  },
+  "DDZQijTbaSd3Kas1r1bgCnHPayk8vTP8SfZWp5Tondo": {
+   "devnetMint": "EvbcYBLGMWbzHCxN1adNzysdkzyx3ygoFejA6oKzE9vR",
+   "symbol": "IONQon",
+   "issuer": "ondo",
+   "coingeckoId": "ionq-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5HwD1gkFRByunsxjxuDFv896XA3TzunWRLKcXr46aHpZ6Uny3bfV6QPZdzgXwknbaibpNAoU4xyQG27RqUZiVKHi",
+    "cmNmNisvn7C5oCXjavvkHDhBgjpX9p9jmKJngXK9JnL8xVV7HdKhZ97MrdRZcW3iaApH9gbPsj4AU7xJde2AsgQ"
+   ]
+  },
+  "bD6TafGhPo8NaeKEyge1DrZGAPB5wxK3x4fCpqjondo": {
+   "devnetMint": "HLtubxGD3ny8e4v7MTZMJ8SHRrEWhiuYFgzhMR4hnz7g",
+   "symbol": "NEARon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-short-duration-bond-active-etf-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "2dnjyoUPEtyTEdcbGVtMjBdV7YfvHdvYkAMrA8pXjnKngtigoB7PZJkP6azyYkwAoAsNJZNMeJs1nhK33UAzK2hG",
+    "2Aaezz1nnByYCH5yUit88YSgQv56cxtFnjPHz7zb9MvUWFRrDRRpzZKiiTv5UzNqgJh6Z6DxxC1P69MUefYWm4aK"
+   ]
+  },
+  "EEy57xbaLcUrN1HXj2vz8VWxeWFK1eZQZo4aWbrondo": {
+   "devnetMint": "H2UfCSzXtseN2v2uSkdkU1YzLFPKrZcjH5Hv2PGtD3xR",
+   "symbol": "SHYon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-1-3-year-treasury-bond-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5phHpqJwgUvJoYpwaxZ8J6wtYLpKccWYF1atqB2PbMiXnu8WnuwfoZFSU8NVBKymLnoLqidjs88oD4SEKatPadL6",
+    "4omuthVvwNkA499GQDwgNmmBvLec1jbeQ8oNkGezzC7z7kDc43HTY1ND5dA6xEBVUDtVDZnsfQJnhZeK4iepRrGt"
+   ]
+  },
+  "D4uWxzR5StYC6sTRhVts8Eboy3pmVtHeNC62dnQondo": {
+   "devnetMint": "67sm5mkdUs8D7iCDQHBfsmyfjLW5MNBugZTwVN4sbTLN",
+   "symbol": "IEFon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-7-10-year-treasury-bond-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3Wt54xvygwRkSqreBdvnfbC7abBLQ2TiEGMq2CDZ6jn9MCM5Q7Sm2eyhPBQQPngxFqp6izvEwYxNz72C1Pnr7fPS",
+    "2ic4GMU6esi2jscrZeXLDYdWttdydP6QYkPEbaSxacEvuEgUebKgbBCxUp3i58CbK25f1VoY1bCYZvpoCYuqR7fS"
+   ]
+  },
+  "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo": {
+   "devnetMint": "9zkm46YroMYy2uDeb6TnsFSuf5r49Lgg5ha9MyZWnjvZ",
+   "symbol": "SOXLon",
+   "issuer": "ondo",
+   "coingeckoId": "direxion-daily-semi-bull-3x-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "qyFXdExeYWkDqyXxjmczLyJEUEvpLiyUd5iLU9FccGsxNfhNGCRbyx7T1QpmzbRSR5Z6qNvdo1LUVvaPhhGamtm",
+    "35jzzkwwrMQvys3QENdiWp3fstrX7xUiqgUAPH5FB41usaoCdtF2NBJAR5jAH6CMntL9wzmXMXMgjNrCN6mfMvDc"
+   ]
+  },
+  "hqJXutLF6f7DxStrWCrnZDfXzbNTZmvi3KheVi6ondo": {
+   "devnetMint": "ALPkMZKX5ds6EE1oebEGkWJ47XvbBKZF3z7nwANYA6Jq",
+   "symbol": "QBTSon",
+   "issuer": "ondo",
+   "coingeckoId": "d-wave-quantum-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5GwkzBv9J3gQeFQopUx5X4dJn2veLi3fiR4vwpdERvBJ7MLALRBkcsLFmKvjCfVXS6xVntdgpaWkHMGNx6HYjpYh",
+    "2Z2VCQZXTafDnbMKUzccR3bcWvUf8L98NYiLyC2Hs6Q7jyEfc8dzjfU3RKrPHmZdUCc3kUBKqdi2Pz775YCBvKgh"
+   ]
+  },
+  "F3dMJ9H137YUNc9cpN3gBWDSq4MSRbTFtojH65Uondo": {
+   "devnetMint": "A4YP7aQy7kQjJSRJJqaNaqKMdEuZQ7ArsSy3WNZyNPAk",
+   "symbol": "VNQon",
+   "issuer": "ondo",
+   "coingeckoId": "vanguard-real-estate-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4EapyTRvAmq47YfjbDmMxR1aEm4fytvwqbukssmEbbXEzgttjAA5ZFhhaPMiGWydwgTjmTuPbz968pZKYZKUdyhE",
+    "od4iPpkMR4UzyWRVW6qvfEBbLSyo3y68BnV4FGUpdKztShjuNJTsr1M2FShrRoWtCFWsY7VqrYWrghFM9eSyfdH"
+   ]
+  },
+  "b8UDyp3Yx19rcdaBUNegoojyUdhPpiPQ46bFrtQQQon": {
+   "devnetMint": "DM7u3pQu4adoLytmg5kv7qkELhxuJM8Kn1Lpcykegnuj",
+   "symbol": "BOTon",
+   "issuer": "ondo",
+   "coingeckoId": "robostrategy-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "eHqEwFPTnZ9wJ5RZMPEhtiPLh9p7yqDKWMenjWu4yFYD98k14hvMPKbDCcjXfwz2Vhymyr74GeMTFM3iXbpU7kH",
+    "48J4fGx3N5prRe3wDuqSrbTVK1pwYHKoQwjwyeAQDPr5atBkYZGvWfGxCx6ae9VD3wPZ18VfeSjwKZ1SkbMKBckq"
+   ]
+  },
+  "ZtAY65FCh3YB9H1wkbjRxxY5nXt9VfuTTz3Mzbuondo": {
+   "devnetMint": "AH6oc2FgV7267EvsaJTXLp9hqjsSZDSJvkmgW2FsKfmU",
+   "symbol": "NETon",
+   "issuer": "ondo",
+   "coingeckoId": "cloudflare-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4b9zAyKUoMcExbUSrf4Kgc5F6s4CQu25GSdBPWhoZ5Mqj9eVdKnKGvBmPx5kS8kYPpHb29tNqxtRAmkbJjq9kJwq",
+    "4xdJ4ttn7f6gJ5GiqLGu8epURCYZtGVJXXPhMFWzVPRABGShihJ8Qg3HwRBPpqex5qTx27phRruUqkqgKvnYdzmM"
+   ]
+  },
+  "149o8ppQf9SzKCKXZ4v3dzHkwumvtQSRzSEkr29uondo": {
+   "devnetMint": "Dox4B7sq2nyY2NPiE9t7cyGSqjxBHTnmNhcLqLxYj4EP",
+   "symbol": "KLACon",
+   "issuer": "ondo",
+   "coingeckoId": "kla-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2Tm41u9qH5BNKF5hLMr7uEgjU13jGTwNmTpegDHnL5Nb6aQLQ8VCoNgZgQ1WA5SuQ8fP2Usyzf1goayPub7r4Sb2",
+    "qCGzdTNLWhCKhx4CQsRohQBoShut6naEZXtZAZUXZi2g1ZFFDxsajYzsoKgNL7j1jKZGWMGua7LaNR5WGCNRFkU"
+   ]
+  },
+  "P7hTXnKk2d2DyqWnefp5BSroE1qjjKpKxg9SxQqondo": {
+   "devnetMint": "FcgYGykuouKoK9HyxbsRgYgH2wCHvvNpurYL24wDvT9",
+   "symbol": "PALLon",
+   "issuer": "ondo",
+   "coingeckoId": "abrdn-physical-palladium-shares-etf-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "42VLBoHsJE9wr6wWVdK1KGAs6haSqQWnbrrM7vj7HNsoEeMcR5Cp4DAD7wZxYn94nvFZG5eiHDCptdAsg9Q4KT3H",
+    "27PV4E11iRCAnDwNWf62WBWFZjj4Bdi5tCpxwi5HUvicNFYRnKgcgnUfeR15VCp2AydYt1jyLkYYMiqve64mLUyn"
+   ]
+  },
+  "m6oDLvJT7rY7M1TxuLWP3pWmAPg2cCWDQR1NKiEondo": {
+   "devnetMint": "Cc4BBxWEArh1sMstyBpoMsYhGAWfyxmg2k3dYgpbHEir",
+   "symbol": "OKLOon",
+   "issuer": "ondo",
+   "coingeckoId": "oklo-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "R5mu9L1Qurk9isEFKZ9qA9Aw5nkVpyLJGoaSASWPvF2yvL1hYgjdzNB3Wxp7nuf2khe67YMtpxAes6rLWb79bxf",
+    "2bLtKisYaPYgFHCbKmVKvsic9mxMQtiaEJdDknr93JRDmcVnrJp74bfXZFZcHKymnRdPCgWVCDXkqawpCm7NScMW"
+   ]
+  },
+  "WNZBSkNBNP3Ct1pcFn6Fu4sZQFhnu48EsM9voCEondo": {
+   "devnetMint": "3yPowMJHqi2yvNktsQMumXQt3JKa7kuCzuUaaARHGtfJ",
+   "symbol": "CIFRon",
+   "issuer": "ondo",
+   "coingeckoId": "cipher-mining-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "BhJUezvkohKxLpvhrZWEgoHav7VZLi8THXakS6GTBAtWTjuHCoEooimSv4zqUgNwjjzLC9wFh6zH6fvKAJzuXn7",
+    "3LZgsZQ4Azy7hqxrDxVcLjcrksotTgsF6Pid7czhU2W3TxPfpz1BbxjWcsDsirWRnikWhM71dRy7LQFYZwLVNfhw"
+   ]
+  },
+  "XwFm5GiKPVTvPiEbQpdc6vJbFEpsUXRMf6TcSxnondo": {
+   "devnetMint": "3Yxi3Ht2pN22E4R3jwuFGH4JA8uVPFBZfWRxC7e23LPs",
+   "symbol": "MPon",
+   "issuer": "ondo",
+   "coingeckoId": "mp-materials-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5nKKkHkJkBh6etfGXeHkeSyC8b8JnomCNQMMJVBZ3LnB2CnEw386PfzG8hiauyBYHCqHzG59D2kGz8ZLhwqao58g",
+    "57ek3dGEUuZHn2untZkfmQDLtuLfhxs6HrVoccXNMJD3Y8UBfatuYLZpnk6pngbpPGq4B3fXqF4bfy6iffjMHb4P"
+   ]
+  },
+  "nP42LxpSZkUfnBUxiFsHxL5GKYWRZ1VxqGkMTNwondo": {
+   "devnetMint": "EenQTmvTw5eq2S9SQjue8yPDEqNr9cqcQyheGDpYEtxG",
+   "symbol": "SYMon",
+   "issuer": "ondo",
+   "coingeckoId": "symbotic-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "Sson97UmqS1VTAncJZdxDpfn8bnm4QkCr8caj8p1E7ot98gLDND245iXtYQMBLgdxbYADLq8LWQxLdQDS7fsFXM",
+    "4HP69CnUyfTAHxhe6aJmz8Em6nkcRWxmqyEy42sZmxiLgzNx66BAyCPq33MXru6a9QUwC3EsSm4Ri2PUJUU2sNzp"
+   ]
+  },
+  "cskxd6aqyqJMYgLZmFYfYecWkjasRJDEtm1QVxsondo": {
+   "devnetMint": "7vgS41o1MnWMTcojPerg7homMJyyBedFBZ2dFMY4fYa3",
+   "symbol": "ALABon",
+   "issuer": "ondo",
+   "coingeckoId": "astera-labs-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "27qB8HM79WwNBHsCJHMuVhbvZwgXpbL2G4fFJDdpkG3AjcUgh8ncGQ8rzdo6dhF77VcfQdyznvgiS3EUpdXUAMbd",
+    "5AbfxotHpuYpUuqWbsKFjKBRMcND7PjL6EAniycgBbu4DXWEjAFixushPSQp3D3MrHcX9JwFcNnB36WVSyAm6xH5"
+   ]
+  },
+  "exYfSJt6Fgfhfnp3bAD4roYy97hLF9npjYaLyEXondo": {
+   "devnetMint": "nJSLtBiXhoiVhL3Ki9VKQNLoGXwfEif9QXET9uTY9Vp",
+   "symbol": "WULFon",
+   "issuer": "ondo",
+   "coingeckoId": "terawulf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "Ar735RtVRG2746VB79tpUHxoVtbqrkBb5gVpLCGMuACm4u4o7T1Ywx6ZZttmrLkknQraLTdG3j2p4mqGp4So6Zq",
+    "2Rjqfa7rCRLibZPn5MH2JD9s6iwgadjsXDZxyigvrxBJQRV5jznGKm9B1ynS6SKpxnnTZkzNrYinwG9cJKfcKpxr"
+   ]
+  },
+  "d4Rc6KvP3nQT8zC86Z31zM1DJCSfUD6y424cKnZondo": {
+   "devnetMint": "HxHHAxAGHHp86BTJ6W3nvJSD1e9V3C5FU1hARaLggLdZ",
+   "symbol": "CRDOon",
+   "issuer": "ondo",
+   "coingeckoId": "credo-technology-group-holding-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "29QhcFvSDVsaSgrL5XF6LNn86zX9gUTbnmiKvEMN3BZvqnguRjaPKPysPjqdckkpsDYJCkSvueKvkyxPk7PyYYW6",
+    "38k6xLLUmyZut4afZaDjkuY8tDiLrRRQ7BAWp9a3WrheZJY4dHdKpiJVKWTcqMtxVPpjXGRnCiRwrtt1TQoBNe7M"
+   ]
+  },
+  "c7KEKjzaTQYpTrHM2db8yq3bikPpcXrHgBV8Qcgondo": {
+   "devnetMint": "5gST7NG4481w9PHEisCPW39KUhoe8aYFHiqhMZxyWQis",
+   "symbol": "CBRSon",
+   "issuer": "ondo",
+   "coingeckoId": "cerebras-systems-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "7aquQkm3pikJczMJkyCCqut94SW5gJHjGWDvH8uTuk1fXF5MuAqgckJ7UmWGXtfU966QJsA8EpGquu1NQjoEbkZ",
+    "3rtb5NdFs2XVd7KGMzKu6F7MRD17uw92YnvMNmbMaBLdJzzK5EHqKfjsNNVXEtJkMqGePFMQkGhhH9QdAtS9typj"
+   ]
+  },
+  "e83tWWrVsVk1hRGNz5BCwNr9TMBNWixmoUhWgYcondo": {
+   "devnetMint": "HS1wzv7D1LbW2mjGr3xBu4eNSBhxMWNwN26Pkg6uakJn",
+   "symbol": "ROKon",
+   "issuer": "ondo",
+   "coingeckoId": "rockwell-automation-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "42gkamDCH5GnBdsm1Sxbb8jYyAtZYvMSKQ8kVi9bNiVVxjvNzQ9WAomynVGpW15ySefoMMZhKde2Smm1zzgcSush",
+    "2nAWHw8d8wfZMepM1kHuvzzsfSR7tM2sMvb5sBXmWYDQHADsTazRTvzDRfa1LDqewsCfewDfsLd66Fb4hsvSkQyw"
+   ]
+  },
+  "nDetEKBEk9chztCXSYNrU5F63s2RCEQCxT7BhxDondo": {
+   "devnetMint": "DTSANE281aSj8B1bRJknnDTNmFcxVhoCfsaGxDQgCDVg",
+   "symbol": "LSCCon",
+   "issuer": "ondo",
+   "coingeckoId": "lattice-semiconductor-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5W7tumzNmRcamRupxke2xzHRUuJSWQkngv95bnYiHdmA5K4kRjuyCoaGCk8qBPoT2HxVyJJDEgXRUDJbYfMzYNYm",
+    "T8eZWe9dSFrnb9TwfacaBkdyguatWEbZcgK1snBcaeV8jWwf1dDCtxGJcPP4jDY6UoovXtEKFv2LHUd4sz3oUBF"
+   ]
+  },
+  "ThwGDsXZ6iKubWuEQjmDxGwF3bUERDGbBXvcbjFondo": {
+   "devnetMint": "24V5mMvMLc7GLXZSvJAGCYSfQnPzNK7FBQCaiv5GLjXX",
+   "symbol": "OSCRon",
+   "issuer": "ondo",
+   "coingeckoId": "oscar-health-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3VQbVwA5vJaDBHnRWhfgntaQrcJJARnWvEW66d5VAbbWjRSA5cmaxofHvqAhn8ZoGfM6e5fPCcKqEpMa8Jm4zSYY",
+    "3EpTEkARoiDJGobg5Xpg2hsxdjSMgroFHzxMrNxtDaLodWRuY9vw3YGJ8ccY5BvmmcNqJPSbQJu8PCJjt5oMuSJB"
+   ]
+  },
+  "YuFZvc8JCN3a6BUAqwnbY4AnhuVEXD4V7QnBTmwondo": {
+   "devnetMint": "FKpn6QNQM97RWV49qbevbvDxrsrC39eMDJLrUWw6kPY3",
+   "symbol": "AAOIon",
+   "issuer": "ondo",
+   "coingeckoId": "applied-optoelectronics-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4wHRoZ9grY6N4dhBCLsq2PiyACA3ZXJJLNpgNdZKy3qcVxBMhAEaohAjXGuzyYZkWehfriTTaUJGjbwbvByiWoGH",
+    "5SubHdMqRNGHTKaJTJyjJwWpCSBj2eABGh9SckrnBREJjmigpFaFMoeaP1brjyFUK9c6AotCVS3SAvYkhhCYmNBY"
+   ]
+  },
+  "f1yQz2fo7S24NqrsfaWDkmQ8xoa8yU72c9rEEBdondo": {
+   "devnetMint": "3a2KqoR5UBAumHnFPHyLdyttXtFAwYfrvnjUBnGTPdv1",
+   "symbol": "PWRon",
+   "issuer": "ondo",
+   "coingeckoId": "quanta-services-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5pthKjBvMPGYejydcqFj6NRhYvXDxtf1tBY9WSkkXMiks9g8dE2oqUEaCSnUXF9BZLDLWswzHvxDxGcpR7FdjRCY",
+    "3qc6zWYSMoqjEtqSVyVd2Mc6KLmQmxmTaF1EXomYx854B5PkJmNBvW5jTGwzMhgij67c33uSPJpzdX3zjvijQ9yc"
+   ]
+  },
+  "Bp26APthMuM46gMFTo5KYpo7b92GN2xSCor7f9oondo": {
+   "devnetMint": "Hgj8DEHc3j1KT4jFJRwzZS3sDaS892KxUrJ4E72wd5NM",
+   "symbol": "ENPHon",
+   "issuer": "ondo",
+   "coingeckoId": "enphase-energy-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2boCUAREuvTSf9YwtSvrurVzu747CUsHJUK91Wtofu7j9MXpfLnYgDstnCtwWBXDMrcdSoQ9maEvYa7m1yRTHFgX",
+    "f2a6TMy8ymaDbDz2zppXu8Wrme17dCJgKcGvmp5AmwPHCQZEssd36kgQQk9VahQN8MyxQGxjKCQBuQVEBi8D5xF"
+   ]
+  },
+  "FLqH2jB2DZPJP5nnVFAakRKaNTcDZtq71Pnpp6Aondo": {
+   "devnetMint": "7hmPAMGWQmQF7DxhS4VJGdg2pMSzcG4Q7vE1e7cCLt7g",
+   "symbol": "WDCon",
+   "issuer": "ondo",
+   "coingeckoId": "western-digital-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3GKdJNDGXHGh1VbEwohCAfYquW8NL6XKAax9oVTRknWpfyu5qHN5QgnDb3VQVWV3WkmrA6awxEUA8j45JrEKyHqc",
+    "47pCRqvvdZkUV8PUPhtwnoKAYAMZ83zJfLHTsNxs3VgNEKPp1xwzX9tgfxUUiHADB6qsFhwYAhE6mVKbEUXbbTNv"
+   ]
+  },
+  "aLDdFsr3VTUQaHFK6yNvQxztvxQ8nxW4AMuSGC7ondo": {
+   "devnetMint": "HVi8vZaWF1AXCNpfLyGyS3pYiNYsj9ZFpVhH7W9ktbXM",
+   "symbol": "FIGon",
+   "issuer": "ondo",
+   "coingeckoId": "figma-ord-shs-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4RaxqbSb2TrZaG81XCAWo9fV6AzxEdN6fjESNqvVrihCeuvppexZEKF5a9p8W7wu8ZPB1gVXPCG9ckQ3NgdKAH7k",
+    "2BWSJPygGDqgaR2Ho42v73uVTWshZdD35gGSGWa9kTAiBAAVmBUAD1vygtfbgAWkg8a3fxWdMDAbRdEE8WzCuuef"
+   ]
+  },
+  "ZWUSgDGQTQPGJyipzgJKcPhxgZzSBi4q6dqQbgCondo": {
+   "devnetMint": "8CBL9nyhze6Bqn8RF9LPHAnifUMF8J5PskiRk4wxcn34",
+   "symbol": "AEHRon",
+   "issuer": "ondo",
+   "coingeckoId": "aehr-test-systems-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "sridnv15cSXQ1tQJqRFTaFrrmgVWgjF9psfaoexL3kBpFhuivXLCameNsf25VE8xxDVUQa3mgu2Q2R4KotSV8Mv",
+    "3fXtXWUKbLzae9jQDWDtCwqtM4Hs7N9EU21HMtNUtvS1nbZ8r7LyLktDKkAF5cQFitxU8ZQPWDPBcSL3cSDACguu"
+   ]
+  },
+  "14VP7DvCAdBCc5XGNZkPt6zhtPzJrWWS64Koxtxyondo": {
+   "devnetMint": "DrTLfgMstz9PUCErDCAGkxFAuYMiohMwUgTmErpSgPET",
+   "symbol": "MRNAon",
+   "issuer": "ondo",
+   "coingeckoId": "moderna-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "1CBT7k5YHSf4QcGLVxoumXXXtdqVYjMYbrDZzPAcHLzTWDbDioYMMRKD7BVuomoFCuw5xPpCvFaJTHg44NjHSzT",
+    "5qw86RNnNuTKmaxNaZrBRsxXRatsUth8n9Egu4fN8sgv5SeL3S8MhKychydAkq3rNNSKe4xHP2jcxMnFLGp93H6t"
+   ]
+  },
+  "td1aY5AvYQuwGD75qNq9aPipMexraN9mQXJwqifondo": {
+   "devnetMint": "6pkEJXRPMY9b4ndc71CiyMcxU5G7sPBm96p2Fodh8aJ2",
+   "symbol": "DBCon",
+   "issuer": "ondo",
+   "coingeckoId": "invesco-db-commodity-index-tracking-fund-ondo-tokenized-etf",
+   "decimals": 9,
+   "sigs": [
+    "23kN9gvvFkvCNYLuHu9BU8eyePZyLqFXrbS6RuUraWds51NvHe559gFVhitF2d7GDsptbVdR9RwyzVySUvuRAY7a",
+    "5gpWALwn4a8oCjHnkRpuMpnHTiuNstZMs2vy4r1gKjDsp2CFN48uAP7P7DMziiGU3Cv3ZTAxanfnuYL8thd93cwK"
+   ]
+  },
+  "tiitb2Z1HtpB2DpVr6V7tdCFS3jmTinLeuGj9EVondo": {
+   "devnetMint": "2mjuSXzhdosVLoviqvMyvueMkCqqUm7VRj89qxSeHrZh",
+   "symbol": "REMXon",
+   "issuer": "ondo",
+   "coingeckoId": "vaneck-rare-earth-and-strategic-metals-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5FzFRjSJWZiF8qTn4uVZqmTUJWBdL3uT4SLG3Vta52vgrXjEQxqzWYaJ37amSdqLFGT7BxZp6kSpypGKZfyq53tR",
+    "2ybMgcv57j4ohPut8T6HSbe48b6vWGsCbB9EAhe1p2tsBrsVtuhoBQvnFrMuwQJzPxEbyYETNorvPrLhqvqmYjUh"
+   ]
+  },
+  "amE2ANm5dyG6RTkJHdtzvWcuR8ChBZCEm5Jiqwdondo": {
+   "devnetMint": "dVDoYhGL6TJmj5fNot92VzVnBWeJ2kcx5mZNTnRPCEP",
+   "symbol": "NOKon",
+   "issuer": "ondo",
+   "coingeckoId": "nokia-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4J2ErTaVTvAZr8HDPVhNQ3TDCS88ibprQAUJFiEd6nJia8vhbtZRhid11zdETPnTTtEzr5pTSRi3kSVHWrrYXCir",
+    "4sdJzvKRbMjfB2DFg6NWivNiaqmUjuJeHG1iy4ysGoQ6PLH3DRPnbe3pLDwMWBBT5WA29zBypYEKWdMAqkzCUHeR"
+   ]
+  },
+  "iLDu2jjp2i3Uqc2Vm7K7GLiUj3hR4Un49MtD7c4ondo": {
+   "devnetMint": "275y2bp1pTZUK5Cotxia5AAtZ3ZHMjHF1zfj1QCSQ13E",
+   "symbol": "SBETon",
+   "issuer": "ondo",
+   "coingeckoId": "sharplink-gaming-inc-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3VjF9LpmZwAJhwih3zaAs3PCCGzWnDdpkCabKAkzLp4iHqseqweq1awuruTi3Cd5VcRPdFUEYngzGxxXsVwzr7Yx",
+    "52WHvD63Lr659XvZaqSAMREaifNhx3sUZsHbazmoBDPKXH5wExmFcaHs47U8nnN7svWN2LHvxZwDeeDRisM6g2gf"
+   ]
+  },
+  "f7iz4BQsnjw95EUyFiBKAnKgo7oBrycfzQdtmDwondo": {
+   "devnetMint": "Au62JyXL8hADgUfz8aoS6qoCWw1JWP4pojHAW2B4nfgw",
+   "symbol": "HUTon",
+   "issuer": "ondo",
+   "coingeckoId": "hut-8-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2asiCYckPKrB4Di6FbgMataUbST9s2D5Ahg4waq6XfVNWrUeaPt5GiWbGzQX7BtqK3BCuFa4s3qw16NGxAY2J9K4",
+    "2kpDkBYK9CP5uuKREqABtKq9gAUnR7bbMAhS74zAEB8mb3CtSVSErW9EjWM1aWZrqEYm4cpFy9Dit2wFD5f1BUXe"
+   ]
+  },
+  "KuiYLPVq65qixD9TgvxBC576C4gG6vVTCdbh2zFondo": {
+   "devnetMint": "6MVwpeFivdPD62kraTiDwPyxHtExbaauPuGpX2GJLnsH",
+   "symbol": "VTVon",
+   "issuer": "ondo",
+   "coingeckoId": "vanguard-value-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "49PzrydbMzDXmuuCPrrFTB6yafQ4afMxLn2aZaCRqJyfcx56CXv3bweP4gztwufBsyJiF9EPeivAM6eq9wCp18tu",
+    "3JqLeD3zk31Vse6jiWh4J9boUo4no2EPFNX3oepwZkamgon6P6jyY91ENVtKsVBBqRjJsf2jWcuiUkQzM9L6qTar"
+   ]
+  },
+  "e6G4pfFcrdKxJuZ4YXixRFfMbpMvgXG2Mjcus71ondo": {
+   "devnetMint": "FnAP5vu7h7AT4H1tNKdHbzXmXnwSYGr1RYhwhhBUX6NU",
+   "symbol": "KOon",
+   "issuer": "ondo",
+   "coingeckoId": "coca-cola-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "5LY42aPvddnrqkrvaXAyaVc8movWbFcN9cBhznJCyeKa81bD1Zd7xz1dKpZBeP7FwVN3qp6apbhYNSpmGUppqxUd",
+    "BwhKn4ZvaDo8s3NFG1HpAyRkyDmsWoDoi3C4vt25i8sCZ5UH6GZFNR4kazoJgQm4kaUjCLq52DmDtUEoztuZvrT"
+   ]
+  },
+  "CkWmEM2J79k6AjAwyQVHXteFucAL1zQrKLxLqJHondo": {
+   "devnetMint": "F3CxHjFaCbThwbaJxi7i8v8fvnmnKz1wudRzwHpWxkak",
+   "symbol": "GLXYon",
+   "issuer": "ondo",
+   "coingeckoId": "galaxy-digital-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3XMqDPCmJj5toYJokCDyTabBjNMpnQVUE12Z26tNgtNkdDofN78VhrmgtCBxtcp1CajVNAohv1MSn8Du41Y12iZ2",
+    "2ZZQJnuT5mNetY66gDf4KG45Ej5GRoqBPsf3oPYmsVevPd4LgfoEps8apVcERRwiiqUbHwvrVeLU8TW2unq91NBJ"
+   ]
+  },
+  "14kLsQVmc64qZexYuR4XGop9y8BeMkd77pJUm1Rhondo": {
+   "devnetMint": "CgZGZ49UYo2A7jXjk5U27F9tmyxJu3Y1z2bBoqMYbBzP",
+   "symbol": "BILIon",
+   "issuer": "ondo",
+   "coingeckoId": "bilibili-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "3YxLvve52e6VT8Ga4nSi6Vt8Dft5FvQLSPaUkXRgPcJs5QbvpS4VtuWrzyJ7McDFfYDH6tALcbTVBJpnbeX6vafs",
+    "4cUwikT9wfBcRupqzdLUyGCJ15d2FvP6ePWmUAo74aZzmzQxjGozifCQbwPHjQsphZefNhiorSdxUgmjXhYZRphy"
+   ]
+  },
+  "awCwGaVNbYJH2SyQJzgE3mB54gxa6SQEZSKZaHQondo": {
+   "devnetMint": "4zF6MxEEZMZHTj6ChjpjdXk19PTa1s1pqsKAUNf7qpFz",
+   "symbol": "ENTGon",
+   "issuer": "ondo",
+   "coingeckoId": "entegris-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2ksmiGijfhgfkztCp5Ha5szoVgY9Ns2zJj5gEHNyVoVv8GcNER5zgJVGZNWqHkjkL7BKd61NKW9B6W3Ljk6ujmU6",
+    "65D84gapRz2wanjMASx54dRAzkN9YHWmqSn2HrhiPniZMMWUMKJYvWcx34Fxjv3qZSLqh6izZVu3xa3z5KRBt5wY"
+   ]
+  },
+  "E6KSaqjvqe2HiUpbEweRxLK4RimQddigm95H9Jaondo": {
+   "devnetMint": "FycMjquabnojTSHCXun152dpg7pc2ph8DTAK5CeZ9vSG",
+   "symbol": "RDWon",
+   "issuer": "ondo",
+   "coingeckoId": "redwire-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4hSxbEctoiuuQWMNNBCVMpVJvguh24cNQeNjMuuXvvDoMnkc6hGCbV3Q4uHmr1nYVw57sU44vnwBCZvc7iPoRDWX",
+    "3eBWeFu3HDy3jb6WrNcdpvH6dgRYjQk293Xmb9fBPV2SeZoY5onfxqj44SB39DhvD4mA9P4sHYqbrWqZM4dbxHDN"
+   ]
+  },
+  "ETCJUmuhs5aY62xgEVWCZ5JR8KPdeXUaJz3LuC5ondo": {
+   "devnetMint": "DCEwRA55QFx33hg5N1mQvvsapEUNmU6D39ayKXtowUxZ",
+   "symbol": "MARAon",
+   "issuer": "ondo",
+   "coingeckoId": "mara-holdings-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4WgXcafdX7eSRL42zNuU6ayQTuPGZVBDJSAQHdr5q3uYUypn5k9sTC8T1RMaHH9fU5Di9HwZgZ6RXLWDAm8BHRH2",
+    "47FY9oSHii5b21CPzupQTmfjUwjqSSXEHKPKQ97o9aDgZNZ1QWeb2tjXd1YGChfaEds41raZ3J8B6J7cWjHJUPjV"
+   ]
+  },
+  "CBKcmEvVg5EgE3W5hVSPcBYWh6TFVjQwbmYod9Pondo": {
+   "devnetMint": "A6j3uNDPHUD8F4SnwJcvH7bWqCQuESsbuAjdRRdtE1Pn",
+   "symbol": "EWZon",
+   "issuer": "ondo",
+   "coingeckoId": "ishares-msci-brazil-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3CZCmvyjnAMr72ZtHSATxvmypRxHdG1hWpCug8Ga1cDNUnDYacxgQutofMhT47tSKz7UYBAo4kUuWwfwUmrhCE9E",
+    "5Woe8bgBZComrC4zSGetiC6Uq3K8gCMkS293jdDEGzVFLTgGMM8Z8YhAh4ztGLjQcF3xRZTXyfVPERZn7967jVcK"
+   ]
+  },
+  "rsiKbHCdsvmExvDfkYWypAXFsqKz6V8XuoxbkHtondo": {
+   "devnetMint": "EQSZkUeNVpuQ7aRjWHxLuGSeEhqtPYsY9MXJQWfphWFD",
+   "symbol": "PURRon",
+   "issuer": "ondo",
+   "coingeckoId": "hyperliquid-strategies-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "38Ng9JzttKkedo7HPmbuopKmKKwhqSMLTB2h9jC8kK1nW18AFvEB3ETTMjw2jfC2Dnt4wa4v1xTwFisvnRwb8Zcb",
+    "55ZKTF4ZGoUQq7fCgrZN7SA8R1Uin7bTzsWtJhvBKfCmoQLyr9LJxgWYzaUJBWrCx1BRjYpeUt7LtNfvWJ8nwVy4"
+   ]
+  },
+  "dAc8yWUrVra9v2PGsn3LT18oybsM62ysQ4ikWcpondo": {
+   "devnetMint": "96F81SXC9Tot7vAFwidkX6soRtaJURf3NExWCjvQYx8K",
+   "symbol": "MTSIon",
+   "issuer": "ondo",
+   "coingeckoId": "macom-technology-solutions-holdings-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3P1sUb9LPE6oDvTPC2UkibUHhbjGzPELu1mHHBbJnavaZn4rX9f1JWG4pPQ68mvV57tGTouxWMm4wpZbhcLj9ocb",
+    "37vP23A5peJ7r3kPZoFkG8zkZw8Mra9A7GSQ93nSBrk9UFJnrtbEmmia39GoC8H1atVqnUpxbFapoC8T7a78kpKm"
+   ]
+  },
+  "B6WqvLGXdGqpw7qgxeb5EGiRZEYo2apWpQybjYuondo": {
+   "devnetMint": "DAUajnzPhfhCoRALBFxCxmXUAFZNNGinAHipLU1BtxwB",
+   "symbol": "APLDon",
+   "issuer": "ondo",
+   "coingeckoId": "applied-digital-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4WS5M5MFATbshkRAGRgDNAYyq4bTVKBB2kvJQ5avEXdzbXs1MrocCyETA3583YHu7LcjTbRqyJcLd5XYDtgHaZAr",
+    "3CPooqdJh6vjNGt9Stix5XoU5BMsL6hesyNNFQ6pFkAkXhmn1FfVEP4RJVZRuAs1ghwPkP1wfukf7tNHvPm7cZrV"
+   ]
+  },
+  "7qy1j4Mechfyr6uAST3djH4vk4kiEYC2cjEytXdondo": {
+   "devnetMint": "CjSieegHTCDhriCG8nbTNioKA8c1ugXR2MvB3vPqpnoj",
+   "symbol": "ONDSon",
+   "issuer": "ondo",
+   "coingeckoId": "ondas-holdings-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5g3iowEiRk8ggcffdUaYoF7bMnZP5QWamSaY5BagNVePWtQYPLyRmgcv3E6CwY2YYu79K7gHWoR867FayGcjUx98",
+    "5aCzuV67NhyzGAHnzAFt9HEPQz8U65ERwmxuwSfC13Nc71ETyzzg2k633TXuWKB5XdBhxNDNkWyPm6z3VWJ86bPf"
+   ]
+  },
+  "yQ37dFiGAbzrb2FRAEhGNzRy5zFfoYGWYhAepFEondo": {
+   "devnetMint": "6EihSgSx4RHLfekmsyoy9z66mjrJ1pqAko1fVozC3uft",
+   "symbol": "NIOon",
+   "issuer": "ondo",
+   "coingeckoId": "nio-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2N2gq8JCWnhLg6cYuPAJUCqrXUrn9D1oCTGNWw6TjiDsxgbQgFRS7ozfF5h5dVsuz5YSPJZZMSTmsHe2qryA7EGM",
+    "3kat3cMkUhQUXyZsMS8tk1XgKHRmGX8cjunnW9mcEKgQvUNdGrtEPqW3kYHyqjG57ZXUFsCq3iNYXvcx62zS48t"
+   ]
+  },
+  "qCYD74QnXzd9pzv6pGHQKJVwoibL6sNcPQDnpDiondo": {
+   "devnetMint": "AwS8B6NWgEFFCCmVNn45z2Mib6jU6oQDcuoNQyJ1Poyw",
+   "symbol": "XOMon",
+   "issuer": "ondo",
+   "coingeckoId": "exxon-mobil-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "dL5qukXyCuSFZASMVQ7tZyEPEJ5nEc7drwENo8xvRBseHG1yZ4UckKDJAEgpjVLbsdSYHgsNtKGiyLFdiSZsqxf",
+    "3eCJdAFT47PWHaSMvzMgLThe4V5Mm7HY2oyXCphXJT9v68P3nWMzNogURfxfzN9ERMySuo2gLtGYSZuGSqLTbWMM"
+   ]
+  },
+  "uiSLmtLdqxtbQq5gkwYBvBrZpnSNXZn8h6sjLsDondo": {
+   "devnetMint": "6rmL6frnxsnaq8arBUb3h9JZwk7hC9W8eZqcbdvsGU1y",
+   "symbol": "SILon",
+   "issuer": "ondo",
+   "coingeckoId": "global-x-silver-miners-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5zzmDnULzE4vKV1shduM5SVZVmJYddXixxSmuzR6ZbnDs5K4Hsrz85jYscikHsoLjWo1Y3ScbRUvWCiU642cvDP4",
+    "3LMhbPkPXz25Yw8FRHHfDwKbot7fKuqK8UvRKQ8HXw7XEbuCpYBky5JUFdbYzYUqbgDvcJZyvruE7ddxSr3QC666"
+   ]
+  },
+  "cRx9VtwwPTZbVk1DjbMyKzrMWn7nJA22UpMyzFYondo": {
+   "devnetMint": "BT3YNeKSfPV6A8zSD9iRZ2t4sA7iDvJkMs89mhxGsjSc",
+   "symbol": "TSEMon",
+   "issuer": "ondo",
+   "coingeckoId": "tower-semiconductor-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3oKSQjdxWQXQ8Bn3euHgLw6ym3oVY3LbtNNxAkdYqrqGQdVahuGiJ6a1HKMqaBG9ezTH1eM9BeYwyPFvpeW9pVsD",
+    "4W1KrNb5LPFHwxnBWhQMFtnj8rQkfE4X2uimRUjoBy3fKMp4hXQbwzfMJMwyAwnT5cKybRaKYrqSWz3y4bw7FKF1"
+   ]
+  },
+  "9PMjLqd8zPdKkJUXarnit5t7tPL3cCscwHzy7ATondo": {
+   "devnetMint": "VcL5uuWWj1ubkAG6pu6oGknUmCCsBfBtiiS2bH21UKz",
+   "symbol": "TCOMon",
+   "issuer": "ondo",
+   "coingeckoId": "trip-com-group-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "3xymqfPYaMPk3dnkDbcShuUtusmxr6x9jhSf1dKn7PejtKGpzuGXqjVJ7tHbKsth4pst2UjA6CsVwnNSkH5n3ut4",
+    "5MMMfnGNMSYtaF7PSKNmetGs4tW6H9U8cfD6s5fMS89Jh3G5wp7ZUT8zoADE6n8d85wjz37S7KGPxc8QbC91yJ5x"
+   ]
+  },
+  "DiDWPZ7vQXfpaeQ8BX68XuDYeiQLv7diDxdeUpaondo": {
+   "devnetMint": "DuHSSJXohySoLkEiyxVWkXqU33LMHtebFL3sJe7k5voT",
+   "symbol": "LUNRon",
+   "issuer": "ondo",
+   "coingeckoId": "intuitive-machines-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4ykGphWrKb16PFFAHuLLCUWajYQiifPchVBWuYTm54SdmFvv8tppm4odf6hTnjT6bqu88v2KHggNz44U5ErWjexb",
+    "4h2o2DfTa5tVAU6ysTdXxu5mWPRmFz2HDFW1AxA9ADNrMFw5JkVDJ5ukZoiQpckkaHk4frXRBchVKvBKRfKnytt3"
+   ]
+  },
+  "f4ucqqnktrkdDAnwqcAAiA9Lggz6NAHJ3zFwipnondo": {
+   "devnetMint": "DAhTMrUQc3gpzSunt24moQhyaTqqdjCim1xxoeYoF2D2",
+   "symbol": "CORZon",
+   "issuer": "ondo",
+   "coingeckoId": "core-scientific-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4xKXVbQqKc3pJa1avGBgxQ9mZCUQJbAdf1oGUC9eo15494Fss3DaoMmm8ETrWvgNBr3YWZWtKJSjWnAUjrFXjLJJ",
+    "RQgHTJUmwCeSquZQoLuCQrsCwxBaiCn8noXGYMCajpHQTdFsP8uth1f8uxpj9zTrstE71RUmVydNJ294oN7HW9V"
+   ]
+  },
+  "m9GcsVgdjaL3KsdtSFHimnhtsUMpTHkjtwEG4Tzondo": {
+   "devnetMint": "AfGW316y718Z1tLAfbCKWwFmX8Apeyj34E7R4gTmk5rD",
+   "symbol": "GRABon",
+   "issuer": "ondo",
+   "coingeckoId": "grab-holdings-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "4G7GMs4Td4Gc1CZbs9xR8sVCw1H7q7FnzQqMSZSsuzAVfWaaUdzyQ2G4y8imJXLpimruAnYWr5MZqBz4UYSnH5da",
+    "4SNDscGWnpqTogVvHx7Kene8oq6gqcygpENooCnL2Pq8T3fe88Yj2688w9fQT7FL8oLEVjGhESYnMDVrDvuSZMbs"
+   ]
+  },
+  "v12TwfofSbvVqQ5N5KGG4d3J8rtEi4BjGfn2apyondo": {
+   "devnetMint": "FT82bryTT4A8MZoArtkwcNLab8Q2DUC5xwcSWPvNXdtB",
+   "symbol": "LIon",
+   "issuer": "ondo",
+   "coingeckoId": "li-auto-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "fdeR4rfrVpcvuPKJ1Upmmg5iApFpQRoGJj6eGZ5U4m8RoigNhKNUZCuZhb5scGANVnsBDRqU6m4Gmy1BaNHfTPJ",
+    "Nb4cW9HmvnjjngTVVimBNweALFqp8eEKZBwGDexNayTuEoE4n1XTbFSvwpiQ5WzfU7226Xu68SYhjcZvbnkbn7r"
+   ]
+  },
+  "Zfb5PTVfGa8AV6VxrTQJuP8CjMXFPMVkVVNpcAWondo": {
+   "devnetMint": "BCHnBHNhMWFt6ipfBctWxPFVbjgDrY9q6Fmnd1DaQyYe",
+   "symbol": "WOLFon",
+   "issuer": "ondo",
+   "coingeckoId": "wolfspeed-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2JVJqio7s1TDrg2fQuQzGwKQFPdKE4NEKQGaDxtyXgBZH7EqgDgdaKD3Hv1kZpANtsNPTiCbS89E5o4azmdeW9A6",
+    "ZFYZgdrGMqN5keNsiuQLKsTNGB9xNYhDg2gBp7NX1G91FuHad8DEkUj9J5nFcWJ2BGBx5f6wWonHzjVEXGDxqVt"
+   ]
+  },
+  "dwEPNKQab3iwRmjGvZPXhAmws1W5NsQGwuXwi8oondo": {
+   "devnetMint": "tUYC4V1qHMqzifuZAK8kzSrPV8P7JVYy2kRJjWvCCp5",
+   "symbol": "RGTIon",
+   "issuer": "ondo",
+   "coingeckoId": "rigetti-computing-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3CjA56MikG7BKKAL8PZYRYc7vtFaUBFxaSJbnnUPJZGCyWHHt7VTg62GxuC1Z99utU7PC6mdcpugXuA7HMWaPbaf",
+    "5hCvcf3ZucmYWeB4LvNAEBY5jQtGRuRYf1aGDbF5HutwkdC8yYqEtceqU9WZeqahqfPRdFvzgEiEADNRSQPSyWRt"
+   ]
+  },
+  "eGbh3V9R5ujWYwKJZAyM4Eg3sfzLhwKyr4bGbTsondo": {
+   "devnetMint": "AMq5Sco6D2hig9sFxDq9LCC4UHngrQd2MMshhRTC4YNi",
+   "symbol": "AURon",
+   "issuer": "ondo",
+   "coingeckoId": "aurora-innovation-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "EAwJJjpbP55X9hkMYx7cosauXFZzH1ZBeFHSceSdrLWVe5MTZRSr1uhZpAYBbYzhLT7f2usaw9L3jFCVVsgmzLd",
+    "2JcSAQ84HnnakMHUoXZbMiSWJsjdR3ULkjWN6oQSQTQPpEFrTBjdzZaEGPYyA4uieK7nxG54JTW7nFMQyJfkS5kW"
+   ]
+  },
+  "D1tu7Fnm3cCpKyyPXrqm5GXShPqMj7a2SEjjq9fondo": {
+   "devnetMint": "FFkWi2e6qvs1Vrs9eT9fMwxV9Rx3A9r3BLSo6CRAk6Ff",
+   "symbol": "SQQQon",
+   "issuer": "ondo",
+   "coingeckoId": "proshares-ultrapro-short-qqq-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5RQcY4bwnJzMKhgDfTA8YeQux5Uvrz6oB8HUuCcmkbTjdZXnNxRgmfxDnDkSyMyAP53MkDNiwTit5ZKdrYNtniWY",
+    "3kqXY2f49moVWbaTRny8uKqJbCpWMSrZD71geEiw2LdJTmDcNkfhVPXJ1ajMDH3LonYVbhB7hhNeQ1dmvVDvQqsE"
+   ]
+  },
+  "EoReHwUnGGekbXFHLj5rbCVKiwWqu32GrETMfw4ondo": {
+   "devnetMint": "FWYpwb9wSvnc1UU5hCZz1vs7uHDHqYgiQSq44ycjrmKE",
+   "symbol": "LMTon",
+   "issuer": "ondo",
+   "coingeckoId": "lockheed-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "d9iioJcv7txmDAHo9aF51a8jWaCS5Qt4bHbc71yPJgNk9imAtE6ANZn6tYVh6QCL873M8a2aEeki7XRUJmCxWeA",
+    "5KhS31C861Cc4t13a5zy6ZaN6kiG2Bg9VrrMEt2DF4gs3HEhPa6MyXrkUg6Y89sZ9bNxyPfziwmUZQDrnWJoWaf2"
+   ]
+  },
+  "Z1K14ngynqmrmfRSC2dRZGs1ghmnDKiiahjaM2condo": {
+   "devnetMint": "2ebJZdjznBhW1A4CPEKW5EEFoTEtqcdk7rKvreMfTeuB",
+   "symbol": "AXTIon",
+   "issuer": "ondo",
+   "coingeckoId": "axt-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2Q6pLtMTQ7fzfdxibyJpZbVEg1Dy71dAb35yAQDApPt5wgCDTgnQ5jSBdhZzpTZonytSnJFoZQmySG1Qnh6Mbhn2",
+    "3L8BiFiNhF3qCjSj6B42DxjhFZ36Vadki9TMLhzhZiPoJZXSFfQdrRvHGASTCHHtfYsV3NbnudGPiNUqvBTRhCsc"
+   ]
+  },
+  "1GNFMryQ6c9ZpMhgNimmsbtgYM21qnBJgRAFoNiondo": {
+   "devnetMint": "BTzg1wcdmbAgkp7VzQnswv1dyPHcDx1jkVKBGbmH5UuV",
+   "symbol": "OXYon",
+   "issuer": "ondo",
+   "coingeckoId": "occidental-petroleum-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "64nMKviTEPuAuDYmic9CuPmzfeHefR283UD3Fk2ASFCQYM5e9C7HyhGpMwcpso5nbwuMhqxA1JcjQa7QbfgpmTau",
+    "5Tnb4LYt5toPTt13pdzCHGt4EJ54z1bavZgaJaHE4ykvr7WDED1x72s1uu6MC6RR959ggJ6PhAP6LvKJwrP8i6a9"
+   ]
+  },
+  "ZmHxc6Gt27RJKxD2ay6UL4n9yQ7mKAq4XZQUeVhondo": {
+   "devnetMint": "4Jm3XBmM5YSKPbsnmoxjtng2uSJzu44dKmCFaL2MS7FA",
+   "symbol": "FIGRon",
+   "issuer": "ondo",
+   "coingeckoId": "figure-technology-solutions-ondo-tokenized-stock",
+   "decimals": 9,
+   "sigs": [
+    "45Nizy4D1LbbPwgeyZzyCrvv4TzCGz5bLfnGwNa4QUdg2iKV5sGgTXzCxAJaERn3nGV7MuVWiwbEJhcAhRsm4Xs9",
+    "pNMi4cj8tmYipd9UwgF9SYkdED4xQCyb5mUEUS33zxoh8YPFH4dyUMc9unGj14n7T8syoy3F9V2EREq7cS7X7k9"
+   ]
+  },
+  "Es2ipHL7qXBcLmZ4N7LP9PHBHaWaTMTAkxDwGGjondo": {
+   "devnetMint": "2sdgL5uJY39Dnp3j9RAWq8ZE6C7T8U9GHpCSZiBshGqJ",
+   "symbol": "UNGon",
+   "issuer": "ondo",
+   "coingeckoId": "us-natural-gas-fund-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "jPx1n6qCM2DQU1WTLKT8Fks9BBHR1rpSGwoazrkb8V1WRQkQJZZusQU9uzM3kYdTeaduS5tjhD5vNEooVEpHK9d",
+    "4U2dbocYMQgfVLmJ7NhQJjAmyqhfSLz1fMtM4SMj2jKpJ8riQBhm3CbTiduWFqceRayxqJHpL5CasbChEnSpSqvH"
+   ]
+  },
+  "wtwpt5yJbButAhjpYhtg4uvUgCQN4LVgvLq2AxEondo": {
+   "devnetMint": "9NYr1Htf3nqVoGrn7WrSHZRhUoaLxz3pB5FC7Yg7pYWq",
+   "symbol": "BILon",
+   "issuer": "ondo",
+   "coingeckoId": "spdr-bloomberg-1-3-month-t-bill-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4vh2VeYHbV7bUvUeGNzG9LLFVDTeN8kyUdb7r17VYZ7u5Q7bzFyPM5TMHHRrLVMKbDYh7k2hzy2emJaZVZc8V7RC",
+    "jeeRWNZ42FnoEbjTwZeo2CsHL4bn1ePyvhqBbeghTwx7VPUwaeJ5ALFFS9KZ1Ckvcv2CjTH3AZG1ymnPj5dWuDv"
+   ]
+  },
+  "aA1dRckexLmQyppFoWmjKDFjrNFUsZeGzZ7L5xpondo": {
+   "devnetMint": "237VBorXfacQAMYE9XT5Qje8VoAJ3wykGcHXmtmLse9A",
+   "symbol": "USARon",
+   "issuer": "ondo",
+   "coingeckoId": "usa-rare-earth-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "TNbiJBZ7ehJD6UcVCSSsdk9LTYiqB2iB59aFq1RTPn2toWQrQU3qMLHHjnteBzc4CE7HYbiB6f2gyotKSLCxjHW",
+    "4YNbVYoq2ASsGgoMSbjLDcwVornZHhTHDdzDtZ7hdwv8WFveTm9E2bGArNrGvYUoEMpqTxkUmfC2LRbx3fBmt5Jg"
+   ]
+  },
+  "13qtwy5fZi9Przz14pzo9xqFSr8QHmLyUpUCvP1xondo": {
+   "devnetMint": "GR7tcwBYygGhGGP1knQc3kJY7thn41SN8YenxN3HGRA3",
+   "symbol": "ONon",
+   "issuer": "ondo",
+   "coingeckoId": "on-semiconductor-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "FmHmebYqdVSMHdMmLzEGV8KiEPFu5LeR6o1SJVoRJMS96fxXDd3E9ytEKAmtPmr2TsVZfa2CdJB8ue4jNfgf5KB",
+    "4LgjE1S6bRYubBdJfmvjcLFzusgqCNYu4TqyqVSuWA22VyfWGe43hkLE3PUwqercnexc6aLuwz9xS2RfV7c4h7G1"
+   ]
+  },
+  "dhEXYTmQKbYBH3wbWTMqeZZpADSRprM4jiGYbUMondo": {
+   "devnetMint": "3Z6dDamdHJCZ3eBRARAR167zDAW9D9Dt3pMhnZq5xdkn",
+   "symbol": "LPTHon",
+   "issuer": "ondo",
+   "coingeckoId": "lightpath-technologies-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5WvdZjUmzc7RZ8LeXxBUiMUyGj8t2toweEnYCeG5NtaBDUpBuvUMfUAoNKzgFgekLHNbtEhADzaHqpW83BeTHPPr",
+    "2xre1iAMDuaaodrKdWk74LMLFywjBeG9mPjo5n4ap21JkxLNU3q3YN7AJaSz3VyDDWLSoLFrxhLg6ae5xgD6aAoY"
+   ]
+  },
+  "EXtprP1wzrNo2bByrU9JyzqEg2hQMSCVJakeHHYondo": {
+   "devnetMint": "uyHiPG4w2UFXzMbEByiDn8Kvhcjo4fWHdiLUD3jWzXA",
+   "symbol": "STXon",
+   "issuer": "ondo",
+   "coingeckoId": "seagate-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "4Qz6fD1vXoiEomk2er1pjug76R5rPTGwvHZBLAWyYNka3dKjNUvRDtZBRSuKacsuWf6KF3KF7DaFi78Zn8uMkPn9",
+    "3TvSUTezRQtqHg8uEhwWHmxepjvGnor2oKKge9pjGZkwfHTvx4AfSG6W3dzk9qRciLbJX4SrQBVf8YUa5CCxHAn3"
+   ]
+  },
+  "C9xNaNujcF1a5fidWAAFReFYqhLRVbyk4yPyGqzondo": {
+   "devnetMint": "6SXByvQdzhB1L8BrDNjL2uKTH3erB9qFB7R7XX5Krq8t",
+   "symbol": "AMCon",
+   "issuer": "ondo",
+   "coingeckoId": "amc-entertainment-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "hAgTDNHFJZ2VFXyjFM8GgUu9x9zRhHqq1oxderk3RJ2MrBKZSK7Tbuuq9CUQs3BdrFYmxeYZsLxyK3mpeLhocu9",
+    "4NEU5D8cTaoBkei2WT22K9E8dAtvzqpAZm7nttLjXqqKCJ53niv7xfpYYdkxF5EiQ5C5oJE3GV15gvzVmse53MEF"
+   ]
+  },
+  "ivnSAcjCqEtWYTKFbqYe8YoqRZqCBfT4BGP5G1nondo": {
+   "devnetMint": "EzKZyNvMwUtcH9awoWto7Pi9Bg1w3VVYvYhxphR1vMJT",
+   "symbol": "SOXSon",
+   "issuer": "ondo",
+   "coingeckoId": "direxion-daily-semi-bear-3x-etf-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5YJ9UihFWVjAZqPC3Cw5SaoTVgypcC9HappNyJEKZAJiAfh79RnCYCehtKnGdzt3rvATL9RSiP6ncgQAHTKH2a37",
+    "3K9ugzVCypwumfdKuWFJfQGgsDjV6d8JLgBG9Y7MnpFyt1gvoFpSEQKtm8NUziXkXWFKHuVkkUGsmswky7QNVWZc"
+   ]
+  },
+  "ZmiDoowvkpp1Qgx4mmY3qtsHbNV1oE12ApKCbZNondo": {
+   "devnetMint": "CGouX1DGxq4SYEL24fF3XaSDVL75h1H5GA5ydFGVRare",
+   "symbol": "HUBBon",
+   "issuer": "ondo",
+   "coingeckoId": "hubbell-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "3cQ9gwATw1vQfEz6RaTTtdYAjygCDGauS1Fy6W4q3magR8e9Yy5NDud8NS9YN5aNFJHY2DcTjVmpuHVLLZL8CScB",
+    "DY5cqzbURXzV26xB8b5wqUsH9tR6hQA5xk96kTaenQwuCgmoB7uwVXuQasww2JBZxomjqnaKpZy58MK9eHXPNxG"
+   ]
+  },
+  "eCSPcjdpdKL1546PU3RM6BXkebuKn8iH4iuMcTBondo": {
+   "devnetMint": "R3qyZkn6M2V8QCkyFmmqoeAdFFAQJsPWgt2W82YFCUz",
+   "symbol": "MBLYon",
+   "issuer": "ondo",
+   "coingeckoId": "mobileye-global-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "2dtytjjrGB7WVnghVQ78VuHBZQd1MKUe8oKCMdEt9bTfXsfECgseDPqaQLJGdsZPRvThEBoqzVkXGZ2KeG6X1YR1",
+    "n6tcEGt7omU3QGGoNyHHvXgUhuJPiQjw9JzdfjKmozRXqCqVEuwiHDSrpnMR3aKzA1CnpNqdmzL1JaFimQANbGe"
+   ]
+  },
+  "t7eN6cGwRMFaZvsNW2SmVwkedmHtDdrxA4ycNE5ondo": {
+   "devnetMint": "8dwVU5QYeZTDYjjHxPketMTQCbgjKTEkgvmsws1293tb",
+   "symbol": "NEEon",
+   "issuer": "ondo",
+   "coingeckoId": "nextera-energy-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5NSJGff1KvuGSjTm5BSKkuKoRHLaAibGqij2LaS1Zmobq9cMARFJdV1qAwNnYycCCcTqSvLuazBW45gxm3E2s6J1",
+    "5ovpM5vBkJArRbwnVLvKves3HxU6soGreJV1pUz9Cs1BbokW9uR4yQFbhyeE1knbF2dSwiSLTihcSNv2X3AkTq2s"
+   ]
+  },
+  "12BvLZtzjdssAycxPeBQUjukhmgQpULAvy6SroYdondo": {
+   "devnetMint": "HyMpkFeG8ZH96qj762BANDJFSZ8HTgdgkyBQtBJxAv6k",
+   "symbol": "RTXon",
+   "issuer": "ondo",
+   "coingeckoId": "rtx-ondo-tokenized",
+   "decimals": 9,
+   "sigs": [
+    "5Y1WBPBnvb4et25F2YPrKFRW1sG4mYbQ64GtapTGWHLyyHb4tWZJCj58iycmWrMvfCxUujZEP4SA1Bi9gqSYH9iJ",
+    "5y5E7Axt3tRDPVNhqUWv9JiMFCdNq6Q6PYmScy8Q3bJjt5q1hFT1Lf7f6bHHGstWVjUS3Lz6JpSvDhyFtd9trZp"
+   ]
+  },
+  "cdKfoNjbXgnSuxvoajhtH3uixfZhq1YXhQsS1Rwondo": {
+   "devnetMint": "Fdy8CDYqKBZ6eYkm61pmwVWA6jeaoATV6MGV4UFaKKVX",
+   "symbol": "CRWDon",
+   "issuer": "ondo",
+   "coingeckoId": "crowdstrike-ondo-tokenized-stocks",
+   "decimals": 9,
+   "sigs": [
+    "5uwNz7mxeVodX8i6HhrkTZ5SfsA6dMvZaPV9E6yKbhKDxTZF4JaSJiRZQZr9jrrrKQNZ32sxd4iCPdRtLYZt7H2r",
+    "61yJjxgRrEGvqtLiUpEvPsf5vJdS8uzCUx5z5g3TjzPXn3Lxx6eVVMFnpyqEXbi14DUHn1ZvxCeouYa9hwH2xK6s"
+   ]
   }
  }
 }
