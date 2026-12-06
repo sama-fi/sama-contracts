@@ -1,0 +1,17 @@
+{
+ "cluster": "devnet",
+ "payer": "FU48L2Mwf4AmN9e42rDvP8o6Po4Cf5hPp5f18Ek9RhTS",
+ "mints": {
+  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+   "devnetMint": "4gSGDX3WKpVM2ApPu2kkftFNWwc2t9oaawf7B797LJCR",
+   "symbol": "NVDAx",
+   "issuer": "xstocks",
+   "coingeckoId": "nvidia-xstock",
+   "decimals": 8,
+   "sigs": [
+    "2Hx5jMJQ5CyfDQrcGphf5FaRfsVQWw6uVuzvdHufVVd79imd9x89GfkpvpXnXLX7f8VUMZiTZSgMaYh1ctgZeA6x",
+    "2bvn4wE66vgZiEivwLpTYwWAnhrx6GDJxTPFZiFfLVo3EdfeJ7P4j2m4gYh8GRZABJZhB1fRADLLBd9EaMvuGRVM"
+   ]
+  }
+ }
+}
