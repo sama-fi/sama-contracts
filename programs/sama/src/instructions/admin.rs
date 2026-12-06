@@ -3,8 +3,10 @@ use crate::state::*;
 use anchor_lang::prelude::*;
 use anchor_spl::token_2022::spl_token_2022::{
     self,
-    extension::{BaseStateWithExtensions, ExtensionType, StateWithExtensions},
-    state::Mint as RawMint,
+    extension::{
+        default_account_state::DefaultAccountState, pausable::PausableConfig, transfer_hook::TransferHook, BaseStateWithExtensions, ExtensionType, StateWithExtensions,
+    },
+    state::{AccountState, Mint as RawMint},
 };
 use anchor_spl::token_interface::Mint;
 
@@ -100,9 +102,37 @@ pub struct RegisterAsset<'info> {
     pub system_program: Program<'info, System>,
 }
 
-/// Token-2022 mints may carry extensions that move or freeze tokens behind the program's back. Only a short list of
-/// inert, display-only extensions is accepted; everything else (transfer hook, transfer fee, permanent delegate,
-/// pausable, scaled UI amount...) is refused until it has been verified on a clone [CEK].
+/// How a Token-2022 extension is treated at `register_asset`.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum ExtPolicy {
+    /// Display only; cannot move, freeze or re-price tokens.
+    Inert,
+    /// Issuer-controlled but compatible with a plain `transfer_checked` (a pause or a seizure makes a settle fail
+    /// atomically; it cannot make one succeed wrongly). Accepted so that the real xStocks and Ondo mints can be
+    /// registered. The issuer's powers stay a user-facing risk and must be disclosed (PRD 14).
+    IssuerControlled,
+    /// Accepted only after an extra check on the extension's state (see `check_mint_extensions`).
+    Conditional,
+    /// Refused: it changes the amount a transfer moves or needs accounts the program does not pass.
+    Refused,
+}
+
+pub fn ext_policy(k: ExtensionType) -> ExtPolicy {
+    use ExtensionType::*;
+    match k {
+        MetadataPointer | TokenMetadata | GroupPointer | GroupMemberPointer | TokenGroup | TokenGroupMember => ExtPolicy::Inert,
+        // Confidential balances do not block public transfers; scaled UI changes only the displayed amount, so the
+        // keeper must post prices per RAW token (price x multiplier) for these mints.
+        ScaledUiAmount | PermanentDelegate | ConfidentialTransferMint => ExtPolicy::IssuerControlled,
+        Pausable | TransferHook | DefaultAccountState => ExtPolicy::Conditional,
+        _ => ExtPolicy::Refused,
+    }
+}
+
+/// Token-2022 mints may carry extensions that move or freeze tokens behind the program's back. Inert ones and
+/// issuer-controlled ones that leave `transfer_checked` intact are accepted; conditional ones need a clean state
+/// now (not paused, no active transfer hook program, new accounts not frozen); the rest (transfer fee, mint close,
+/// non-transferable, confidential fees...) are refused until verified on a clone [CEK].
 fn check_mint_extensions(mint: &AccountInfo) -> Result<()> {
     if *mint.owner != spl_token_2022::ID {
         return Ok(());
@@ -111,8 +141,25 @@ fn check_mint_extensions(mint: &AccountInfo) -> Result<()> {
     let state = StateWithExtensions::<RawMint>::unpack(&data).map_err(|_| error!(SamaError::UnsupportedMint))?;
     let kinds = state.get_extension_types().map_err(|_| error!(SamaError::UnsupportedMint))?;
     for k in kinds {
-        let inert = matches!(k, ExtensionType::MetadataPointer | ExtensionType::TokenMetadata | ExtensionType::GroupPointer | ExtensionType::GroupMemberPointer | ExtensionType::TokenGroup | ExtensionType::TokenGroupMember);
-        require!(inert, SamaError::UnsupportedMint);
+        match ext_policy(k) {
+            ExtPolicy::Inert | ExtPolicy::IssuerControlled => {}
+            ExtPolicy::Refused => return err!(SamaError::UnsupportedMint),
+            ExtPolicy::Conditional => match k {
+                ExtensionType::Pausable => {
+                    let c = state.get_extension::<PausableConfig>().map_err(|_| error!(SamaError::UnsupportedMint))?;
+                    require!(!bool::from(c.paused), SamaError::UnsupportedMint);
+                }
+                ExtensionType::TransferHook => {
+                    let h = state.get_extension::<TransferHook>().map_err(|_| error!(SamaError::UnsupportedMint))?;
+                    require!(Option::<Pubkey>::from(h.program_id).is_none(), SamaError::UnsupportedMint);
+                }
+                ExtensionType::DefaultAccountState => {
+                    let d = state.get_extension::<DefaultAccountState>().map_err(|_| error!(SamaError::UnsupportedMint))?;
+                    require!(d.state == AccountState::Initialized as u8, SamaError::UnsupportedMint);
+                }
+                _ => return err!(SamaError::UnsupportedMint),
+            },
+        }
     }
     Ok(())
 }
@@ -140,4 +187,27 @@ pub struct SetAssetPaused<'info> {
 pub fn set_asset_paused(ctx: Context<SetAssetPaused>, paused: bool) -> Result<()> {
     ctx.accounts.asset.paused = paused;
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use ExtensionType::*;
+
+    #[test]
+    fn the_real_xstocks_and_ondo_extension_sets_are_accepted_or_conditional() {
+        for k in [MetadataPointer, TokenMetadata, ScaledUiAmount, PermanentDelegate, ConfidentialTransferMint] {
+            assert!(matches!(ext_policy(k), ExtPolicy::Inert | ExtPolicy::IssuerControlled), "{k:?}");
+        }
+        for k in [Pausable, TransferHook, DefaultAccountState] {
+            assert_eq!(ext_policy(k), ExtPolicy::Conditional, "{k:?}");
+        }
+    }
+
+    #[test]
+    fn extensions_that_change_the_moved_amount_stay_refused() {
+        for k in [TransferFeeConfig, NonTransferable, MintCloseAuthority, InterestBearingConfig, ConfidentialTransferFeeConfig] {
+            assert_eq!(ext_policy(k), ExtPolicy::Refused, "{k:?}");
+        }
+    }
 }
