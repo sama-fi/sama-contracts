@@ -39,7 +39,7 @@ Producing the deployable `.so` needs the Solana platform tools (`cargo build-sbf
 - **Token-2022 mints** must carry only inert extensions (metadata, group). Transfer hook, transfer fee, permanent delegate, pausable and scaled-UI mints are refused at `register_asset` until verified on a clone [CEK].
 - **Transaction size is unmeasured.** `settle_ring` takes 6 accounts per leg plus 7 fixed, so a 4-leg ring is about 31 accounts and very likely exceeds 1232 bytes without an address lookup table. `compute_units` and `tx_size_bytes` stay null until measured.
 - **Single admin key** is the default; use a multisig before real funds.
-- The program id `Fg6Pa...` is Anchor's example id, a placeholder.
+- The program id `DS2jsGXHzJGdovHDCzMBjDeNY3UHBX9jA9icwxjiLTxm` is the devnet deployment (keypair held on the VPS, not in git). Mainnet needs its own.
 
 ## Changes the SDK needed
 

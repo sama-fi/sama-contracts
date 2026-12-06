@@ -11,7 +11,7 @@ pub mod state;
 use instructions::*;
 
 // Placeholder id. Generate a keypair, put its pubkey here and in Anchor.toml, and give the SDK the same address.
-declare_id!("Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS");
+declare_id!("DS2jsGXHzJGdovHDCzMBjDeNY3UHBX9jA9icwxjiLTxm");
 
 #[program]
 pub mod sama {

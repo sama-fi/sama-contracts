@@ -5,7 +5,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-sama = "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS"
+sama = "DS2jsGXHzJGdovHDCzMBjDeNY3UHBX9jA9icwxjiLTxm"
 
 [registry]
 url = "https://api.apr.dev"
